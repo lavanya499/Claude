@@ -1,20 +1,20 @@
 # Live LinkedIn roles (last 48 hours, newest first)
 
-Updated 29 Nov 19:18 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
+Updated 30 Nov 03:00 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
 
 ## Target companies (0)
 
 | Posted (IST) | Company | Role | Where | Level | Score |
 |---|---|---|---|---|---|
 
-## Everyone else, every level except junior (57)
+## Everyone else, every level except junior (43)
 
 | Posted (IST) | Company | Role | Where | Level | Score |
 |---|---|---|---|---|---|
 | 29 Nov 18:19 | PUMA Group | [Senior Product Owner – Checkout](https://www.linkedin.com/jobs/view/4472072064/) | Herzogenaurach, Bavaria, Germany | senior | 70 |
 | 29 Nov 18:18 | Mind Detect | [Senior Product Manager – Investing](https://www.linkedin.com/jobs/view/4490437190/) | Berlin Metropolitan Area | senior | 70 |
-| 29 Nov 17:18 | plancraft | [Senior AI Product Manager (f/m/d)](https://www.linkedin.com/jobs/view/4472071957/) | Greater Hamburg Area | senior | 70 |
 | 29 Nov 17:18 | Begun | [Expert Opportunity - Product Manager ($80/hr, up to $1,600/week)](https://www.linkedin.com/jobs/view/4453389717/) | Basel, Basel, Switzerland | unlevelled | 54 |
+| 29 Nov 17:18 | plancraft | [Senior AI Product Manager (f/m/d)](https://www.linkedin.com/jobs/view/4472071957/) | Greater Hamburg Area | senior | 70 |
 | 29 Nov 17:18 | Riverty | [(Senior) Product Manager Consumer Touchpoints (m/f/d)](https://www.linkedin.com/jobs/view/4485636164/) | Varbergs kommun, Halland County, Sweden | senior | 70 |
 | 29 Nov 09:47 | Coins.ph | [Principal Product Manager - Compliance / AML / Risk Platform](https://www.linkedin.com/jobs/view/4496059524/) | Singapore, Singapore | reach | 51 |
 | 29 Nov 08:18 | GeneralMind | [Senior Product Manager (all genders)](https://www.linkedin.com/jobs/view/4494274037/) | Berlin, Berlin, Germany | senior | 70 |
@@ -52,19 +52,5 @@ Updated 29 Nov 19:18 IST. Scanned every 15 minutes across 21 countries. A leadin
 | 28 Nov 15:11 | Kinaxis | [Senior Product Manager, AI Innovation Team, Operations Orchestration](https://www.linkedin.com/jobs/view/4488438161/) | Halifax, Nova Scotia, Canada | senior | 71 |
 | 28 Nov 11:23 | Barclays | [Payments Product Manager – FIG Solutions](https://www.linkedin.com/jobs/view/4493873201/) | Frankfurt am Main, Hesse, Germany | unlevelled | 58 |
 | 28 Nov 11:11 | Hopper | [Senior Product Manager, Offers & Loyalty Partnerships](https://www.linkedin.com/jobs/view/4495346882/) | Toronto, Ontario, Canada | senior | 71 |
-| 28 Nov 00:25 | LSEG | [Senior Product Manager, AI Core Platform](https://www.linkedin.com/jobs/view/4495326435/) | City Of London, England, United Kingdom | senior | 70 |
-| 28 Nov 00:25 | Entain | [Senior Product Manager - Missions](https://www.linkedin.com/jobs/view/4495859081/) | London, England, United Kingdom | senior | 70 |
-| 27 Nov 22:25 | Product Madness 📱🎮 | [Senior Product Manager](https://www.linkedin.com/jobs/view/4486981127/) | London, England, United Kingdom | senior | 70 |
-| 27 Nov 22:25 | Netcompany | [Senior Product Manager](https://www.linkedin.com/jobs/view/4494208319/) | Edinburgh, Scotland, United Kingdom | senior | 70 |
-| 27 Nov 22:25 | Netcompany | [Senior Product Manager](https://www.linkedin.com/jobs/view/4494216068/) | Birmingham, England, United Kingdom | senior | 70 |
-| 27 Nov 22:25 | RoomPriceGenie | [Remote Sr. Product Manager (m/f/d)](https://www.linkedin.com/jobs/view/4495822857/) | United Kingdom | senior | 70 |
-| 27 Nov 22:25 | RoomPriceGenie | [Remote Sr. Product Manager (m/f/d)](https://www.linkedin.com/jobs/view/4495834446/) | Ireland | senior | 70 |
-| 27 Nov 21:25 | Pay.UK | [Senior Product Manager](https://www.linkedin.com/jobs/view/4494211114/) | London Area, United Kingdom | senior | 70 |
 | 27 Nov 20:11 | Blue J | [Product Manager](https://www.linkedin.com/jobs/view/4484491378/) | Toronto, Ontario, Canada | unlevelled | 51 |
-| 27 Nov 19:25 | NaturalMotion Games | [Senior Product Manager - Unannounced Project](https://www.linkedin.com/jobs/view/4479155137/) | London, England, United Kingdom | senior | 70 |
-| 27 Nov 17:25 | Matillion | [Senior Product Manager](https://www.linkedin.com/jobs/view/4470906612/) | Manchester, England, United Kingdom | senior | 70 |
 | 27 Nov 17:11 | RR | [Senior Product Manager – AI Agents – Global Legal Tech SaaS. Remote. – 20449](https://www.linkedin.com/jobs/view/4495284339/) | Toronto, Ontario, Canada | senior | 71 |
-| 27 Nov 15:25 | HelloFresh | [Senior Product Manager](https://www.linkedin.com/jobs/view/4433899095/) | Dublin, County Dublin, Ireland | senior | 70 |
-| 27 Nov 15:25 | Legal & General | [Product Manager - Multi Asset Class Solutions](https://www.linkedin.com/jobs/view/4487727806/) | Dublin, County Dublin, Ireland | unlevelled | 54 |
-| 27 Nov 14:25 | Fruition Group Ireland | [Product Owner](https://www.linkedin.com/jobs/view/4495079657/) | Dublin, County Dublin, Ireland | unlevelled | 54 |
-| 27 Nov 13:25 | Jobgether | [Sr Product Manager - Quantitative Growth](https://www.linkedin.com/jobs/view/4495072842/) | Ireland | senior | 70 |

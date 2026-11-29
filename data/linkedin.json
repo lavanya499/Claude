@@ -1,11 +1,11 @@
 {
-"blocked_until": "2026-11-29T14:28Z",
+"blocked_until": "2026-11-29T22:10Z",
 "health": {
 "calls": 4,
 "cards": 30,
 "errors": 1,
 "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-"new": 11,
+"new": 0,
 "rate_limited": true,
 "requests": 4,
 "window_min": 1440
@@ -264,24 +264,6 @@
 "url": "https://www.linkedin.com/jobs/view/4421183640/",
 "visa": ""
 },
-"4422457909": {
-"company": "Synthesia",
-"dup": true,
-"first_seen_at": "2026-11-22T19:57Z",
-"id": "4422457909",
-"level": "reach",
-"location": "London, England, United Kingdom",
-"posted": "2026-11-22",
-"posted_ts": "2026-11-22T16:57Z",
-"regions": [
-"UK"
-],
-"score": 67,
-"tier": 2,
-"title": "Product Manager, Enterprise (Staff/Principal-level)",
-"url": "https://www.linkedin.com/jobs/view/4422457909/",
-"visa": ""
-},
 "4422462234": {
 "company": "Appian",
 "dup": false,
@@ -497,24 +479,6 @@
 "url": "https://www.linkedin.com/jobs/view/4434301163/",
 "visa": ""
 },
-"4437822886": {
-"company": "Lemonade",
-"dup": false,
-"first_seen_at": "2026-11-22T19:57Z",
-"id": "4437822886",
-"level": "senior",
-"location": "Amsterdam, North Holland, Netherlands",
-"posted": "2026-11-22",
-"posted_ts": "2026-11-22T15:58Z",
-"regions": [
-"Europe"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager, Growth Platform",
-"url": "https://www.linkedin.com/jobs/view/4437822886/",
-"visa": ""
-},
 "4438435559": {
 "company": "ASSA ABLOY Group",
 "dup": false,
@@ -531,24 +495,6 @@
 "tier": 3,
 "title": "Product Manager Mechanical Core (M/F)",
 "url": "https://www.linkedin.com/jobs/view/4438435559/",
-"visa": ""
-},
-"4440796112": {
-"company": "Adyen",
-"dup": true,
-"first_seen_at": "2026-11-22T19:57Z",
-"id": "4440796112",
-"level": "senior",
-"location": "Amsterdam, North Holland, Netherlands",
-"posted": "2026-11-22",
-"posted_ts": "2026-11-22T10:58Z",
-"regions": [
-"Europe"
-],
-"score": 83,
-"tier": 2,
-"title": "Senior Product Manager - Banking Networks Global",
-"url": "https://www.linkedin.com/jobs/view/4440796112/",
 "visa": ""
 },
 "4441817767": {
@@ -605,42 +551,6 @@
 "url": "https://www.linkedin.com/jobs/view/4443838599/",
 "visa": ""
 },
-"4448441417": {
-"company": "Bonduelle",
-"dup": false,
-"first_seen_at": "2026-11-22T19:57Z",
-"id": "4448441417",
-"level": "unlevelled",
-"location": "Eindhoven, North Brabant, Netherlands",
-"posted": "2026-11-22",
-"posted_ts": "2026-11-22T12:58Z",
-"regions": [
-"Europe"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager Frozen Retail",
-"url": "https://www.linkedin.com/jobs/view/4448441417/",
-"visa": ""
-},
-"4448460694": {
-"company": "Wise",
-"dup": true,
-"first_seen_at": "2026-11-22T19:57Z",
-"id": "4448460694",
-"level": "reach",
-"location": "London Area, United Kingdom",
-"posted": "2026-11-22",
-"posted_ts": "2026-11-22T14:57Z",
-"regions": [
-"UK"
-],
-"score": 67,
-"tier": 2,
-"title": "Principal Product Manager - Risk Assessment Platform",
-"url": "https://www.linkedin.com/jobs/view/4448460694/",
-"visa": ""
-},
 "4448749500": {
 "company": "Couchbase",
 "dup": false,
@@ -693,60 +603,6 @@
 "tier": 3,
 "title": "Senior Product Manager Shoulder & Elbow EMEA (w/m/d)",
 "url": "https://www.linkedin.com/jobs/view/4449498496/",
-"visa": ""
-},
-"4449754192": {
-"company": "Preply",
-"dup": false,
-"first_seen_at": "2026-11-22T19:57Z",
-"id": "4449754192",
-"level": "senior",
-"location": "London, England, United Kingdom",
-"posted": "2026-11-22",
-"posted_ts": "2026-11-22T15:57Z",
-"regions": [
-"UK"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager - Martech",
-"url": "https://www.linkedin.com/jobs/view/4449754192/",
-"visa": ""
-},
-"4450245287": {
-"company": "Elliptic",
-"dup": false,
-"first_seen_at": "2026-11-22T19:57Z",
-"id": "4450245287",
-"level": "senior",
-"location": "London Area, United Kingdom",
-"posted": "2026-11-22",
-"posted_ts": "2026-11-22T15:57Z",
-"regions": [
-"UK"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4450245287/",
-"visa": ""
-},
-"4450355108": {
-"company": "Wise",
-"dup": true,
-"first_seen_at": "2026-11-22T19:57Z",
-"id": "4450355108",
-"level": "reach",
-"location": "London Area, United Kingdom",
-"posted": "2026-11-22",
-"posted_ts": "2026-11-22T14:57Z",
-"regions": [
-"UK"
-],
-"score": 67,
-"tier": 2,
-"title": "Principal Product Manager - Money Laundering Detection",
-"url": "https://www.linkedin.com/jobs/view/4450355108/",
 "visa": ""
 },
 "4450996975": {
@@ -1037,42 +893,6 @@
 "url": "https://www.linkedin.com/jobs/view/4459985308/",
 "visa": ""
 },
-"4460114470": {
-"company": "Cimpress Technology",
-"dup": false,
-"first_seen_at": "2026-11-22T19:57Z",
-"id": "4460114470",
-"level": "reach",
-"location": "Berlin, Berlin, Germany",
-"posted": "2026-11-22",
-"posted_ts": "2026-11-22T15:58Z",
-"regions": [
-"Europe"
-],
-"score": 54,
-"tier": 3,
-"title": "Principal Product Manager, Commerce - Germany Remote",
-"url": "https://www.linkedin.com/jobs/view/4460114470/",
-"visa": ""
-},
-"4460315996": {
-"company": "SIXT",
-"dup": false,
-"first_seen_at": "2026-11-22T19:57Z",
-"id": "4460315996",
-"level": "senior",
-"location": "Munich, Bavaria, Germany",
-"posted": "2026-11-22",
-"posted_ts": "2026-11-22T10:58Z",
-"regions": [
-"Europe"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Technical Product Owner — Revenue Management (m/f/d)",
-"url": "https://www.linkedin.com/jobs/view/4460315996/",
-"visa": ""
-},
 "4461112459": {
 "company": "Thumbtack",
 "dup": false,
@@ -1181,24 +1001,6 @@
 "url": "https://www.linkedin.com/jobs/view/4465677674/",
 "visa": ""
 },
-"4468045405": {
-"company": "Clio",
-"dup": false,
-"first_seen_at": "2026-11-22T19:57Z",
-"id": "4468045405",
-"level": "senior",
-"location": "Dublin, County Dublin, Ireland",
-"posted": "2026-11-22",
-"posted_ts": "2026-11-22T12:58Z",
-"regions": [
-"Europe"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager, France Market Expansion",
-"url": "https://www.linkedin.com/jobs/view/4468045405/",
-"visa": ""
-},
 "4468049313": {
 "company": "Clio",
 "dup": false,
@@ -1233,60 +1035,6 @@
 "tier": 3,
 "title": "Senior Product Manager, France Market Expansion",
 "url": "https://www.linkedin.com/jobs/view/4468051320/",
-"visa": ""
-},
-"4468051321": {
-"company": "Clio",
-"dup": false,
-"first_seen_at": "2026-11-22T19:57Z",
-"id": "4468051321",
-"level": "senior",
-"location": "England, United Kingdom",
-"posted": "2026-11-22",
-"posted_ts": "2026-11-22T11:57Z",
-"regions": [
-"UK"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager, Italy Market Expansion",
-"url": "https://www.linkedin.com/jobs/view/4468051321/",
-"visa": ""
-},
-"4468056223": {
-"company": "Clio",
-"dup": false,
-"first_seen_at": "2026-11-22T19:57Z",
-"id": "4468056223",
-"level": "senior",
-"location": "Germany",
-"posted": "2026-11-22",
-"posted_ts": "2026-11-22T12:58Z",
-"regions": [
-"Europe"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager, France Market Expansion",
-"url": "https://www.linkedin.com/jobs/view/4468056223/",
-"visa": ""
-},
-"4468057238": {
-"company": "Clio",
-"dup": false,
-"first_seen_at": "2026-11-22T19:57Z",
-"id": "4468057238",
-"level": "senior",
-"location": "Ireland",
-"posted": "2026-11-22",
-"posted_ts": "2026-11-22T11:58Z",
-"regions": [
-"Europe"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager, Italy Market Expansion",
-"url": "https://www.linkedin.com/jobs/view/4468057238/",
 "visa": ""
 },
 "4468467862": {
@@ -1431,42 +1179,6 @@
 "tier": 3,
 "title": "Sr. Product Manager - Next-Gen SIEM (Hybrid)",
 "url": "https://www.linkedin.com/jobs/view/4468907778/",
-"visa": ""
-},
-"4469136091": {
-"company": "BDO UK",
-"dup": false,
-"first_seen_at": "2026-11-22T19:57Z",
-"id": "4469136091",
-"level": "senior",
-"location": "London, England, United Kingdom",
-"posted": "2026-11-22",
-"posted_ts": "2026-11-22T09:57Z",
-"regions": [
-"UK"
-],
-"score": 74,
-"tier": 3,
-"title": "Senior CRM Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4469136091/",
-"visa": ""
-},
-"4469223003": {
-"company": "MongoDB",
-"dup": true,
-"first_seen_at": "2026-11-22T19:57Z",
-"id": "4469223003",
-"level": "reach",
-"location": "Dublin, County Dublin, Ireland",
-"posted": "2026-11-22",
-"posted_ts": "2026-11-22T15:58Z",
-"regions": [
-"Europe"
-],
-"score": 74,
-"tier": 1,
-"title": "Staff Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4469223003/",
 "visa": ""
 },
 "4469301431": {
@@ -1811,24 +1523,6 @@
 "url": "https://www.linkedin.com/jobs/view/4475268212/",
 "visa": ""
 },
-"4475275163": {
-"company": "Modulr",
-"dup": false,
-"first_seen_at": "2026-11-22T19:57Z",
-"id": "4475275163",
-"level": "senior",
-"location": "London Area, United Kingdom",
-"posted": "2026-11-22",
-"posted_ts": "2026-11-22T13:57Z",
-"regions": [
-"UK"
-],
-"score": 74,
-"tier": 3,
-"title": "Senior Product Manager - US Payments",
-"url": "https://www.linkedin.com/jobs/view/4475275163/",
-"visa": ""
-},
 "4476022301": {
 "company": "Cytiva",
 "dup": false,
@@ -1881,42 +1575,6 @@
 "tier": 3,
 "title": "Senior Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4476218193/",
-"visa": ""
-},
-"4476275833": {
-"company": "Teradata",
-"dup": false,
-"first_seen_at": "2026-11-22T19:57Z",
-"id": "4476275833",
-"level": "stretch",
-"location": "Amsterdam, North Holland, Netherlands",
-"posted": "2026-11-22",
-"posted_ts": "2026-11-22T09:58Z",
-"regions": [
-"Europe"
-],
-"score": 48,
-"tier": 3,
-"title": "Director, Product Management — Core Database Engine & AI",
-"url": "https://www.linkedin.com/jobs/view/4476275833/",
-"visa": ""
-},
-"4476287525": {
-"company": "Teradata",
-"dup": false,
-"first_seen_at": "2026-11-22T19:57Z",
-"id": "4476287525",
-"level": "stretch",
-"location": "Dublin, County Dublin, Ireland",
-"posted": "2026-11-22",
-"posted_ts": "2026-11-22T09:58Z",
-"regions": [
-"Europe"
-],
-"score": 48,
-"tier": 3,
-"title": "Director, Product Management — Core Database Engine & AI",
-"url": "https://www.linkedin.com/jobs/view/4476287525/",
 "visa": ""
 },
 "4476442548": {
@@ -2097,24 +1755,6 @@
 "tier": 3,
 "title": "Senior Product Manager, Identity and Access Management",
 "url": "https://www.linkedin.com/jobs/view/4477810637/",
-"visa": ""
-},
-"4477837606": {
-"company": "Prime Video & Amazon MGM Studios",
-"dup": false,
-"first_seen_at": "2026-11-22T19:57Z",
-"id": "4477837606",
-"level": "senior",
-"location": "London, England, United Kingdom",
-"posted": "2026-11-22",
-"posted_ts": "2026-11-22T16:57Z",
-"regions": [
-"UK"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager - Tech, Prime Video Commerce",
-"url": "https://www.linkedin.com/jobs/view/4477837606/",
 "visa": ""
 },
 "4477982022": {
@@ -2907,24 +2547,6 @@
 "tier": 3,
 "title": "(Senior) Product Manager Consumer Touchpoints (m/f/d)",
 "url": "https://www.linkedin.com/jobs/view/4485636164/",
-"visa": ""
-},
-"4485684649": {
-"company": "Ford Bank GmbH",
-"dup": false,
-"first_seen_at": "2026-11-22T19:57Z",
-"id": "4485684649",
-"level": "senior",
-"location": "Cologne, North Rhine-Westphalia, Germany",
-"posted": "2026-11-22",
-"posted_ts": "2026-11-22T11:58Z",
-"regions": [
-"Europe"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager Digital Product",
-"url": "https://www.linkedin.com/jobs/view/4485684649/",
 "visa": ""
 },
 "4485754513": {
@@ -4082,24 +3704,6 @@
 "url": "https://www.linkedin.com/jobs/view/4489161183/",
 "visa": ""
 },
-"4489583586": {
-"company": "GlobalFoundries",
-"dup": false,
-"first_seen_at": "2026-11-22T19:57Z",
-"id": "4489583586",
-"level": "unlevelled",
-"location": "Eindhoven, North Brabant, Netherlands",
-"posted": "2026-11-22",
-"posted_ts": "2026-11-22T11:58Z",
-"regions": [
-"Europe"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager, Quantum Technology Solutions",
-"url": "https://www.linkedin.com/jobs/view/4489583586/",
-"visa": ""
-},
 "4489740678": {
 "company": "medmix",
 "dup": false,
@@ -4350,78 +3954,6 @@
 "tier": 3,
 "title": "Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4492132619/",
-"visa": ""
-},
-"4492348644": {
-"company": "Daimler Truck AG",
-"dup": false,
-"first_seen_at": "2026-11-22T19:57Z",
-"id": "4492348644",
-"level": "unlevelled",
-"location": "Neu Ulm, Bavaria, Germany",
-"posted": "2026-11-22",
-"posted_ts": "2026-11-22T11:58Z",
-"regions": [
-"Europe"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager (w/m/d) @ Circular Product Management & Engineering",
-"url": "https://www.linkedin.com/jobs/view/4492348644/",
-"visa": ""
-},
-"4492353353": {
-"company": "SKR Reisen",
-"dup": false,
-"first_seen_at": "2026-11-22T19:57Z",
-"id": "4492353353",
-"level": "senior",
-"location": "Cologne, North Rhine-Westphalia, Germany",
-"posted": "2026-11-22",
-"posted_ts": "2026-11-22T11:58Z",
-"regions": [
-"Europe"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager (m/w/d)",
-"url": "https://www.linkedin.com/jobs/view/4492353353/",
-"visa": ""
-},
-"4492353625": {
-"company": "Distribusion Technologies",
-"dup": false,
-"first_seen_at": "2026-11-22T19:57Z",
-"id": "4492353625",
-"level": "unlevelled",
-"location": "Berlin, Germany",
-"posted": "2026-11-22",
-"posted_ts": "2026-11-22T15:58Z",
-"regions": [
-"Europe"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager, Platform (all genders)",
-"url": "https://www.linkedin.com/jobs/view/4492353625/",
-"visa": ""
-},
-"4492369136": {
-"company": "Zenjob",
-"dup": false,
-"first_seen_at": "2026-11-22T19:57Z",
-"id": "4492369136",
-"level": "senior",
-"location": "Berlin, Germany",
-"posted": "2026-11-22",
-"posted_ts": "2026-11-22T18:58Z",
-"regions": [
-"Europe"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager (f/m/d)",
-"url": "https://www.linkedin.com/jobs/view/4492369136/",
 "visa": ""
 },
 "4492378501": {
@@ -5035,42 +4567,6 @@
 "url": "https://www.linkedin.com/jobs/view/4493094090/",
 "visa": ""
 },
-"4493121161": {
-"company": "Jobster",
-"dup": false,
-"first_seen_at": "2026-11-22T19:57Z",
-"id": "4493121161",
-"level": "senior",
-"location": "Freiburg, Baden-Württemberg, Germany",
-"posted": "2026-11-22",
-"posted_ts": "2026-11-22T00:58Z",
-"regions": [
-"Europe"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Owner (d/m/w) - Lexware Warenwirtschaft - Jobbird.com",
-"url": "https://www.linkedin.com/jobs/view/4493121161/",
-"visa": ""
-},
-"4493183158": {
-"company": "HiredBuddy",
-"dup": false,
-"first_seen_at": "2026-11-22T19:57Z",
-"id": "4493183158",
-"level": "unlevelled",
-"location": "Germany",
-"posted": "2026-11-22",
-"posted_ts": "2026-11-22T08:58Z",
-"regions": [
-"Europe"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4493183158/",
-"visa": ""
-},
 "4493190365": {
 "company": "bolttech",
 "dup": false,
@@ -5087,42 +4583,6 @@
 "tier": 3,
 "title": "Senior Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4493190365/",
-"visa": ""
-},
-"4493310801": {
-"company": "Valarian",
-"dup": false,
-"first_seen_at": "2026-11-22T19:57Z",
-"id": "4493310801",
-"level": "senior",
-"location": "London Area, United Kingdom",
-"posted": "2026-11-22",
-"posted_ts": "2026-11-22T04:57Z",
-"regions": [
-"UK"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Technical Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4493310801/",
-"visa": ""
-},
-"4493368207": {
-"company": "VistaCreate",
-"dup": false,
-"first_seen_at": "2026-11-22T19:57Z",
-"id": "4493368207",
-"level": "reach",
-"location": "Berlin, Berlin, Germany",
-"posted": "2026-11-22",
-"posted_ts": "2026-11-22T17:58Z",
-"regions": [
-"Europe"
-],
-"score": 54,
-"tier": 3,
-"title": "Principal Product Manager, Commerce - Germany Remote",
-"url": "https://www.linkedin.com/jobs/view/4493368207/",
 "visa": ""
 },
 "4493376395": {
@@ -9040,8 +8500,8 @@
 "visa": ""
 }
 },
-"last_block_ping": "2026-11-29T13:48Z",
+"last_block_ping": "2026-11-29T21:30Z",
 "last_rollup": "2026-11-29T13:48Z",
 "last_scan": "2026-11-17T22:05Z",
-"updated": "2026-11-29T13:48Z"
+"updated": "2026-11-29T21:30Z"
 }
