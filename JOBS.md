@@ -1,6 +1,6 @@
 # SPM Job Radar
 
-_Updated 2026-11-29 01:22 UTC · 431 open matches · 0 new in the last 24h · 95/98 sources healthy_
+_Updated 2026-11-29 08:53 UTC · 431 open matches · 0 new in the last 24h · 96/98 sources healthy_
 
 Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa/relocation signal (±10) + freshness (10) + required experience (±) + domain fit with your background (up to 12). ⭐ = Tier-1 big tech. Full data: [`data/jobs.json`](data/jobs.json). How to use it: [PLAYBOOK.md](PLAYBOOK.md).
 
@@ -287,7 +287,7 @@ _…and 46 more in data/jobs.json_
 | Atlassian | ok | 218 | 4 |
 | Bitpanda | ok | 36 | 8 |
 | Booking.com | ⚠️ RuntimeError: no jobs returned (LinkedIn fallback queued) |  |  |
-| Brex | ok | 266 | 2 |
+| Brex | ok | 262 | 2 |
 | Canva | ok | 32 | 0 |
 | Celonis | ok | 256 | 0 |
 | Cloudflare | ok | 532 | 4 |
@@ -295,7 +295,7 @@ _…and 46 more in data/jobs.json_
 | Cresta | ok | 79 | 1 |
 | Datadog | ok | 392 | 1 |
 | Decagon | ok | 101 | 1 |
-| Deliveroo | ok | 197 | 7 |
+| Deliveroo | ok | 198 | 7 |
 | Delivery Hero | ok | 600 | 1 |
 | Deputy | ok | 1 | 0 |
 | Doctolib | ⚠️ HTTPError: HTTP Error 404: Not Found |  |  |
@@ -304,13 +304,13 @@ _…and 46 more in data/jobs.json_
 | ElevenLabs | ok | 109 | 0 |
 | Expedia Group | ok | 64 | 8 |
 | Fivetran | ok | 200 | 2 |
-| Genesys | ok | 192 | 3 |
+| Genesys | ok | 191 | 3 |
 | Geotab | ok | 52 | 5 |
 | GetYourGuide | ok | 0 | 0 |
 | GitLab | ok | 244 | 1 |
 | GoCardless | ok | 23 | 0 |
 | Google | ok | 54 | 10 |
-| Grab | ok | 439 | 9 |
+| Grab | ok | 440 | 9 |
 | Grafana Labs | ok | 137 | 6 |
 | Intercom | ok | 135 | 9 |
 | JetBrains | ok | 2 | 0 |
@@ -319,7 +319,7 @@ _…and 46 more in data/jobs.json_
 | LinkedIn | ok | 214 | 0 |
 | LinkedIn (all companies) | ok | 0 |  |
 | Lovable | ok | 78 | 4 |
-| Mastercard | ok | 343 | 5 |
+| Mastercard | ok | 344 | 5 |
 | Meesho | ok | 63 | 6 |
 | Mentimeter | ok | 11 | 0 |
 | Meta | ok |  |  |
@@ -328,7 +328,7 @@ _…and 46 more in data/jobs.json_
 | MongoDB | ok | 424 | 8 |
 | Monzo | ok | 55 | 1 |
 | N26 | ok | 27 | 3 |
-| Netflix | ⚠️ HTTPError: HTTP Error 429: TOO MANY REQUESTS |  |  |
+| Netflix | ok | 180 | 1 |
 | New Relic | ok | 42 | 0 |
 | Nium | ok | 37 | 4 |
 | Okta | ok | 360 | 5 |
@@ -336,7 +336,7 @@ _…and 46 more in data/jobs.json_
 | Oyster | ok | 15 | 1 |
 | Paddle | ok | 13 | 0 |
 | Parloa | ok | 39 | 1 |
-| PayPal | ok | 378 | 0 |
+| PayPal | ok | 380 | 0 |
 | Payoneer | ok | 94 | 0 |
 | Pennylane | ok | 206 | 2 |
 | Qonto | ok | 68 | 2 |
@@ -354,14 +354,14 @@ _…and 46 more in data/jobs.json_
 | SumUp | ok | 338 | 3 |
 | Synthesia | ok | 22 | 2 |
 | Tide | ok | 94 | 3 |
-| Toast | ok | 298 | 4 |
+| Toast | ok | 297 | 4 |
 | Trustpilot | ok | 35 | 0 |
 | Twilio | ok | 114 | 0 |
 | Uber | ok |  |  |
 | Visa | ok | 400 | 9 |
 | Wealthsimple | ok | 36 | 1 |
 | Wise | ok | 397 | 17 |
-| Wolt | ok | 185 | 1 |
+| Wolt | ok | 184 | 1 |
 | Xendit | ok | 19 | 4 |
 | Zalando | ok |  |  |
 | Zego | ok | 25 | 10 |

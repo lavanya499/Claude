@@ -85,7 +85,7 @@
  "Brex": {
   "matched": 2,
   "ok": true,
-  "total": 266,
+  "total": 262,
   "via": "greenhouse"
  },
  "Canva": {
@@ -133,7 +133,7 @@
  "Deliveroo": {
   "matched": 7,
   "ok": true,
-  "total": 197,
+  "total": 198,
   "via": "greenhouse"
  },
  "Delivery Hero": {
@@ -186,7 +186,7 @@
  "Genesys": {
   "matched": 3,
   "ok": true,
-  "total": 192,
+  "total": 191,
   "via": "workday"
  },
  "Geotab": {
@@ -222,7 +222,7 @@
  "Grab": {
   "matched": 9,
   "ok": true,
-  "total": 439,
+  "total": 440,
   "via": "smartrecruiters"
  },
  "Grafana Labs": {
@@ -274,7 +274,7 @@
  "Mastercard": {
   "matched": 5,
   "ok": true,
-  "total": 343,
+  "total": 344,
   "via": "workday"
  },
  "Meesho": {
@@ -325,8 +325,9 @@
   "via": "greenhouse"
  },
  "Netflix": {
-  "error": "HTTPError: HTTP Error 429: TOO MANY REQUESTS",
-  "ok": false,
+  "matched": 1,
+  "ok": true,
+  "total": 180,
   "via": "eightfold"
  },
  "New Relic": {
@@ -374,7 +375,7 @@
  "PayPal": {
   "matched": 0,
   "ok": true,
-  "total": 378,
+  "total": 380,
   "via": "workday"
  },
  "Payoneer": {
@@ -480,7 +481,7 @@
  "Toast": {
   "matched": 4,
   "ok": true,
-  "total": 298,
+  "total": 297,
   "via": "greenhouse"
  },
  "Trustpilot": {
@@ -521,7 +522,7 @@
  "Wolt": {
   "matched": 1,
   "ok": true,
-  "total": 185,
+  "total": 184,
   "via": "greenhouse"
  },
  "Xendit": {
