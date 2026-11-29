@@ -1,13 +1,13 @@
 {
-"blocked_until": "2026-11-29T00:33Z",
+"blocked_until": "2026-11-29T05:22Z",
 "health": {
-"calls": 4,
-"cards": 30,
+"calls": 2,
+"cards": 10,
 "errors": 1,
 "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-"new": 20,
+"new": 10,
 "rate_limited": true,
-"requests": 4,
+"requests": 2,
 "window_min": 1440
 },
 "jobs": {
@@ -28,24 +28,6 @@
 "tier": 2,
 "title": "Product Owner (UX)",
 "url": "https://www.linkedin.com/jobs/view/3811296961/",
-"visa": ""
-},
-"4291614422": {
-"company": "AXA Group Operations",
-"dup": false,
-"first_seen_at": "2026-11-22T04:10Z",
-"id": "4291614422",
-"level": "unlevelled",
-"location": "Madrid, Community of Madrid, Spain",
-"posted": "2026-11-21",
-"posted_ts": "2026-11-21T19:10Z",
-"regions": [
-"Europe"
-],
-"score": 54,
-"tier": 3,
-"title": "Agile Risk Operation Center Product Owner",
-"url": "https://www.linkedin.com/jobs/view/4291614422/",
 "visa": ""
 },
 "4310349261": {
@@ -100,6 +82,24 @@
 "tier": 3,
 "title": "Product Manager of AI Applications, Global Public Sector",
 "url": "https://www.linkedin.com/jobs/view/4363534320/",
+"visa": ""
+},
+"4375229829": {
+"company": "bp",
+"dup": false,
+"first_seen_at": "2026-11-29T04:42Z",
+"id": "4375229829",
+"level": "reach",
+"location": "Singapore, Singapore",
+"posted": "2026-11-28",
+"posted_ts": "2026-11-28T10:42Z",
+"regions": [
+"Singapore"
+],
+"score": 51,
+"tier": 3,
+"title": "Staff Product Manager — AI-Enabled Shipping Digital Solutions",
+"url": "https://www.linkedin.com/jobs/view/4375229829/",
 "visa": ""
 },
 "4377064413": {
@@ -172,6 +172,24 @@
 "tier": 3,
 "title": "Senior Principal AI Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4402439092/",
+"visa": ""
+},
+"4405925717": {
+"company": "AvePoint",
+"dup": false,
+"first_seen_at": "2026-11-29T04:42Z",
+"id": "4405925717",
+"level": "unlevelled",
+"location": "Singapore",
+"posted": "2026-11-28",
+"posted_ts": "2026-11-28T18:42Z",
+"regions": [
+"Singapore"
+],
+"score": 51,
+"tier": 3,
+"title": "Product Manager (Technical)",
+"url": "https://www.linkedin.com/jobs/view/4405925717/",
 "visa": ""
 },
 "4408178719": {
@@ -334,6 +352,24 @@
 "tier": 3,
 "title": "Finance Senior Product Owner",
 "url": "https://www.linkedin.com/jobs/view/4424238508/",
+"visa": ""
+},
+"4425587598": {
+"company": "GovTech Singapore",
+"dup": false,
+"first_seen_at": "2026-11-29T04:42Z",
+"id": "4425587598",
+"level": "senior",
+"location": "Singapore, Singapore",
+"posted": "2026-11-28",
+"posted_ts": "2026-11-28T15:42Z",
+"regions": [
+"Singapore"
+],
+"score": 67,
+"tier": 3,
+"title": "Senior Product Manager, CCYC",
+"url": "https://www.linkedin.com/jobs/view/4425587598/",
 "visa": ""
 },
 "4425819577": {
@@ -875,22 +911,22 @@
 "url": "https://www.linkedin.com/jobs/view/4452395367/",
 "visa": ""
 },
-"4457299638": {
-"company": "Deel",
+"4452998664": {
+"company": "GovTech Singapore",
 "dup": false,
-"first_seen_at": "2026-11-22T04:10Z",
-"id": "4457299638",
+"first_seen_at": "2026-11-29T04:42Z",
+"id": "4452998664",
 "level": "senior",
-"location": "Spain",
-"posted": "2026-11-21",
-"posted_ts": "2026-11-21T14:10Z",
+"location": "Singapore, Singapore",
+"posted": "2026-11-28",
+"posted_ts": "2026-11-28T16:42Z",
 "regions": [
-"Europe"
+"Singapore"
 ],
-"score": 70,
+"score": 67,
 "tier": 3,
-"title": "Senior Product Manager II - Platform",
-"url": "https://www.linkedin.com/jobs/view/4457299638/",
+"title": "Senior / Product Manager (AGD)",
+"url": "https://www.linkedin.com/jobs/view/4452998664/",
 "visa": ""
 },
 "4458408069": {
@@ -1089,6 +1125,24 @@
 "tier": 1,
 "title": "Product Manager – Compliance Digital Tools, AWS Environmental",
 "url": "https://www.linkedin.com/jobs/view/4461235880/",
+"visa": ""
+},
+"4461765488": {
+"company": "Klook",
+"dup": false,
+"first_seen_at": "2026-11-29T04:42Z",
+"id": "4461765488",
+"level": "senior",
+"location": "Singapore, Singapore",
+"posted": "2026-11-28",
+"posted_ts": "2026-11-28T11:42Z",
+"regions": [
+"Singapore"
+],
+"score": 67,
+"tier": 3,
+"title": "Senior Product Manager, User Journey",
+"url": "https://www.linkedin.com/jobs/view/4461765488/",
 "visa": ""
 },
 "4461785604": {
@@ -1955,6 +2009,24 @@
 "url": "https://www.linkedin.com/jobs/view/4477201986/",
 "visa": ""
 },
+"4477333138": {
+"company": "UST",
+"dup": false,
+"first_seen_at": "2026-11-29T04:42Z",
+"id": "4477333138",
+"level": "senior",
+"location": "Singapore",
+"posted": "2026-11-28",
+"posted_ts": "2026-11-28T09:42Z",
+"regions": [
+"Singapore"
+],
+"score": 67,
+"tier": 3,
+"title": "Artificial Intelligence Governance Product Lead (AI Product Lead)",
+"url": "https://www.linkedin.com/jobs/view/4477333138/",
+"visa": ""
+},
 "4477340526": {
 "company": "Skip",
 "dup": false,
@@ -1989,25 +2061,6 @@
 "tier": 3,
 "title": "Product Manager / Director, TradingView (Growth & Trading Experience)",
 "url": "https://www.linkedin.com/jobs/view/4477507539/",
-"visa": ""
-},
-"4477634366": {
-"company": "Samsung Australia",
-"dup": false,
-"first_seen_at": "2026-11-22T04:10Z",
-"id": "4477634366",
-"level": "senior",
-"location": "Sydney, New South Wales, Australia",
-"posted": "2026-11-21",
-"posted_ts": "2026-11-21T10:10Z",
-"regions": [
-"UK",
-"Australia"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager - Home Appliance",
-"url": "https://www.linkedin.com/jobs/view/4477634366/",
 "visa": ""
 },
 "4477645922": {
@@ -2062,24 +2115,6 @@
 "tier": 3,
 "title": "Senior Product Manager - Tech, Prime Video Commerce",
 "url": "https://www.linkedin.com/jobs/view/4477837606/",
-"visa": ""
-},
-"4477878715": {
-"company": "N26",
-"dup": true,
-"first_seen_at": "2026-11-22T04:10Z",
-"id": "4477878715",
-"level": "senior",
-"location": "Barcelona, Catalonia, Spain",
-"posted": "2026-11-21",
-"posted_ts": "2026-11-21T14:10Z",
-"regions": [
-"Europe"
-],
-"score": 83,
-"tier": 2,
-"title": "Lead Technical Product Manager — Machine Learning Platform",
-"url": "https://www.linkedin.com/jobs/view/4477878715/",
 "visa": ""
 },
 "4477982022": {
@@ -2370,6 +2405,24 @@
 "url": "https://www.linkedin.com/jobs/view/4479258036/",
 "visa": ""
 },
+"4479361456": {
+"company": "Micron Technology",
+"dup": false,
+"first_seen_at": "2026-11-29T04:42Z",
+"id": "4479361456",
+"level": "reach",
+"location": "Singapore, Singapore",
+"posted": "2026-11-28",
+"posted_ts": "2026-11-28T09:42Z",
+"regions": [
+"Singapore"
+],
+"score": 51,
+"tier": 3,
+"title": "Senior/Staff AI Product Owner, SMAI",
+"url": "https://www.linkedin.com/jobs/view/4479361456/",
+"visa": ""
+},
 "4479503345": {
 "company": "Purplle.com",
 "dup": false,
@@ -2586,24 +2639,6 @@
 "url": "https://www.linkedin.com/jobs/view/4480798157/",
 "visa": ""
 },
-"4483050951": {
-"company": "Veriff",
-"dup": false,
-"first_seen_at": "2026-11-22T04:10Z",
-"id": "4483050951",
-"level": "senior",
-"location": "Spain",
-"posted": "2026-11-21",
-"posted_ts": "2026-11-21T14:10Z",
-"regions": [
-"Europe"
-],
-"score": 70,
-"tier": 3,
-"title": "Lead Product Manager, Veriff Network",
-"url": "https://www.linkedin.com/jobs/view/4483050951/",
-"visa": ""
-},
 "4483309428": {
 "company": "Thales",
 "dup": false,
@@ -2748,24 +2783,6 @@
 "url": "https://www.linkedin.com/jobs/view/4484651684/",
 "visa": ""
 },
-"4484832846": {
-"company": "Netwealth - See Wealth Differently (ASX:NWL)",
-"dup": false,
-"first_seen_at": "2026-11-22T04:10Z",
-"id": "4484832846",
-"level": "senior",
-"location": "Melbourne, Victoria, Australia",
-"posted": "2026-11-21",
-"posted_ts": "2026-11-21T11:10Z",
-"regions": [
-"Australia"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager - Paradino",
-"url": "https://www.linkedin.com/jobs/view/4484832846/",
-"visa": ""
-},
 "4484837387": {
 "company": "OCBC",
 "dup": false,
@@ -2784,24 +2801,6 @@
 "url": "https://www.linkedin.com/jobs/view/4484837387/",
 "visa": ""
 },
-"4484859497": {
-"company": "Preply",
-"dup": false,
-"first_seen_at": "2026-11-22T04:10Z",
-"id": "4484859497",
-"level": "reach",
-"location": "Barcelona, Catalonia, Spain",
-"posted": "2026-11-21",
-"posted_ts": "2026-11-21T16:10Z",
-"regions": [
-"Europe"
-],
-"score": 54,
-"tier": 3,
-"title": "Staff Product Manager - Preply Pro and Strategic Projects",
-"url": "https://www.linkedin.com/jobs/view/4484859497/",
-"visa": ""
-},
 "4484870063": {
 "company": "XTB online investing",
 "dup": false,
@@ -2818,42 +2817,6 @@
 "tier": 3,
 "title": "Product Manager (Conversion)",
 "url": "https://www.linkedin.com/jobs/view/4484870063/",
-"visa": ""
-},
-"4484880122": {
-"company": "Fundraise Up",
-"dup": false,
-"first_seen_at": "2026-11-22T04:10Z",
-"id": "4484880122",
-"level": "senior",
-"location": "Spain",
-"posted": "2026-11-21",
-"posted_ts": "2026-11-21T14:10Z",
-"regions": [
-"Europe"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager, Peer-to-Peer Events",
-"url": "https://www.linkedin.com/jobs/view/4484880122/",
-"visa": ""
-},
-"4484897080": {
-"company": "Fundraise Up",
-"dup": false,
-"first_seen_at": "2026-11-22T04:10Z",
-"id": "4484897080",
-"level": "senior",
-"location": "Spain",
-"posted": "2026-11-21",
-"posted_ts": "2026-11-21T14:10Z",
-"regions": [
-"Europe"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager, In-Person Giving",
-"url": "https://www.linkedin.com/jobs/view/4484897080/",
 "visa": ""
 },
 "4484983589": {
@@ -3252,6 +3215,24 @@
 "tier": 3,
 "title": "Product Manager, AI",
 "url": "https://www.linkedin.com/jobs/view/4486198111/",
+"visa": ""
+},
+"4486257318": {
+"company": "Airwallex",
+"dup": true,
+"first_seen_at": "2026-11-29T04:42Z",
+"id": "4486257318",
+"level": "senior",
+"location": "Singapore, Singapore",
+"posted": "2026-11-28",
+"posted_ts": "2026-11-28T11:42Z",
+"regions": [
+"Singapore"
+],
+"score": 80,
+"tier": 2,
+"title": "Senior Product Manager, Business Accounts",
+"url": "https://www.linkedin.com/jobs/view/4486257318/",
 "visa": ""
 },
 "4486332218": {
@@ -3975,6 +3956,24 @@
 "url": "https://www.linkedin.com/jobs/view/4488162962/",
 "visa": ""
 },
+"4488183247": {
+"company": "Global Payments Inc.",
+"dup": false,
+"first_seen_at": "2026-11-29T04:42Z",
+"id": "4488183247",
+"level": "senior",
+"location": "Singapore, Singapore",
+"posted": "2026-11-28",
+"posted_ts": "2026-11-28T14:42Z",
+"regions": [
+"Singapore"
+],
+"score": 67,
+"tier": 3,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4488183247/",
+"visa": ""
+},
 "4488408577": {
 "company": "Parloa",
 "dup": true,
@@ -4333,24 +4332,6 @@
 "tier": 3,
 "title": "Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4492132619/",
-"visa": ""
-},
-"4492313938": {
-"company": "Eaton",
-"dup": false,
-"first_seen_at": "2026-11-22T04:10Z",
-"id": "4492313938",
-"level": "unlevelled",
-"location": "Rowville, Victoria, Australia",
-"posted": "2026-11-21",
-"posted_ts": "2026-11-21T23:10Z",
-"regions": [
-"Australia"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager - Busway",
-"url": "https://www.linkedin.com/jobs/view/4492313938/",
 "visa": ""
 },
 "4492333203": {
@@ -5072,42 +5053,6 @@
 "url": "https://www.linkedin.com/jobs/view/4493094090/",
 "visa": ""
 },
-"4493112764": {
-"company": "HotDoc",
-"dup": false,
-"first_seen_at": "2026-11-22T04:10Z",
-"id": "4493112764",
-"level": "senior",
-"location": "Melbourne, Victoria, Australia",
-"posted": "2026-11-22",
-"posted_ts": "2026-11-22T01:10Z",
-"regions": [
-"Australia"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4493112764/",
-"visa": ""
-},
-"4493116440": {
-"company": "Betty",
-"dup": false,
-"first_seen_at": "2026-11-22T04:10Z",
-"id": "4493116440",
-"level": "senior",
-"location": "Greater Sydney Area",
-"posted": "2026-11-22",
-"posted_ts": "2026-11-22T02:10Z",
-"regions": [
-"Australia"
-],
-"score": 50,
-"tier": 3,
-"title": "Senior Product Manager, AI for Construction Contracts · 2 days a week · Remote",
-"url": "https://www.linkedin.com/jobs/view/4493116440/",
-"visa": ""
-},
 "4493121161": {
 "company": "Jobster",
 "dup": false,
@@ -5198,60 +5143,6 @@
 "url": "https://www.linkedin.com/jobs/view/4493296047/",
 "visa": ""
 },
-"4493297198": {
-"company": "BD",
-"dup": false,
-"first_seen_at": "2026-11-22T04:10Z",
-"id": "4493297198",
-"level": "unlevelled",
-"location": "L'Hospitalet de Llobregat, Catalonia, Spain",
-"posted": "2026-11-21",
-"posted_ts": "2026-11-21T19:10Z",
-"regions": [
-"Europe"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager Urology & Critical Care",
-"url": "https://www.linkedin.com/jobs/view/4493297198/",
-"visa": ""
-},
-"4493299183": {
-"company": "BD",
-"dup": false,
-"first_seen_at": "2026-11-22T04:10Z",
-"id": "4493299183",
-"level": "unlevelled",
-"location": "San Agustín del Guadalix, Community of Madrid, Spain",
-"posted": "2026-11-21",
-"posted_ts": "2026-11-21T19:10Z",
-"regions": [
-"Europe"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager Urology & Critical Care",
-"url": "https://www.linkedin.com/jobs/view/4493299183/",
-"visa": ""
-},
-"4493307675": {
-"company": "Commonwealth Bank",
-"dup": false,
-"first_seen_at": "2026-11-22T04:10Z",
-"id": "4493307675",
-"level": "senior",
-"location": "Melbourne, Victoria, Australia",
-"posted": "2026-11-22",
-"posted_ts": "2026-11-22T01:10Z",
-"regions": [
-"Australia"
-],
-"score": 70,
-"tier": 3,
-"title": "Product Lead",
-"url": "https://www.linkedin.com/jobs/view/4493307675/",
-"visa": ""
-},
 "4493310801": {
 "company": "Valarian",
 "dup": false,
@@ -5268,24 +5159,6 @@
 "tier": 3,
 "title": "Senior Technical Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4493310801/",
-"visa": ""
-},
-"4493312329": {
-"company": "ABB",
-"dup": false,
-"first_seen_at": "2026-11-22T04:10Z",
-"id": "4493312329",
-"level": "unlevelled",
-"location": "Sant Quirze del Vallès, Catalonia, Spain",
-"posted": "2026-11-21",
-"posted_ts": "2026-11-21T23:10Z",
-"regions": [
-"Europe"
-],
-"score": 54,
-"tier": 3,
-"title": "Global Product Manager – Physical AI Engineering & Simulation",
-"url": "https://www.linkedin.com/jobs/view/4493312329/",
 "visa": ""
 },
 "4493320652": {
@@ -9219,10 +9092,28 @@
 "title": "(Senior) Product Manager (m/f/d) - zvoove Insights",
 "url": "https://www.linkedin.com/jobs/view/4496050203/",
 "visa": ""
+},
+"4496059524": {
+"company": "Coins.ph",
+"dup": false,
+"first_seen_at": "2026-11-29T04:42Z",
+"id": "4496059524",
+"level": "reach",
+"location": "Singapore, Singapore",
+"posted": "2026-11-29",
+"posted_ts": "2026-11-29T04:17Z",
+"regions": [
+"Singapore"
+],
+"score": 51,
+"tier": 3,
+"title": "Principal Product Manager - Compliance / AML / Risk Platform",
+"url": "https://www.linkedin.com/jobs/view/4496059524/",
+"visa": ""
 }
 },
-"last_block_ping": "2026-11-28T18:29Z",
-"last_rollup": "2026-11-28T10:41Z",
+"last_block_ping": "2026-11-29T04:42Z",
+"last_rollup": "2026-11-29T04:42Z",
 "last_scan": "2026-11-17T22:05Z",
-"updated": "2026-11-28T23:53Z"
+"updated": "2026-11-29T04:42Z"
 }
