@@ -44,7 +44,7 @@
  "Amazon": {
   "matched": 91,
   "ok": true,
-  "total": 169,
+  "total": 168,
   "via": "amazon"
  },
  "Anthropic": {
@@ -103,7 +103,7 @@
  "Cloudflare": {
   "matched": 4,
   "ok": true,
-  "total": 533,
+  "total": 532,
   "via": "greenhouse"
  },
  "Cohere": {
@@ -121,7 +121,7 @@
  "Datadog": {
   "matched": 1,
   "ok": true,
-  "total": 390,
+  "total": 392,
   "via": "greenhouse"
  },
  "Decagon": {
@@ -162,13 +162,13 @@
  "Elastic": {
   "matched": 21,
   "ok": true,
-  "total": 369,
+  "total": 376,
   "via": "greenhouse"
  },
  "ElevenLabs": {
   "matched": 0,
   "ok": true,
-  "total": 108,
+  "total": 109,
   "via": "ashby"
  },
  "Expedia Group": {
@@ -186,7 +186,7 @@
  "Genesys": {
   "matched": 3,
   "ok": true,
-  "total": 195,
+  "total": 192,
   "via": "workday"
  },
  "Geotab": {
@@ -222,7 +222,7 @@
  "Grab": {
   "matched": 9,
   "ok": true,
-  "total": 440,
+  "total": 439,
   "via": "smartrecruiters"
  },
  "Grafana Labs": {
@@ -274,7 +274,7 @@
  "Mastercard": {
   "matched": 5,
   "ok": true,
-  "total": 348,
+  "total": 343,
   "via": "workday"
  },
  "Meesho": {
@@ -297,7 +297,7 @@
  "Microsoft": {
   "matched": 5,
   "ok": true,
-  "total": 91,
+  "total": 90,
   "via": "microsoft"
  },
  "Moneybox": {
@@ -315,7 +315,7 @@
  "Monzo": {
   "matched": 1,
   "ok": true,
-  "total": 56,
+  "total": 55,
   "via": "greenhouse"
  },
  "N26": {
@@ -325,9 +325,8 @@
   "via": "greenhouse"
  },
  "Netflix": {
-  "matched": 1,
-  "ok": true,
-  "total": 182,
+  "error": "HTTPError: HTTP Error 429: TOO MANY REQUESTS",
+  "ok": false,
   "via": "eightfold"
  },
  "New Relic": {
@@ -522,7 +521,7 @@
  "Wolt": {
   "matched": 1,
   "ok": true,
-  "total": 183,
+  "total": 185,
   "via": "greenhouse"
  },
  "Xendit": {
@@ -545,7 +544,7 @@
  "Zendesk": {
   "matched": 2,
   "ok": true,
-  "total": 114,
+  "total": 115,
   "via": "workday"
  },
  "Zip": {
@@ -563,7 +562,7 @@
  "eBay": {
   "matched": 16,
   "ok": true,
-  "total": 204,
+  "total": 203,
   "via": "workday"
  },
  "loveholidays": {

@@ -1,6 +1,6 @@
 # SPM Job Radar
 
-_Updated 2026-11-28 02:44 UTC · 431 open matches · 8 new in the last 24h · 96/98 sources healthy_
+_Updated 2026-11-29 01:22 UTC · 431 open matches · 0 new in the last 24h · 95/98 sources healthy_
 
 Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa/relocation signal (±10) + freshness (10) + required experience (±) + domain fit with your background (up to 12). ⭐ = Tier-1 big tech. Full data: [`data/jobs.json`](data/jobs.json). How to use it: [PLAYBOOK.md](PLAYBOOK.md).
 
@@ -8,14 +8,7 @@ Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa
 
 | Score | Company | Role | Location | Visa | Posted |
 |---:|---|---|---|---|---|
-| 89 | ⭐ Google | [Senior Product Manager, Geo Local Data](https://www.google.com/about/careers/applications/jobs/results/115551454709588678-senior-product-manager-geo-local-data) | Bengaluru, Karnataka, India |  | 2026-11-27 |
-| 89 | Wise | [Product Lead, Wise for Banks](https://jobs.smartrecruiters.com/Wise/744000164040481) | London, , United Kingdom |  | 2026-11-27 |
-| 86 | Visa | [Senior Product Manager, Innovation, Asia Pacific](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/SG---Singapore/Senior-Product-Manager--Innovation--Asia-Pacific_REF090212W) | SG - Singapore |  | 2026-11-27 |
-| 86 | Wise | [Senior Product Manager, APAC Risk & Controls](https://jobs.smartrecruiters.com/Wise/744000163974329) | Singapore, , Singapore |  | 2026-11-27 |
-| 73 | n8n | [Group Product Manager - AI Experience](https://jobs.ashbyhq.com/n8n/e59937c7-8c6b-4023-83df-7f755accf6f7) | Germany; Bosnia; Norway; Estonia; Netherlands; Hungary; Port |  | 2026-11-27 |
-| 67 | ⭐ Microsoft | [Principal Product Manager](https://apply.careers.microsoft.com/careers/job/1970393557076498) | India, Telangana, Hyderabad |  | 2026-11-27 |
-| 52 | Visa | [Director, Product Manager AI and Innovation, Asia Pacific](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/SG---Singapore/Director--Innovation--Asia-Pacific_REF087222W-1) | SG - Singapore |  | 2026-11-27 |
-| 48 | Visa | [Director, Product Development/Management](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Director--Product-Development-Management_REF085045W) | IN - Bengaluru, India |  | 2026-11-27 |
+| – | – | nothing new yet | – | – | – |
 
 ## UK — 96 open
 
@@ -217,7 +210,6 @@ _…and 65 more in data/jobs.json_
 | 88 | ⭐ Amazon | [Sr. Technical Product Manager, Trust CX Innovations](https://www.amazon.jobs/en/jobs/10566206/sr-technical-product-manager-trust-cx-innovations) | Bengaluru, Karnataka, IND |  | 2026-10-01 |
 | 88 | ⭐ Amazon | [Sr. Product Manager-Tech, Amazon Supply Chain Services](https://www.amazon.jobs/en/jobs/10611660/sr-product-manager-tech-amazon-supply-chain-services) | Bengaluru, Karnataka, IND |  | 2026-11-25 |
 | 88 | Xendit | [Senior Product Manager - Payments Acceptance (Merchant of Record)](https://job-boards.greenhouse.io/xendit/jobs/8204621003) | Bangalore, India ; Jakarta, Indonesia; Kuala Lumpur, Malaysi |  | 2026-11-16 |
-| 87 | ⭐ Amazon | [Sr. Product Manager, WW MFN CSBA](https://www.amazon.jobs/en/jobs/10609572/sr-product-manager-ww-mfn-csba) | Bengaluru, Karnataka, IND |  | 2026-11-26 |
 | 84 | ⭐ Amazon | [Senior Product Manager, Alexa Automotive, Scaling Initiatives, Amazon Smart Vehicles](https://www.amazon.jobs/en/jobs/10469361/senior-product-manager-alexa-automotive-scaling-initiatives-amazon-smart-vehicles) | Bengaluru, Karnataka, IND |  | 2026-07-08 |
 | 84 | ⭐ Amazon | [Product Manager III, Returns with Amazon](https://www.amazon.jobs/en/jobs/10613910/product-manager-iii-returns-with-amazon) | Hyderabad, Telangana, IND |  | 2026-11-25 |
 | 84 | Xendit | [Senior Product Manager - XenPlatform](https://job-boards.greenhouse.io/xendit/jobs/8032565003) | Bangalore, India ; Jakarta, Indonesia; Kuala Lumpur, Malaysi |  | 2026-10-14 |
@@ -226,6 +218,7 @@ _…and 65 more in data/jobs.json_
 | 83 | ⭐ Amazon | [Product Manager-Tech III, Finance Automation](https://www.amazon.jobs/en/jobs/10442269/product-manager-tech-iii-finance-automation) | Bengaluru, Karnataka, IND |  | 2026-06-08 |
 | 83 | ⭐ Amazon | [Senior Product Manager - Tech, Global Transportation Technology Services](https://www.amazon.jobs/en/jobs/10504416/senior-product-manager-tech-global-transportation-technology-services) | Hyderabad, Telangana, IND |  | 2026-08-18 |
 | 83 | ⭐ Amazon | [Sr. Product Manager- Tech, Amazon Compliance Safety Services ](https://www.amazon.jobs/en/jobs/10586021/sr-product-manager-tech-amazon-compliance-safety-services) | Bengaluru, Karnataka, IND |  | 2026-11-16 |
+| 82 | ⭐ Amazon | [Sr. Product Manager, WW MFN CSBA](https://www.amazon.jobs/en/jobs/10609572/sr-product-manager-ww-mfn-csba) | Bengaluru, Karnataka, IND |  | 2026-11-26 |
 | 82 | ⭐ Atlassian | [Senior Product Manager](https://www.atlassian.com/company/careers/details/27274) | Bengaluru - India -   Bengaluru,  560071 India; Remote - Rem |  | 2026-10-20 |
 | 81 | Genesys | [Sr Product Manager, Cloud Voice and Media](https://genesys.wd1.myworkdayjobs.com/en-US/Genesys/job/Indiana-USA/Sr-Product-Manager--Cloud-Voice-and-Media_JR113132-1) | Indiana, USA; Texas, USA; Georgia, USA; North Carolina, USA |  | 2026-11-20 |
 | 81 | Nium | [Sr Product Manager - Payments Platform](https://jobs.lever.co/nium/1b8a2c56-d819-4fd9-8058-d0ecdce4fa12) | Bangalore; Mumbai |  | 2026-11-25 |
@@ -287,7 +280,7 @@ _…and 46 more in data/jobs.json_
 | Agoda | ok | 328 | 7 |
 | Airbnb | ok | 200 | 0 |
 | Airwallex | ok | 502 | 7 |
-| Amazon | ok | 169 | 91 |
+| Amazon | ok | 168 | 91 |
 | Anthropic | ok | 634 | 0 |
 | Apple | ok |  |  |
 | Asana | ok | 107 | 9 |
@@ -297,27 +290,27 @@ _…and 46 more in data/jobs.json_
 | Brex | ok | 266 | 2 |
 | Canva | ok | 32 | 0 |
 | Celonis | ok | 256 | 0 |
-| Cloudflare | ok | 533 | 4 |
+| Cloudflare | ok | 532 | 4 |
 | Cohere | ok | 121 | 2 |
 | Cresta | ok | 79 | 1 |
-| Datadog | ok | 390 | 1 |
+| Datadog | ok | 392 | 1 |
 | Decagon | ok | 101 | 1 |
 | Deliveroo | ok | 197 | 7 |
 | Delivery Hero | ok | 600 | 1 |
 | Deputy | ok | 1 | 0 |
 | Doctolib | ⚠️ HTTPError: HTTP Error 404: Not Found |  |  |
 | Ebury | ok | 171 | 4 |
-| Elastic | ok | 369 | 21 |
-| ElevenLabs | ok | 108 | 0 |
+| Elastic | ok | 376 | 21 |
+| ElevenLabs | ok | 109 | 0 |
 | Expedia Group | ok | 64 | 8 |
 | Fivetran | ok | 200 | 2 |
-| Genesys | ok | 195 | 3 |
+| Genesys | ok | 192 | 3 |
 | Geotab | ok | 52 | 5 |
 | GetYourGuide | ok | 0 | 0 |
 | GitLab | ok | 244 | 1 |
 | GoCardless | ok | 23 | 0 |
 | Google | ok | 54 | 10 |
-| Grab | ok | 440 | 9 |
+| Grab | ok | 439 | 9 |
 | Grafana Labs | ok | 137 | 6 |
 | Intercom | ok | 135 | 9 |
 | JetBrains | ok | 2 | 0 |
@@ -326,16 +319,16 @@ _…and 46 more in data/jobs.json_
 | LinkedIn | ok | 214 | 0 |
 | LinkedIn (all companies) | ok | 0 |  |
 | Lovable | ok | 78 | 4 |
-| Mastercard | ok | 348 | 5 |
+| Mastercard | ok | 343 | 5 |
 | Meesho | ok | 63 | 6 |
 | Mentimeter | ok | 11 | 0 |
 | Meta | ok |  |  |
-| Microsoft | ok | 91 | 5 |
+| Microsoft | ok | 90 | 5 |
 | Moneybox | ok | 18 | 1 |
 | MongoDB | ok | 424 | 8 |
-| Monzo | ok | 56 | 1 |
+| Monzo | ok | 55 | 1 |
 | N26 | ok | 27 | 3 |
-| Netflix | ok | 182 | 1 |
+| Netflix | ⚠️ HTTPError: HTTP Error 429: TOO MANY REQUESTS |  |  |
 | New Relic | ok | 42 | 0 |
 | Nium | ok | 37 | 4 |
 | Okta | ok | 360 | 5 |
@@ -368,14 +361,14 @@ _…and 46 more in data/jobs.json_
 | Visa | ok | 400 | 9 |
 | Wealthsimple | ok | 36 | 1 |
 | Wise | ok | 397 | 17 |
-| Wolt | ok | 183 | 1 |
+| Wolt | ok | 185 | 1 |
 | Xendit | ok | 19 | 4 |
 | Zalando | ok |  |  |
 | Zego | ok | 25 | 10 |
-| Zendesk | ok | 114 | 2 |
+| Zendesk | ok | 115 | 2 |
 | Zip | ok | 112 | 3 |
 | Zscaler | ok | 385 | 1 |
-| eBay | ok | 204 | 16 |
+| eBay | ok | 203 | 16 |
 | loveholidays | ok | 17 | 3 |
 | n8n | ok | 77 | 6 |
 
