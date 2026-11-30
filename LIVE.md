@@ -1,24 +1,26 @@
 # Live LinkedIn roles (last 48 hours, newest first)
 
-Updated 30 Nov 08:26 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
+Updated 30 Nov 18:20 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
 
 ## Target companies (0)
 
 | Posted (IST) | Company | Role | Where | Level | Score |
 |---|---|---|---|---|---|
 
-## Everyone else, every level except junior (59)
+## Everyone else, every level except junior (55)
 
 | Posted (IST) | Company | Role | Where | Level | Score |
 |---|---|---|---|---|---|
+| 30 Nov 11:20 | ADIB - Abu Dhabi Islamic Bank | [Product Manager - Home Finance](https://www.linkedin.com/jobs/view/4496306773/) | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | unlevelled | 54 |
 | 30 Nov 05:26 | Riverty | [(Senior) Product Manager Consumer Touchpoints (m/f/d)](https://www.linkedin.com/jobs/view/4496099396/) | Copenhagen, Capital Region of Denmark, Denmark | senior | 70 |
 | 30 Nov 04:26 | Hilti Group | [Product Owner (Data & AI)](https://www.linkedin.com/jobs/view/4494283955/) | Boulogne-Billancourt, Île-de-France, France | unlevelled | 54 |
 | 30 Nov 04:26 | VELUX | [Commercial Product Manager, Sloped Roof Windows](https://www.linkedin.com/jobs/view/4496094452/) | Hørsholm, Capital Region of Denmark, Denmark | unlevelled | 54 |
+| 30 Nov 00:20 | PHC Partners | [Head of Product Development](https://www.linkedin.com/jobs/view/4491613817/) | Dubai, United Arab Emirates | stretch | 48 |
 | 29 Nov 23:26 | Deutsche Telekom | [Cybersecurity Product Manager (m/f/d) T Business](https://www.linkedin.com/jobs/view/4496089194/) | Warsaw, Mazowieckie, Poland | unlevelled | 54 |
 | 29 Nov 21:26 | Groupe SII | [Technical Product Owner H/F](https://www.linkedin.com/jobs/view/4463326981/) | Caen, Normandy, France | unlevelled | 54 |
 | 29 Nov 20:26 | Hermès | [CDI - Data Product Manager Analytics & IA - Supply Chain (H/F)](https://www.linkedin.com/jobs/view/4415686632/) | Pantin, Île-de-France, France | unlevelled | 54 |
-| 29 Nov 19:26 | Wizz App | [Product Manager - Wizz](https://www.linkedin.com/jobs/view/4444917928/) | Paris, Île-de-France, France | unlevelled | 54 |
 | 29 Nov 19:26 | Extia | [Product Owner / Chef de Produit Agile Confirmé (F/H)](https://www.linkedin.com/jobs/view/4378281948/) | Niort, Nouvelle-Aquitaine, France | unlevelled | 54 |
+| 29 Nov 19:26 | Wizz App | [Product Manager - Wizz](https://www.linkedin.com/jobs/view/4444917928/) | Paris, Île-de-France, France | unlevelled | 54 |
 | 29 Nov 19:26 | InPost | [Product Owner - InPost Pay (f/m/d)](https://www.linkedin.com/jobs/view/4486685765/) | Warsaw, Mazowieckie, Poland | unlevelled | 54 |
 | 29 Nov 18:26 | Extia | [Product Owner (PO) / Chef de produit agile confirmé (H/F)](https://www.linkedin.com/jobs/view/4268408753/) | Rouen, Normandy, France | unlevelled | 54 |
 | 29 Nov 18:26 | Begun | [Expert Opportunity - Product Manager ($80/hr, up to $1,600/week)](https://www.linkedin.com/jobs/view/4453387769/) | Copenhagen, Capital Region of Denmark, Denmark | unlevelled | 54 |
@@ -63,10 +65,4 @@ Updated 30 Nov 08:26 IST. Scanned every 15 minutes across 21 countries. A leadin
 | 28 Nov 15:23 | GeneralMind | [Senior Product Manager (all genders)](https://www.linkedin.com/jobs/view/4495375018/) | Berlin, Berlin, Germany | senior | 70 |
 | 28 Nov 15:12 | UST | [Artificial Intelligence Governance Product Lead (AI Product Lead)](https://www.linkedin.com/jobs/view/4477333138/) | Singapore | senior | 67 |
 | 28 Nov 15:12 | Micron Technology | [Senior/Staff AI Product Owner, SMAI](https://www.linkedin.com/jobs/view/4479361456/) | Singapore, Singapore | reach | 51 |
-| 28 Nov 15:11 | Thumbtack | [Product Manager, Pro Integrations & Foundations](https://www.linkedin.com/jobs/view/4461112459/) | Victoria, British Columbia, Canada | unlevelled | 51 |
-| 28 Nov 15:11 | Kinaxis | [Senior Product Manager, AI Innovation Team, Operations Orchestration](https://www.linkedin.com/jobs/view/4488433392/) | Calgary, Alberta, Canada | senior | 71 |
-| 28 Nov 15:11 | Kinaxis | [Senior Product Manager, AI Innovation Team, Operations Orchestration](https://www.linkedin.com/jobs/view/4488438161/) | Halifax, Nova Scotia, Canada | senior | 71 |
 | 28 Nov 11:23 | Barclays | [Payments Product Manager – FIG Solutions](https://www.linkedin.com/jobs/view/4493873201/) | Frankfurt am Main, Hesse, Germany | unlevelled | 58 |
-| 28 Nov 11:11 | Hopper | [Senior Product Manager, Offers & Loyalty Partnerships](https://www.linkedin.com/jobs/view/4495346882/) | Toronto, Ontario, Canada | senior | 71 |
-| 27 Nov 20:11 | Blue J | [Product Manager](https://www.linkedin.com/jobs/view/4484491378/) | Toronto, Ontario, Canada | unlevelled | 51 |
-| 27 Nov 17:11 | RR | [Senior Product Manager – AI Agents – Global Legal Tech SaaS. Remote. – 20449](https://www.linkedin.com/jobs/view/4495284339/) | Toronto, Ontario, Canada | senior | 71 |

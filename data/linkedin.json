@@ -1,13 +1,13 @@
 {
-"blocked_until": "2026-11-30T03:36Z",
+"blocked_until": "2026-11-30T13:30Z",
 "health": {
-"calls": 5,
-"cards": 39,
+"calls": 2,
+"cards": 10,
 "errors": 1,
 "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-"new": 16,
+"new": 2,
 "rate_limited": true,
-"requests": 5,
+"requests": 2,
 "window_min": 1440
 },
 "jobs": {
@@ -1737,24 +1737,6 @@
 "tier": 3,
 "title": "Senior Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4476442548/",
-"visa": ""
-},
-"4476548257": {
-"company": "Netwealth - See Wealth Differently (ASX:NWL)",
-"dup": false,
-"first_seen_at": "2026-11-23T08:12Z",
-"id": "4476548257",
-"level": "senior",
-"location": "Melbourne, Victoria, Australia",
-"posted": "2026-11-23",
-"posted_ts": "2026-11-23T06:12Z",
-"regions": [
-"Australia"
-],
-"score": 74,
-"tier": 3,
-"title": "Senior Product Manager, Fraud",
-"url": "https://www.linkedin.com/jobs/view/4476548257/",
 "visa": ""
 },
 "4477087769": {
@@ -4064,6 +4046,24 @@
 "url": "https://www.linkedin.com/jobs/view/4491574184/",
 "visa": ""
 },
+"4491613817": {
+"company": "PHC Partners",
+"dup": false,
+"first_seen_at": "2026-11-30T12:50Z",
+"id": "4491613817",
+"level": "stretch",
+"location": "Dubai, United Arab Emirates",
+"posted": "2026-11-29",
+"posted_ts": "2026-11-29T18:50Z",
+"regions": [
+"Gulf"
+],
+"score": 48,
+"tier": 3,
+"title": "Head of Product Development",
+"url": "https://www.linkedin.com/jobs/view/4491613817/",
+"visa": ""
+},
 "4492008940": {
 "company": "Ebury",
 "dup": true,
@@ -4747,82 +4747,6 @@
 "url": "https://www.linkedin.com/jobs/view/4493376395/",
 "visa": ""
 },
-"4493391489": {
-"company": "Nuage Technology Group",
-"dup": false,
-"first_seen_at": "2026-11-23T08:12Z",
-"id": "4493391489",
-"level": "unlevelled",
-"location": "Sydney, New South Wales, Australia",
-"posted": "2026-11-22",
-"posted_ts": "2026-11-23T00:12Z",
-"regions": [
-"UK",
-"Australia"
-],
-"score": 54,
-"tier": 3,
-"title": "Technical Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4493391489/",
-"visa": ""
-},
-"4493392483": {
-"company": "CreditorWatch",
-"dup": false,
-"first_seen_at": "2026-11-23T08:12Z",
-"id": "4493392483",
-"level": "unlevelled",
-"location": "Sydney, New South Wales, Australia",
-"posted": "2026-11-25",
-"posted_ts": "2026-11-23T01:12Z",
-"regions": [
-"UK",
-"Australia"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4493392483/",
-"visa": ""
-},
-"4493395351": {
-"company": "AustCorp Executive",
-"dup": false,
-"first_seen_at": "2026-11-23T08:12Z",
-"id": "4493395351",
-"level": "unlevelled",
-"location": "Sydney, New South Wales, Australia",
-"posted": "2026-11-23",
-"posted_ts": "2026-11-23T01:12Z",
-"regions": [
-"UK",
-"Australia"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager - Orthopaedics - Sydney",
-"url": "https://www.linkedin.com/jobs/view/4493395351/",
-"visa": ""
-},
-"4493395409": {
-"company": "Commonwealth Bank",
-"dup": false,
-"first_seen_at": "2026-11-23T08:12Z",
-"id": "4493395409",
-"level": "unlevelled",
-"location": "Sydney, New South Wales, Australia",
-"posted": "2026-11-23",
-"posted_ts": "2026-11-23T01:12Z",
-"regions": [
-"UK",
-"Australia"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4493395409/",
-"visa": ""
-},
 "4493398113": {
 "company": "Central 1",
 "dup": false,
@@ -4967,24 +4891,6 @@
 "url": "https://www.linkedin.com/jobs/view/4493497525/",
 "visa": ""
 },
-"4493593600": {
-"company": "etrainu",
-"dup": false,
-"first_seen_at": "2026-11-23T08:12Z",
-"id": "4493593600",
-"level": "unlevelled",
-"location": "Brisbane City, Queensland, Australia",
-"posted": "2026-11-23",
-"posted_ts": "2026-11-23T06:12Z",
-"regions": [
-"Australia"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4493593600/",
-"visa": ""
-},
 "4493594877": {
 "company": "TASC Outsourcing",
 "dup": false,
@@ -5001,24 +4907,6 @@
 "tier": 3,
 "title": "Senior Digital Product Manager – Mobility (Rental, Leasing & Subscription)",
 "url": "https://www.linkedin.com/jobs/view/4493594877/",
-"visa": ""
-},
-"4493601579": {
-"company": "IAG",
-"dup": false,
-"first_seen_at": "2026-11-23T08:12Z",
-"id": "4493601579",
-"level": "unlevelled",
-"location": "Melbourne, Victoria, Australia",
-"posted": "2026-11-23",
-"posted_ts": "2026-11-23T05:12Z",
-"regions": [
-"Australia"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Owner, Technology",
-"url": "https://www.linkedin.com/jobs/view/4493601579/",
 "visa": ""
 },
 "4493602011": {
@@ -7425,7 +7313,7 @@
 "id": "4494997839",
 "level": "senior",
 "location": "Dubai, Dubai, United Arab Emirates",
-"posted": "2026-11-26",
+"posted": "2026-11-30",
 "posted_ts": "2026-11-26T09:23Z",
 "regions": [
 "Gulf"
@@ -8750,10 +8638,28 @@
 "title": "(Senior) Product Manager Consumer Touchpoints (m/f/d)",
 "url": "https://www.linkedin.com/jobs/view/4496099396/",
 "visa": ""
+},
+"4496306773": {
+"company": "ADIB - Abu Dhabi Islamic Bank",
+"dup": false,
+"first_seen_at": "2026-11-30T12:50Z",
+"id": "4496306773",
+"level": "unlevelled",
+"location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+"posted": "2026-11-30",
+"posted_ts": "2026-11-30T05:50Z",
+"regions": [
+"Gulf"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager - Home Finance",
+"url": "https://www.linkedin.com/jobs/view/4496306773/",
+"visa": ""
 }
 },
-"last_block_ping": "2026-11-29T21:30Z",
-"last_rollup": "2026-11-30T02:56Z",
+"last_block_ping": "2026-11-30T12:50Z",
+"last_rollup": "2026-11-30T12:50Z",
 "last_scan": "2026-11-17T22:05Z",
-"updated": "2026-11-30T02:56Z"
+"updated": "2026-11-30T12:50Z"
 }
