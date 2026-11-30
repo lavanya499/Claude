@@ -1,6 +1,6 @@
 # SPM Job Radar
 
-_Updated 2026-11-30 09:55 UTC · 434 open matches · 3 new in the last 24h · 95/98 sources healthy_
+_Updated 2026-11-30 23:26 UTC · 440 open matches · 8 new in the last 24h · 96/98 sources healthy_
 
 Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa/relocation signal (±10) + freshness (10) + required experience (±) + domain fit with your background (up to 12). ⭐ = Tier-1 big tech. Full data: [`data/jobs.json`](data/jobs.json). How to use it: [PLAYBOOK.md](PLAYBOOK.md).
 
@@ -8,20 +8,28 @@ Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa
 
 | Score | Company | Role | Location | Visa | Posted |
 |---:|---|---|---|---|---|
+| 99 | ⭐ Spotify | [Senior Product Manager - Core Experience, Playback](https://jobs.lever.co/spotify/2e14b737-4949-464f-85fe-424b15bc9b32) | London; Stockholm |  | 2026-11-30 |
+| 97 | ⭐ Amazon | [Senior Product Manager - Technical, Amazon Customer Service](https://www.amazon.jobs/en/jobs/10617123/senior-product-manager-technical-amazon-customer-service) | Toronto, Ontario, CAN |  | 2026-11-30 |
 | 96 | ⭐ Amazon | [Sr. Product Manager - Tech, Global Payroll Product](https://www.amazon.jobs/en/jobs/10616183/sr-product-manager-tech-global-payroll-product) | Barcelona, Catalonia, ESP |  | 2026-11-29 |
+| 89 | Visa | [Senior Product Manager, Multi-Currency Cards (Global FX & Cross-Border Issuer Solutions)](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/GB---London-United-Kingdom/Senior-Product-Manager--Global-FX---Cross-Border-Issuer-Solutions_REF087579W) | GB - London, United Kingdom |  | 2026-11-30 |
+| 89 | Wise | [Senior Product Manager, Wise Platform Fincrime](https://jobs.smartrecruiters.com/Wise/744000164279159) | London, , United Kingdom |  | 2026-11-30 |
 | 82 | Visa | [Senior Product Manager, Cyber Product Management](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Senior-Product-Manager--Cyber-Product-Management_REF085004W) | IN - Bengaluru, India |  | 2026-11-30 |
 | 73 | Qonto | [Staff Product Manager - Fincrime](https://jobs.ashbyhq.com/qonto/ad661aca-d7bc-47a9-9bcb-e9d772ef6ee9) | Paris, France; London, UK; Berlin, Germany; Milan, Italy; Ma |  | 2026-11-30 |
+| 63 | Wolt | [Product Manager, Discovery - Germany](https://job-boards.greenhouse.io/wolt/jobs/8429233) | Berlin, Germany |  | 2026-08-28 |
 
-## UK — 95 open
+## UK — 100 open
 
 | Score | Company | Role | Location | Visa | Posted |
 |---:|---|---|---|---|---|
+| 99 | ⭐ Spotify | [Senior Product Manager - Core Experience, Playback](https://jobs.lever.co/spotify/2e14b737-4949-464f-85fe-424b15bc9b32) | London; Stockholm |  | 2026-11-30 |
 | 91 | ⭐ Amazon | [Sr Product Manager, Technical, AWS Forward Deployed Engineering (FDE)](https://www.amazon.jobs/en/jobs/10576494/sr-product-manager-technical-aws-forward-deployed-engineering-fde) | London, England, GBR |  | 2026-10-12 |
 | 91 | ⭐ Amazon | [Sr Product Manager, Technical, AWS Forward Deployed Engineering (FDE)](https://www.amazon.jobs/en/jobs/10606798/sr-product-manager-technical-aws-forward-deployed-engineering-fde) | Sydney, New South Wales, AUS |  | 2026-11-19 |
 | 90 | ⭐ Amazon | [EU Sr. Product Manager, Customer Experience Improvement](https://www.amazon.jobs/en/jobs/10411403/eu-sr-product-manager-customer-experience-improvement) | London, England, GBR |  | 2026-05-05 |
 | 90 | ⭐ Amazon | [Senior Product Manager, EU FBA Support Operations](https://www.amazon.jobs/en/jobs/10609300/senior-product-manager-eu-fba-support-operations) | London, England, GBR |  | 2026-11-19 |
 | 90 | Deliveroo | [Senior Product Manager, Trust & Safety, Integrity and Fraud](https://job-boards.greenhouse.io/deliveroo/jobs/8206613) | London, United Kingdom - Deliveroo |  | 2026-11-04 |
 | 89 | ⭐ Spotify | [Senior Product Manager - Audiobooks Format Foundations](https://jobs.lever.co/spotify/e7b01c1e-4246-4f31-83ea-9219c8b22c83) | London; Stockholm |  | 2026-09-04 |
+| 89 | Visa | [Senior Product Manager, Multi-Currency Cards (Global FX & Cross-Border Issuer Solutions)](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/GB---London-United-Kingdom/Senior-Product-Manager--Global-FX---Cross-Border-Issuer-Solutions_REF087579W) | GB - London, United Kingdom |  | 2026-11-30 |
+| 89 | Wise | [Senior Product Manager, Wise Platform Fincrime](https://jobs.smartrecruiters.com/Wise/744000164279159) | London, , United Kingdom |  | 2026-11-30 |
 | 88 | Decagon | [Senior Agent Product Manager](https://jobs.ashbyhq.com/decagon/ee6c3e3f-b6ce-4945-a367-172d2b62ccf8) | London; United Kingdom |  | 2026-09-17 |
 | 88 | Expedia Group | [Product Manager III, Personalisation (InsurTech)](https://expedia.wd108.myworkdayjobs.com/en-US/search/job/UK---London/Product-Manager-III--InsurTech_R-110537-1) | UK - London |  | 2026-11-17 |
 | 86 | ⭐ Amazon | [Sr Product Manager - Technical, Tax Engine](https://www.amazon.jobs/en/jobs/10566360/sr-product-manager-technical-tax-engine) | London, England, GBR |  | 2026-10-01 |
@@ -73,11 +81,8 @@ Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa
 | 73 | Airwallex | [Product Lead, Agentic Payments Platform](https://jobs.ashbyhq.com/airwallex/a7108bf6-2e75-4688-85fc-f034d339d949) | UK - London; NL - Amsterdam; United Kingdom |  | 2026-06-24 |
 | 73 | ⭐ Spotify | [Principal Product Manager - Core Experience Platform](https://jobs.lever.co/spotify/73a83f73-2f59-4c82-bac3-7dfc5d3355ad) | London; Stockholm |  | 2026-10-05 |
 | 72 | Cresta | [Forward Deployed Product Manager - AI Agent (EMEA)](https://job-boards.greenhouse.io/cresta/jobs/5068157008) | United Kingdom (Remote) |  | 2026-01-13 |
-| 72 | Moneybox | [Product Manager - Transfers & Payments](https://jobs.ashbyhq.com/moneybox/248b29f4-2b81-4655-9914-4364bc914234) | London; Remote |  | 2026-10-15 |
-| 72 | eBay | [Product Manager, CRM Communications](https://ebay.wd5.myworkdayjobs.com/en-US/apply/job/London/Product-Manager--CRM-Communications_R0076092) | London |  | 2026-08-26 |
-| 70 | ⭐ Amazon | [Principal Product Manager - Tech, Global App Experience Client team (Living Room and Web)](https://www.amazon.jobs/en/jobs/10599726/principal-product-manager-tech-global-app-experience-client-team-living-room-and-web) | London, England, GBR |  | 2026-11-09 |
 
-_…and 35 more in data/jobs.json_
+_…and 40 more in data/jobs.json_
 
 ## Europe — 127 open
 
@@ -275,103 +280,103 @@ _…and 48 more in data/jobs.json_
 
 | Source | Status | Jobs scanned | Matches |
 |---|---|---:|---:|
-| 1Password | ok | 79 | 3 |
-| Adobe | ok | 266 | 3 |
-| Adyen | ok | 231 | 8 |
+| 1Password | ok | 83 | 3 |
+| Adobe | ok | 259 | 2 |
+| Adyen | ok | 234 | 8 |
 | Affirm | ok | 218 | 9 |
-| Agoda | ok | 322 | 7 |
-| Airbnb | ok | 198 | 0 |
-| Airwallex | ok | 505 | 7 |
-| Amazon | ok | 166 | 91 |
-| Anthropic | ok | 633 | 0 |
+| Agoda | ok | 321 | 7 |
+| Airbnb | ok | 193 | 0 |
+| Airwallex | ok | 503 | 7 |
+| Amazon | ok | 169 | 91 |
+| Anthropic | ok | 627 | 0 |
 | Apple | ok |  |  |
-| Asana | ok | 107 | 9 |
-| Atlassian | ok | 216 | 4 |
+| Asana | ok | 104 | 9 |
+| Atlassian | ok | 214 | 5 |
 | Bitpanda | ok | 38 | 8 |
 | Booking.com | ⚠️ RuntimeError: no jobs returned (LinkedIn fallback queued) |  |  |
-| Brex | ok | 262 | 2 |
+| Brex | ok | 268 | 2 |
 | Canva | ok | 32 | 0 |
-| Celonis | ok | 254 | 0 |
-| Cloudflare | ok | 536 | 4 |
-| Cohere | ok | 122 | 2 |
-| Cresta | ok | 79 | 1 |
+| Celonis | ok | 256 | 0 |
+| Cloudflare | ok | 538 | 3 |
+| Cohere | ok | 118 | 2 |
+| Cresta | ok | 73 | 1 |
 | Datadog | ok | 391 | 1 |
-| Decagon | ok | 101 | 1 |
-| Deliveroo | ok | 200 | 7 |
+| Decagon | ok | 94 | 1 |
+| Deliveroo | ok | 203 | 7 |
 | Delivery Hero | ok | 600 | 1 |
-| Deputy | ok | 1 | 0 |
+| Deputy | ok | 0 | 0 |
 | Doctolib | ⚠️ HTTPError: HTTP Error 404: Not Found |  |  |
 | Ebury | ok | 171 | 4 |
-| Elastic | ok | 369 | 21 |
-| ElevenLabs | ok | 104 | 0 |
-| Expedia Group | ok | 55 | 7 |
-| Fivetran | ok | 200 | 2 |
-| Genesys | ok | 189 | 3 |
-| Geotab | ok | 52 | 5 |
+| Elastic | ok | 368 | 21 |
+| ElevenLabs | ok | 106 | 0 |
+| Expedia Group | ok | 60 | 7 |
+| Fivetran | ok | 191 | 2 |
+| Genesys | ok | 187 | 2 |
+| Geotab | ok | 49 | 5 |
 | GetYourGuide | ok | 0 | 0 |
-| GitLab | ok | 244 | 1 |
+| GitLab | ok | 243 | 1 |
 | GoCardless | ok | 23 | 0 |
-| Google | ok | 53 | 10 |
-| Grab | ok | 434 | 8 |
-| Grafana Labs | ok | 136 | 6 |
-| Intercom | ok | 133 | 9 |
+| Google | ok | 52 | 10 |
+| Grab | ok | 432 | 8 |
+| Grafana Labs | ok | 133 | 6 |
+| Intercom | ok | 132 | 9 |
 | JetBrains | ok | 2 | 0 |
 | Klarna | ok |  |  |
 | LINE MAN Wongnai | ok |  |  |
-| LinkedIn | ok | 216 | 0 |
+| LinkedIn | ok | 215 | 0 |
 | LinkedIn (all companies) | ok | 0 |  |
 | Lovable | ok | 78 | 4 |
-| Mastercard | ok | 319 | 5 |
+| Mastercard | ok | 275 | 4 |
 | Meesho | ok | 60 | 6 |
-| Mentimeter | ok | 11 | 0 |
+| Mentimeter | ok | 12 | 0 |
 | Meta | ok |  |  |
-| Microsoft | ok | 89 | 6 |
-| Moneybox | ok | 17 | 1 |
-| MongoDB | ok | 423 | 8 |
-| Monzo | ok | 55 | 1 |
-| N26 | ok | 27 | 3 |
-| Netflix | ⚠️ HTTPError: HTTP Error 429: TOO MANY REQUESTS |  |  |
-| New Relic | ok | 42 | 0 |
+| Microsoft | ok | 77 | 5 |
+| Moneybox | ok | 14 | 1 |
+| MongoDB | ok | 417 | 8 |
+| Monzo | ok | 59 | 1 |
+| N26 | ok | 25 | 1 |
+| Netflix | ok | 180 | 1 |
+| New Relic | ok | 39 | 0 |
 | Nium | ok | 37 | 4 |
-| Okta | ok | 358 | 5 |
-| OpenAI | ok | 876 | 0 |
+| Okta | ok | 360 | 5 |
+| OpenAI | ok | 867 | 0 |
 | Oyster | ok | 15 | 1 |
 | Paddle | ok | 13 | 0 |
-| Parloa | ok | 39 | 1 |
-| PayPal | ok | 376 | 0 |
-| Payoneer | ok | 98 | 0 |
-| Pennylane | ok | 205 | 2 |
-| Qonto | ok | 71 | 3 |
-| Razorpay | ok | 21 | 4 |
+| Parloa | ok | 40 | 1 |
+| PayPal | ok | 384 | 0 |
+| Payoneer | ok | 99 | 0 |
+| Pennylane | ok | 207 | 2 |
+| Qonto | ok | 67 | 3 |
+| Razorpay | ok | 22 | 4 |
 | Revolut | ok |  |  |
-| Rubrik | ok | 237 | 1 |
+| Rubrik | ok | 240 | 1 |
 | Salesforce | ok | 400 | 3 |
-| Scale AI | ok | 158 | 3 |
+| Scale AI | ok | 157 | 3 |
 | ServiceNow | ok | 600 | 2 |
 | Shopee | ok |  |  |
-| Sierra | ok | 203 | 6 |
+| Sierra | ok | 201 | 6 |
 | Snyk | ok | 35 | 1 |
-| Spotify | ok | 98 | 9 |
-| Stripe | ok | 771 | 18 |
-| SumUp | ok | 337 | 3 |
+| Spotify | ok | 102 | 10 |
+| Stripe | ok | 767 | 18 |
+| SumUp | ok | 348 | 3 |
 | Synthesia | ok | 22 | 2 |
-| Tide | ok | 91 | 3 |
-| Toast | ok | 295 | 4 |
-| Trustpilot | ok | 35 | 0 |
-| Twilio | ok | 113 | 0 |
+| Tide | ok | 90 | 3 |
+| Toast | ok | 293 | 3 |
+| Trustpilot | ok | 34 | 0 |
+| Twilio | ok | 114 | 0 |
 | Uber | ok |  |  |
-| Visa | ok | 400 | 10 |
-| Wealthsimple | ok | 36 | 1 |
-| Wise | ok | 394 | 17 |
-| Wolt | ok | 186 | 1 |
+| Visa | ok | 400 | 11 |
+| Wealthsimple | ok | 35 | 1 |
+| Wise | ok | 391 | 18 |
+| Wolt | ok | 195 | 2 |
 | Xendit | ok | 18 | 4 |
 | Zalando | ok |  |  |
 | Zego | ok | 25 | 10 |
-| Zendesk | ok | 116 | 2 |
-| Zip | ok | 111 | 3 |
-| Zscaler | ok | 385 | 1 |
-| eBay | ok | 190 | 16 |
+| Zendesk | ok | 118 | 2 |
+| Zip | ok | 110 | 3 |
+| Zscaler | ok | 380 | 1 |
+| eBay | ok | 189 | 16 |
 | loveholidays | ok | 17 | 3 |
-| n8n | ok | 79 | 6 |
+| n8n | ok | 83 | 6 |
 
 </details>
