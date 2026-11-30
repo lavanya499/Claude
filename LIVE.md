@@ -1,21 +1,37 @@
 # Live LinkedIn roles (last 48 hours, newest first)
 
-Updated 30 Nov 03:00 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
+Updated 30 Nov 08:26 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
 
 ## Target companies (0)
 
 | Posted (IST) | Company | Role | Where | Level | Score |
 |---|---|---|---|---|---|
 
-## Everyone else, every level except junior (43)
+## Everyone else, every level except junior (59)
 
 | Posted (IST) | Company | Role | Where | Level | Score |
 |---|---|---|---|---|---|
+| 30 Nov 05:26 | Riverty | [(Senior) Product Manager Consumer Touchpoints (m/f/d)](https://www.linkedin.com/jobs/view/4496099396/) | Copenhagen, Capital Region of Denmark, Denmark | senior | 70 |
+| 30 Nov 04:26 | Hilti Group | [Product Owner (Data & AI)](https://www.linkedin.com/jobs/view/4494283955/) | Boulogne-Billancourt, Île-de-France, France | unlevelled | 54 |
+| 30 Nov 04:26 | VELUX | [Commercial Product Manager, Sloped Roof Windows](https://www.linkedin.com/jobs/view/4496094452/) | Hørsholm, Capital Region of Denmark, Denmark | unlevelled | 54 |
+| 29 Nov 23:26 | Deutsche Telekom | [Cybersecurity Product Manager (m/f/d) T Business](https://www.linkedin.com/jobs/view/4496089194/) | Warsaw, Mazowieckie, Poland | unlevelled | 54 |
+| 29 Nov 21:26 | Groupe SII | [Technical Product Owner H/F](https://www.linkedin.com/jobs/view/4463326981/) | Caen, Normandy, France | unlevelled | 54 |
+| 29 Nov 20:26 | Hermès | [CDI - Data Product Manager Analytics & IA - Supply Chain (H/F)](https://www.linkedin.com/jobs/view/4415686632/) | Pantin, Île-de-France, France | unlevelled | 54 |
+| 29 Nov 19:26 | Wizz App | [Product Manager - Wizz](https://www.linkedin.com/jobs/view/4444917928/) | Paris, Île-de-France, France | unlevelled | 54 |
+| 29 Nov 19:26 | Extia | [Product Owner / Chef de Produit Agile Confirmé (F/H)](https://www.linkedin.com/jobs/view/4378281948/) | Niort, Nouvelle-Aquitaine, France | unlevelled | 54 |
+| 29 Nov 19:26 | InPost | [Product Owner - InPost Pay (f/m/d)](https://www.linkedin.com/jobs/view/4486685765/) | Warsaw, Mazowieckie, Poland | unlevelled | 54 |
+| 29 Nov 18:26 | Extia | [Product Owner (PO) / Chef de produit agile confirmé (H/F)](https://www.linkedin.com/jobs/view/4268408753/) | Rouen, Normandy, France | unlevelled | 54 |
+| 29 Nov 18:26 | Begun | [Expert Opportunity - Product Manager ($80/hr, up to $1,600/week)](https://www.linkedin.com/jobs/view/4453387769/) | Copenhagen, Capital Region of Denmark, Denmark | unlevelled | 54 |
 | 29 Nov 18:19 | PUMA Group | [Senior Product Owner – Checkout](https://www.linkedin.com/jobs/view/4472072064/) | Herzogenaurach, Bavaria, Germany | senior | 70 |
 | 29 Nov 18:18 | Mind Detect | [Senior Product Manager – Investing](https://www.linkedin.com/jobs/view/4490437190/) | Berlin Metropolitan Area | senior | 70 |
+| 29 Nov 17:26 | Betclic Group | [Data Product Owner F/M (Hybrid)](https://www.linkedin.com/jobs/view/4462855695/) | Bordeaux, Nouvelle-Aquitaine, France | unlevelled | 54 |
 | 29 Nov 17:18 | Begun | [Expert Opportunity - Product Manager ($80/hr, up to $1,600/week)](https://www.linkedin.com/jobs/view/4453389717/) | Basel, Basel, Switzerland | unlevelled | 54 |
 | 29 Nov 17:18 | plancraft | [Senior AI Product Manager (f/m/d)](https://www.linkedin.com/jobs/view/4472071957/) | Greater Hamburg Area | senior | 70 |
 | 29 Nov 17:18 | Riverty | [(Senior) Product Manager Consumer Touchpoints (m/f/d)](https://www.linkedin.com/jobs/view/4485636164/) | Varbergs kommun, Halland County, Sweden | senior | 70 |
+| 29 Nov 16:26 | Medpace | [Product Manager (Research Engineer)](https://www.linkedin.com/jobs/view/4351880719/) | Lyon, Auvergne-Rhône-Alpes, France | unlevelled | 54 |
+| 29 Nov 15:26 | Cegid | [Product Manager - ERP - F/H/NB](https://www.linkedin.com/jobs/view/4463338865/) | Boulogne-Billancourt, Île-de-France, France | unlevelled | 54 |
+| 29 Nov 10:26 | Sii Poland | [Senior Technical Product Owner (f/m/x)](https://www.linkedin.com/jobs/view/4494278189/) | Toruń, Kujawsko-pomorskie, Poland | senior | 70 |
+| 29 Nov 10:26 | Sii Poland | [Senior Technical Product Owner (f/m/x)](https://www.linkedin.com/jobs/view/4494283049/) | Gdańsk, Pomorskie, Poland | senior | 70 |
 | 29 Nov 09:47 | Coins.ph | [Principal Product Manager - Compliance / AML / Risk Platform](https://www.linkedin.com/jobs/view/4496059524/) | Singapore, Singapore | reach | 51 |
 | 29 Nov 08:18 | GeneralMind | [Senior Product Manager (all genders)](https://www.linkedin.com/jobs/view/4494274037/) | Berlin, Berlin, Germany | senior | 70 |
 | ~29 Nov 05:23 | SoftProject | [Senior Product Manager (m/w/d)](https://www.linkedin.com/jobs/view/4496000097/) | Ettlingen, Baden-Württemberg, Germany | senior | 70 |
