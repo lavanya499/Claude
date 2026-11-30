@@ -1,6 +1,6 @@
 # SPM Job Radar
 
-_Updated 2026-11-30 00:24 UTC · 431 open matches · 1 new in the last 24h · 96/98 sources healthy_
+_Updated 2026-11-30 09:55 UTC · 434 open matches · 3 new in the last 24h · 95/98 sources healthy_
 
 Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa/relocation signal (±10) + freshness (10) + required experience (±) + domain fit with your background (up to 12). ⭐ = Tier-1 big tech. Full data: [`data/jobs.json`](data/jobs.json). How to use it: [PLAYBOOK.md](PLAYBOOK.md).
 
@@ -9,6 +9,8 @@ Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa
 | Score | Company | Role | Location | Visa | Posted |
 |---:|---|---|---|---|---|
 | 96 | ⭐ Amazon | [Sr. Product Manager - Tech, Global Payroll Product](https://www.amazon.jobs/en/jobs/10616183/sr-product-manager-tech-global-payroll-product) | Barcelona, Catalonia, ESP |  | 2026-11-29 |
+| 82 | Visa | [Senior Product Manager, Cyber Product Management](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Senior-Product-Manager--Cyber-Product-Management_REF085004W) | IN - Bengaluru, India |  | 2026-11-30 |
+| 73 | Qonto | [Staff Product Manager - Fincrime](https://jobs.ashbyhq.com/qonto/ad661aca-d7bc-47a9-9bcb-e9d772ef6ee9) | Paris, France; London, UK; Berlin, Germany; Milan, Italy; Ma |  | 2026-11-30 |
 
 ## UK — 95 open
 
@@ -77,7 +79,7 @@ Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa
 
 _…and 35 more in data/jobs.json_
 
-## Europe — 126 open
+## Europe — 127 open
 
 | Score | Company | Role | Location | Visa | Posted |
 |---:|---|---|---|---|---|
@@ -142,7 +144,7 @@ _…and 35 more in data/jobs.json_
 | 79 | Zego | [Lead AI Product Manager - Telematics, Portugal](https://jobs.ashbyhq.com/zego/1cd0488c-52e3-4bba-8c32-0c30b89ae741) | Portugal; Portugal; Remote |  | 2026-09-23 |
 | 79 | Zego | [Lead AI Product Manager - Product Vertical, Portugal](https://jobs.ashbyhq.com/zego/464ab4bb-69bf-4add-b5b5-60cd1b8957d4) | Portugal; Portugal; Remote |  | 2026-09-16 |
 
-_…and 66 more in data/jobs.json_
+_…and 67 more in data/jobs.json_
 
 ## Australia — 3 open
 
@@ -202,7 +204,7 @@ _…and 66 more in data/jobs.json_
 | 48 | Wise | [Director, Product Analytics (APAC)](https://jobs.smartrecruiters.com/Wise/744000154396550) | Singapore, , Singapore |  | 2026-10-08 |
 | 47 | Visa | [Director, Product Manager AI and Innovation, Asia Pacific](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/SG---Singapore/Director--Innovation--Asia-Pacific_REF087222W-1) | SG - Singapore |  | 2026-11-27 |
 
-## India — 106 open
+## India — 108 open
 
 | Score | Company | Role | Location | Visa | Posted |
 |---:|---|---|---|---|---|
@@ -220,6 +222,7 @@ _…and 66 more in data/jobs.json_
 | 83 | ⭐ Amazon | [Sr. Product Manager- Tech, Amazon Compliance Safety Services ](https://www.amazon.jobs/en/jobs/10586021/sr-product-manager-tech-amazon-compliance-safety-services) | Bengaluru, Karnataka, IND |  | 2026-11-16 |
 | 82 | ⭐ Amazon | [Sr. Product Manager, WW MFN CSBA](https://www.amazon.jobs/en/jobs/10609572/sr-product-manager-ww-mfn-csba) | Bengaluru, Karnataka, IND |  | 2026-11-26 |
 | 82 | ⭐ Atlassian | [Senior Product Manager](https://www.atlassian.com/company/careers/details/27274) | Bengaluru - India -   Bengaluru,  560071 India; Remote - Rem |  | 2026-10-20 |
+| 82 | Visa | [Senior Product Manager, Cyber Product Management](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Senior-Product-Manager--Cyber-Product-Management_REF085004W) | IN - Bengaluru, India |  | 2026-11-30 |
 | 81 | Genesys | [Sr Product Manager, Cloud Voice and Media](https://genesys.wd1.myworkdayjobs.com/en-US/Genesys/job/Indiana-USA/Sr-Product-Manager--Cloud-Voice-and-Media_JR113132-1) | Indiana, USA; Texas, USA; Georgia, USA; North Carolina, USA |  | 2026-11-20 |
 | 81 | Nium | [Sr Product Manager - Payments Platform](https://jobs.lever.co/nium/1b8a2c56-d819-4fd9-8058-d0ecdce4fa12) | Bangalore; Mumbai |  | 2026-11-25 |
 | 81 | eBay | [Sr. Product Manager, Digital Services AI](https://ebay.wd5.myworkdayjobs.com/en-US/apply/job/Bengaluru-India/Sr-Product-Manager--Digital-Services-AI_R0076494) | Bengaluru, India |  | 2026-10-01 |
@@ -265,84 +268,83 @@ _…and 66 more in data/jobs.json_
 | 77 | eBay | [Sr. Product Manager - Case Management](https://ebay.wd5.myworkdayjobs.com/en-US/apply/job/Bengaluru-India/Sr-Product-Manager---Case-Management_R0076320) | Bengaluru, India |  | 2026-08-31 |
 | 77 | eBay | [Senior Product Manager - Core Risk](https://ebay.wd5.myworkdayjobs.com/en-US/apply/job/Bengaluru-India/Senior-Product-Manager---Core-Risk_R0077062) | Bengaluru, India |  | 2026-10-15 |
 | 77 | eBay | [Senior Product Manager](https://ebay.wd5.myworkdayjobs.com/en-US/apply/job/Bengaluru-India/Senior-Product-Manager_R0077080) | Bengaluru, India |  | 2026-10-26 |
-| 76 | ⭐ Amazon | [Product Manager / Inventory Health Product, Amazon Now](https://www.amazon.jobs/en/jobs/10441689/product-manager-inventory-health-product-amazon-now) | Bengaluru, Karnataka, IND |  | 2026-06-08 |
 
-_…and 46 more in data/jobs.json_
+_…and 48 more in data/jobs.json_
 
 <details><summary>Source health</summary>
 
 | Source | Status | Jobs scanned | Matches |
 |---|---|---:|---:|
 | 1Password | ok | 79 | 3 |
-| Adobe | ok | 267 | 3 |
-| Adyen | ok | 233 | 8 |
+| Adobe | ok | 266 | 3 |
+| Adyen | ok | 231 | 8 |
 | Affirm | ok | 218 | 9 |
-| Agoda | ok | 328 | 7 |
-| Airbnb | ok | 199 | 0 |
-| Airwallex | ok | 503 | 7 |
-| Amazon | ok | 168 | 92 |
-| Anthropic | ok | 634 | 0 |
+| Agoda | ok | 322 | 7 |
+| Airbnb | ok | 198 | 0 |
+| Airwallex | ok | 505 | 7 |
+| Amazon | ok | 166 | 91 |
+| Anthropic | ok | 633 | 0 |
 | Apple | ok |  |  |
 | Asana | ok | 107 | 9 |
-| Atlassian | ok | 218 | 4 |
-| Bitpanda | ok | 36 | 8 |
+| Atlassian | ok | 216 | 4 |
+| Bitpanda | ok | 38 | 8 |
 | Booking.com | ⚠️ RuntimeError: no jobs returned (LinkedIn fallback queued) |  |  |
 | Brex | ok | 262 | 2 |
 | Canva | ok | 32 | 0 |
-| Celonis | ok | 256 | 0 |
-| Cloudflare | ok | 533 | 4 |
+| Celonis | ok | 254 | 0 |
+| Cloudflare | ok | 536 | 4 |
 | Cohere | ok | 122 | 2 |
 | Cresta | ok | 79 | 1 |
-| Datadog | ok | 392 | 1 |
+| Datadog | ok | 391 | 1 |
 | Decagon | ok | 101 | 1 |
-| Deliveroo | ok | 198 | 7 |
+| Deliveroo | ok | 200 | 7 |
 | Delivery Hero | ok | 600 | 1 |
 | Deputy | ok | 1 | 0 |
 | Doctolib | ⚠️ HTTPError: HTTP Error 404: Not Found |  |  |
 | Ebury | ok | 171 | 4 |
-| Elastic | ok | 375 | 21 |
-| ElevenLabs | ok | 107 | 0 |
-| Expedia Group | ok | 58 | 7 |
+| Elastic | ok | 369 | 21 |
+| ElevenLabs | ok | 104 | 0 |
+| Expedia Group | ok | 55 | 7 |
 | Fivetran | ok | 200 | 2 |
-| Genesys | ok | 191 | 3 |
+| Genesys | ok | 189 | 3 |
 | Geotab | ok | 52 | 5 |
 | GetYourGuide | ok | 0 | 0 |
 | GitLab | ok | 244 | 1 |
 | GoCardless | ok | 23 | 0 |
-| Google | ok | 54 | 10 |
-| Grab | ok | 436 | 9 |
-| Grafana Labs | ok | 137 | 6 |
-| Intercom | ok | 135 | 9 |
+| Google | ok | 53 | 10 |
+| Grab | ok | 434 | 8 |
+| Grafana Labs | ok | 136 | 6 |
+| Intercom | ok | 133 | 9 |
 | JetBrains | ok | 2 | 0 |
 | Klarna | ok |  |  |
 | LINE MAN Wongnai | ok |  |  |
-| LinkedIn | ok | 215 | 0 |
+| LinkedIn | ok | 216 | 0 |
 | LinkedIn (all companies) | ok | 0 |  |
 | Lovable | ok | 78 | 4 |
 | Mastercard | ok | 319 | 5 |
-| Meesho | ok | 63 | 6 |
+| Meesho | ok | 60 | 6 |
 | Mentimeter | ok | 11 | 0 |
 | Meta | ok |  |  |
-| Microsoft | ok | 89 | 5 |
-| Moneybox | ok | 18 | 1 |
-| MongoDB | ok | 424 | 8 |
+| Microsoft | ok | 89 | 6 |
+| Moneybox | ok | 17 | 1 |
+| MongoDB | ok | 423 | 8 |
 | Monzo | ok | 55 | 1 |
 | N26 | ok | 27 | 3 |
-| Netflix | ok | 178 | 1 |
+| Netflix | ⚠️ HTTPError: HTTP Error 429: TOO MANY REQUESTS |  |  |
 | New Relic | ok | 42 | 0 |
 | Nium | ok | 37 | 4 |
-| Okta | ok | 360 | 5 |
-| OpenAI | ok | 877 | 0 |
+| Okta | ok | 358 | 5 |
+| OpenAI | ok | 876 | 0 |
 | Oyster | ok | 15 | 1 |
 | Paddle | ok | 13 | 0 |
 | Parloa | ok | 39 | 1 |
-| PayPal | ok | 380 | 0 |
-| Payoneer | ok | 96 | 0 |
-| Pennylane | ok | 206 | 2 |
-| Qonto | ok | 68 | 2 |
-| Razorpay | ok | 23 | 4 |
+| PayPal | ok | 376 | 0 |
+| Payoneer | ok | 98 | 0 |
+| Pennylane | ok | 205 | 2 |
+| Qonto | ok | 71 | 3 |
+| Razorpay | ok | 21 | 4 |
 | Revolut | ok |  |  |
-| Rubrik | ok | 238 | 1 |
+| Rubrik | ok | 237 | 1 |
 | Salesforce | ok | 400 | 3 |
 | Scale AI | ok | 158 | 3 |
 | ServiceNow | ok | 600 | 2 |
@@ -351,25 +353,25 @@ _…and 46 more in data/jobs.json_
 | Snyk | ok | 35 | 1 |
 | Spotify | ok | 98 | 9 |
 | Stripe | ok | 771 | 18 |
-| SumUp | ok | 338 | 3 |
+| SumUp | ok | 337 | 3 |
 | Synthesia | ok | 22 | 2 |
-| Tide | ok | 94 | 3 |
-| Toast | ok | 296 | 4 |
+| Tide | ok | 91 | 3 |
+| Toast | ok | 295 | 4 |
 | Trustpilot | ok | 35 | 0 |
-| Twilio | ok | 114 | 0 |
+| Twilio | ok | 113 | 0 |
 | Uber | ok |  |  |
-| Visa | ok | 400 | 9 |
+| Visa | ok | 400 | 10 |
 | Wealthsimple | ok | 36 | 1 |
-| Wise | ok | 397 | 17 |
-| Wolt | ok | 182 | 1 |
-| Xendit | ok | 19 | 4 |
+| Wise | ok | 394 | 17 |
+| Wolt | ok | 186 | 1 |
+| Xendit | ok | 18 | 4 |
 | Zalando | ok |  |  |
 | Zego | ok | 25 | 10 |
-| Zendesk | ok | 115 | 2 |
-| Zip | ok | 112 | 3 |
+| Zendesk | ok | 116 | 2 |
+| Zip | ok | 111 | 3 |
 | Zscaler | ok | 385 | 1 |
-| eBay | ok | 193 | 16 |
+| eBay | ok | 190 | 16 |
 | loveholidays | ok | 17 | 3 |
-| n8n | ok | 77 | 6 |
+| n8n | ok | 79 | 6 |
 
 </details>
