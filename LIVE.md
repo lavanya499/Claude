@@ -1,6 +1,6 @@
 # Live LinkedIn roles (last 48 hours, newest first)
 
-Updated 04 Dec 15:21 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
+Updated 05 Dec 00:04 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
 
 ## Target companies (3)
 
@@ -10,16 +10,19 @@ Updated 04 Dec 15:21 IST. Scanned every 15 minutes across 21 countries. A leadin
 | 03 Dec 18:17 | ⭐ Google | [Product Manager, Google Wallet](https://www.linkedin.com/jobs/view/4489003928/) | Singapore | unlevelled | 81 |
 | 03 Dec 06:17 | Visa | [Sr. Product Manager, Digital Solutions Australia, New Zealand and Pacific Islands](https://www.linkedin.com/jobs/view/4497875280/) | Melbourne, Victoria, Australia | senior | 83 |
 
-## Everyone else, every level except junior (40)
+## Everyone else, every level except junior (43)
 
 | Posted (IST) | Company | Role | Where | Level | Score |
 |---|---|---|---|---|---|
+| 04 Dec 17:04 | Pandora | [Director, Product Management](https://www.linkedin.com/jobs/view/4463595506/) | Bangkok, Bangkok City, Thailand | stretch | 48 |
+| 04 Dec 13:04 | IBM Digital Talent for Business (IBMDT) | [Product Owner](https://www.linkedin.com/jobs/view/4495771983/) | Bangkok City, Thailand | unlevelled | 54 |
 | 04 Dec 12:21 | Commonwealth Bank | [Senior Product Manager](https://www.linkedin.com/jobs/view/4498501551/) | Sydney, New South Wales, Australia | senior | 70 |
 | 04 Dec 12:21 | Melbourne Airport | [Product Manager, Aviation Technology](https://www.linkedin.com/jobs/view/4498507092/) | Melbourne, Victoria, Australia | unlevelled | 54 |
-| 04 Dec 10:21 | iterate | [Senior Product Manager](https://www.linkedin.com/jobs/view/4497389143/) | Melbourne, Victoria, Australia | senior | 70 |
-| 04 Dec 10:21 | Westpac Institutional and Business | [Product Owner – Commodities, Electricity & Trade Financing](https://www.linkedin.com/jobs/view/4498279456/) | Sydney, New South Wales, Australia | unlevelled | 54 |
-| 04 Dec 10:21 | Cricket Australia | [Senior Product Manager](https://www.linkedin.com/jobs/view/4497389240/) | Melbourne, Victoria, Australia | senior | 70 |
+| 04 Dec 12:04 | social.plus | [Product Manager Lead](https://www.linkedin.com/jobs/view/4497386916/) | Bangkok City, Thailand | senior | 70 |
 | 04 Dec 10:21 | Fortescue | [Senior Digital Product Owner](https://www.linkedin.com/jobs/view/4497380653/) | Perth, Western Australia, Australia | senior | 70 |
+| 04 Dec 10:21 | iterate | [Senior Product Manager](https://www.linkedin.com/jobs/view/4497389143/) | Melbourne, Victoria, Australia | senior | 70 |
+| 04 Dec 10:21 | Cricket Australia | [Senior Product Manager](https://www.linkedin.com/jobs/view/4497389240/) | Melbourne, Victoria, Australia | senior | 70 |
+| 04 Dec 10:21 | Westpac Institutional and Business | [Product Owner – Commodities, Electricity & Trade Financing](https://www.linkedin.com/jobs/view/4498279456/) | Sydney, New South Wales, Australia | unlevelled | 54 |
 | 04 Dec 08:21 | KFC South Pacific (Yum! Brands Subsidiary) | [Product Manager – Planning Systems](https://www.linkedin.com/jobs/view/4497368839/) | Frenchs Forest, New South Wales, Australia | unlevelled | 54 |
 | 04 Dec 08:21 | Australia Post | [Product Owner - Integration](https://www.linkedin.com/jobs/view/4498269855/) | Cremorne, Victoria, Australia | unlevelled | 54 |
 | 03 Dec 22:18 | Lenovo | [Product Manager, Asia Pacific, Commercial Accessories](https://www.linkedin.com/jobs/view/4497180346/) | Petaling Jaya, Selangor, Malaysia | unlevelled | 54 |
