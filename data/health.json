@@ -37,19 +37,19 @@
  "Airwallex": {
   "matched": 7,
   "ok": true,
-  "total": 517,
+  "total": 519,
   "via": "ashby"
  },
  "Amazon": {
   "matched": 94,
   "ok": true,
-  "total": 194,
+  "total": 193,
   "via": "amazon"
  },
  "Anthropic": {
   "matched": 0,
   "ok": true,
-  "total": 663,
+  "total": 668,
   "via": "greenhouse"
  },
  "Apple": {
@@ -66,7 +66,7 @@
  "Atlassian": {
   "matched": 3,
   "ok": true,
-  "total": 210,
+  "total": 209,
   "via": "atlassian"
  },
  "Bitpanda": {
@@ -102,7 +102,7 @@
  "Cloudflare": {
   "matched": 2,
   "ok": true,
-  "total": 538,
+  "total": 539,
   "via": "greenhouse"
  },
  "Cohere": {
@@ -171,8 +171,9 @@
   "via": "ashby"
  },
  "Expedia Group": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 11,
+  "ok": true,
+  "total": 71,
   "via": "workday"
  },
  "Fivetran": {
@@ -230,7 +231,7 @@
  "Intercom": {
   "matched": 9,
   "ok": true,
-  "total": 128,
+  "total": 127,
   "via": "greenhouse"
  },
  "JetBrains": {
@@ -304,7 +305,7 @@
  "MongoDB": {
   "matched": 9,
   "ok": true,
-  "total": 433,
+  "total": 432,
   "via": "greenhouse"
  },
  "Monzo": {
@@ -320,8 +321,9 @@
   "via": "greenhouse"
  },
  "Netflix": {
-  "error": "HTTPError: HTTP Error 429: TOO MANY REQUESTS",
-  "ok": false,
+  "matched": 1,
+  "ok": true,
+  "total": 178,
   "via": "eightfold"
  },
  "New Relic": {
@@ -339,7 +341,7 @@
  "Okta": {
   "matched": 5,
   "ok": true,
-  "total": 361,
+  "total": 360,
   "via": "greenhouse"
  },
  "OpenAI": {
@@ -407,8 +409,9 @@
   "via": "greenhouse"
  },
  "Salesforce": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 4,
+  "ok": true,
+  "total": 400,
   "via": "workday"
  },
  "Scale AI": {
