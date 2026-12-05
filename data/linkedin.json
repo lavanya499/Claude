@@ -1,13 +1,13 @@
 {
-"blocked_until": "2026-12-05T02:01Z",
+"blocked_until": "2026-12-05T10:03Z",
 "health": {
-"calls": 1,
-"cards": 0,
+"calls": 5,
+"cards": 40,
 "errors": 1,
 "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-"new": 0,
+"new": 32,
 "rate_limited": true,
-"requests": 1,
+"requests": 5,
 "window_min": 1440
 },
 "jobs": {
@@ -117,6 +117,25 @@
 "tier": 3,
 "title": "Product Owner / Chef de Produit Agile Confirmé (F/H)",
 "url": "https://www.linkedin.com/jobs/view/4378281948/",
+"visa": ""
+},
+"4386653961": {
+"company": "Airwallex",
+"dup": true,
+"first_seen_at": "2026-12-05T09:23Z",
+"id": "4386653961",
+"level": "reach",
+"location": "Sydney, New South Wales, Australia",
+"posted": "2026-12-04",
+"posted_ts": "2026-12-04T11:24Z",
+"regions": [
+"UK",
+"Australia"
+],
+"score": 67,
+"tier": 2,
+"title": "Staff Product Manager, Yield",
+"url": "https://www.linkedin.com/jobs/view/4386653961/",
 "visa": ""
 },
 "4387399252": {
@@ -262,6 +281,25 @@
 "url": "https://www.linkedin.com/jobs/view/4434460279/",
 "visa": ""
 },
+"4434528312": {
+"company": "Macquarie Group",
+"dup": false,
+"first_seen_at": "2026-12-05T09:23Z",
+"id": "4434528312",
+"level": "unlevelled",
+"location": "Sydney, New South Wales, Australia",
+"posted": "2026-12-04",
+"posted_ts": "2026-12-04T14:24Z",
+"regions": [
+"UK",
+"Australia"
+],
+"score": 54,
+"tier": 3,
+"title": "Technical Product Owner",
+"url": "https://www.linkedin.com/jobs/view/4434528312/",
+"visa": ""
+},
 "4435045708": {
 "company": "OKX",
 "dup": false,
@@ -278,6 +316,60 @@
 "tier": 3,
 "title": "Product Manager / Director, Structured Products",
 "url": "https://www.linkedin.com/jobs/view/4435045708/",
+"visa": ""
+},
+"4437412771": {
+"company": "Critical Software",
+"dup": false,
+"first_seen_at": "2026-12-05T09:23Z",
+"id": "4437412771",
+"level": "senior",
+"location": "Lisbon, Lisbon, Portugal",
+"posted": "2026-12-04",
+"posted_ts": "2026-12-04T11:24Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager – Defence",
+"url": "https://www.linkedin.com/jobs/view/4437412771/",
+"visa": ""
+},
+"4437414714": {
+"company": "Critical Software",
+"dup": false,
+"first_seen_at": "2026-12-05T09:23Z",
+"id": "4437414714",
+"level": "senior",
+"location": "Porto, Porto, Portugal",
+"posted": "2026-12-04",
+"posted_ts": "2026-12-04T11:24Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager – Space",
+"url": "https://www.linkedin.com/jobs/view/4437414714/",
+"visa": ""
+},
+"4438438485": {
+"company": "ASSA ABLOY Group",
+"dup": false,
+"first_seen_at": "2026-12-05T09:23Z",
+"id": "4438438485",
+"level": "unlevelled",
+"location": "Águeda, Aveiro, Portugal",
+"posted": "2026-12-04",
+"posted_ts": "2026-12-04T13:24Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager Aluminum Hardware (M/F)",
+"url": "https://www.linkedin.com/jobs/view/4438438485/",
 "visa": ""
 },
 "4444917928": {
@@ -404,6 +496,60 @@
 "tier": 2,
 "title": "Product Manager (Identity & Access Management)",
 "url": "https://www.linkedin.com/jobs/view/4453701508/",
+"visa": ""
+},
+"4455714691": {
+"company": "Ignite Travel Group",
+"dup": false,
+"first_seen_at": "2026-12-05T09:23Z",
+"id": "4455714691",
+"level": "unlevelled",
+"location": "Queensland, Australia",
+"posted": "2026-12-04",
+"posted_ts": "2026-12-04T16:24Z",
+"regions": [
+"Australia"
+],
+"score": 54,
+"tier": 3,
+"title": "Travel Product Manager (My Cruises) - Broadbeach, QLD",
+"url": "https://www.linkedin.com/jobs/view/4455714691/",
+"visa": ""
+},
+"4456714291": {
+"company": "Dalux",
+"dup": false,
+"first_seen_at": "2026-12-05T09:23Z",
+"id": "4456714291",
+"level": "unlevelled",
+"location": "Copenhagen Municipality, Capital Region of Denmark, Denmark",
+"posted": "2026-12-04",
+"posted_ts": "2026-12-04T15:23Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager – Construction",
+"url": "https://www.linkedin.com/jobs/view/4456714291/",
+"visa": ""
+},
+"4458210113": {
+"company": "Dalux",
+"dup": false,
+"first_seen_at": "2026-12-05T09:23Z",
+"id": "4458210113",
+"level": "unlevelled",
+"location": "Copenhagen Municipality, Capital Region of Denmark, Denmark",
+"posted": "2026-12-04",
+"posted_ts": "2026-12-04T15:23Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager – AI",
+"url": "https://www.linkedin.com/jobs/view/4458210113/",
 "visa": ""
 },
 "4459985308": {
@@ -638,6 +784,25 @@
 "tier": 3,
 "title": "Senior Product Manager (Roadmap) - Star Trek Fleet Command",
 "url": "https://www.linkedin.com/jobs/view/4472403058/",
+"visa": ""
+},
+"4472925989": {
+"company": "UST",
+"dup": false,
+"first_seen_at": "2026-12-05T09:23Z",
+"id": "4472925989",
+"level": "unlevelled",
+"location": "Sydney, New South Wales, Australia",
+"posted": "2026-12-04",
+"posted_ts": "2026-12-04T10:24Z",
+"regions": [
+"UK",
+"Australia"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Owner",
+"url": "https://www.linkedin.com/jobs/view/4472925989/",
 "visa": ""
 },
 "4474713538": {
@@ -965,6 +1130,25 @@
 "url": "https://www.linkedin.com/jobs/view/4481532400/",
 "visa": ""
 },
+"4482474517": {
+"company": "Amazon",
+"dup": true,
+"first_seen_at": "2026-12-05T09:23Z",
+"id": "4482474517",
+"level": "unlevelled",
+"location": "Sydney, New South Wales, Australia",
+"posted": "2026-12-04",
+"posted_ts": "2026-12-04T16:24Z",
+"regions": [
+"UK",
+"Australia"
+],
+"score": 84,
+"tier": 1,
+"title": "Registration & Onboarding Product Manager, Sell on Amazon",
+"url": "https://www.linkedin.com/jobs/view/4482474517/",
+"visa": ""
+},
 "4483309428": {
 "company": "Thales",
 "dup": false,
@@ -1108,6 +1292,24 @@
 "tier": 3,
 "title": "Product Manager - Wound and Tissue Repair Product Management team",
 "url": "https://www.linkedin.com/jobs/view/4485761435/",
+"visa": ""
+},
+"4485802638": {
+"company": "Doxis",
+"dup": false,
+"first_seen_at": "2026-12-05T09:23Z",
+"id": "4485802638",
+"level": "senior",
+"location": "Portugal",
+"posted": "2026-12-04",
+"posted_ts": "2026-12-04T10:24Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager - CCM",
+"url": "https://www.linkedin.com/jobs/view/4485802638/",
 "visa": ""
 },
 "4485882030": {
@@ -1363,6 +1565,24 @@
 "url": "https://www.linkedin.com/jobs/view/4488456359/",
 "visa": ""
 },
+"4488536545": {
+"company": "the LEGO Group",
+"dup": false,
+"first_seen_at": "2026-12-05T09:23Z",
+"id": "4488536545",
+"level": "senior",
+"location": "Billund, Region of Southern Denmark, Denmark",
+"posted": "2026-12-04",
+"posted_ts": "2026-12-04T16:23Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Digital Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4488536545/",
+"visa": ""
+},
 "4488794770": {
 "company": "Fuse Energy",
 "dup": false,
@@ -1417,6 +1637,24 @@
 "tier": 3,
 "title": "Senior Product Owner - Advice D365 CRM",
 "url": "https://www.linkedin.com/jobs/view/4489059821/",
+"visa": ""
+},
+"4489115204": {
+"company": "Danske Bank",
+"dup": false,
+"first_seen_at": "2026-12-05T09:23Z",
+"id": "4489115204",
+"level": "unlevelled",
+"location": "Copenhagen, Capital Region of Denmark, Denmark",
+"posted": "2026-12-04",
+"posted_ts": "2026-12-04T18:23Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Owner for Open Banking in Customer and Sector Integrations Tribe",
+"url": "https://www.linkedin.com/jobs/view/4489115204/",
 "visa": ""
 },
 "4489141660": {
@@ -1507,6 +1745,42 @@
 "tier": 3,
 "title": "Product Manager AI",
 "url": "https://www.linkedin.com/jobs/view/4489283028/",
+"visa": ""
+},
+"4489445841": {
+"company": "Riverty",
+"dup": false,
+"first_seen_at": "2026-12-05T09:23Z",
+"id": "4489445841",
+"level": "senior",
+"location": "Copenhagen, Capital Region of Denmark, Denmark",
+"posted": "2026-12-04",
+"posted_ts": "2026-12-04T13:23Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "(Senior) Product Manager Consumer Touchpoints (m/f/d)",
+"url": "https://www.linkedin.com/jobs/view/4489445841/",
+"visa": ""
+},
+"4489514027": {
+"company": "Kraken",
+"dup": false,
+"first_seen_at": "2026-12-05T09:23Z",
+"id": "4489514027",
+"level": "senior",
+"location": "Portugal",
+"posted": "2026-12-04",
+"posted_ts": "2026-12-04T13:24Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Sr Product Manager - Virality, Referrals & KOL",
+"url": "https://www.linkedin.com/jobs/view/4489514027/",
 "visa": ""
 },
 "4489798347": {
@@ -1615,6 +1889,24 @@
 "tier": 3,
 "title": "Senior Product Manager – Investing",
 "url": "https://www.linkedin.com/jobs/view/4490437190/",
+"visa": ""
+},
+"4490747741": {
+"company": "Wrike",
+"dup": false,
+"first_seen_at": "2026-12-05T09:23Z",
+"id": "4490747741",
+"level": "senior",
+"location": "Lisbon, Lisbon, Portugal",
+"posted": "2026-12-04",
+"posted_ts": "2026-12-04T18:24Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager, AI Platform & Ecosystem",
+"url": "https://www.linkedin.com/jobs/view/4490747741/",
 "visa": ""
 },
 "4491613817": {
@@ -1957,6 +2249,24 @@
 "tier": 3,
 "title": "Senior Product Manager Hotel Partner Experience (m/w/d)",
 "url": "https://www.linkedin.com/jobs/view/4494558176/",
+"visa": ""
+},
+"4494860970": {
+"company": "Nobia",
+"dup": false,
+"first_seen_at": "2026-12-05T09:23Z",
+"id": "4494860970",
+"level": "unlevelled",
+"location": "Aarhus, Central Denmark Region, Denmark",
+"posted": "2026-12-04",
+"posted_ts": "2026-12-04T17:23Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager for INVITA",
+"url": "https://www.linkedin.com/jobs/view/4494860970/",
 "visa": ""
 },
 "4495284339": {
@@ -3182,6 +3492,24 @@
 "url": "https://www.linkedin.com/jobs/view/4497180346/",
 "visa": ""
 },
+"4497298156": {
+"company": "Allegion",
+"dup": false,
+"first_seen_at": "2026-12-05T09:23Z",
+"id": "4497298156",
+"level": "unlevelled",
+"location": "Blackburn, Victoria, Australia",
+"posted": "2026-12-05",
+"posted_ts": "2026-12-05T06:24Z",
+"regions": [
+"Australia"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager - OEM",
+"url": "https://www.linkedin.com/jobs/view/4497298156/",
+"visa": ""
+},
 "4497300667": {
 "company": "Hidden Gems Talent",
 "dup": false,
@@ -3289,6 +3617,97 @@
 "tier": 3,
 "title": "Senior Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4497389240/",
+"visa": ""
+},
+"4497502788": {
+"company": "Ascendis Pharma",
+"dup": false,
+"first_seen_at": "2026-12-05T09:23Z",
+"id": "4497502788",
+"level": "unlevelled",
+"location": "Gentofte, Capital Region of Denmark, Denmark",
+"posted": "2026-12-04",
+"posted_ts": "2026-12-04T10:23Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "IT Product Owner for Scientific Solutions",
+"url": "https://www.linkedin.com/jobs/view/4497502788/",
+"visa": ""
+},
+"4497509547": {
+"company": "ASUS",
+"dup": false,
+"first_seen_at": "2026-12-05T09:23Z",
+"id": "4497509547",
+"level": "senior",
+"location": "Macquarie Park, New South Wales, Australia",
+"posted": "2026-12-04",
+"posted_ts": "2026-12-04T10:24Z",
+"regions": [
+"UK",
+"Australia"
+],
+"score": 70,
+"tier": 3,
+"title": "Commercial Product Lead",
+"url": "https://www.linkedin.com/jobs/view/4497509547/",
+"visa": ""
+},
+"4497510541": {
+"company": "emagine",
+"dup": false,
+"first_seen_at": "2026-12-05T09:23Z",
+"id": "4497510541",
+"level": "unlevelled",
+"location": "Fredericia, Region of Southern Denmark, Denmark",
+"posted": "2026-12-04",
+"posted_ts": "2026-12-04T11:23Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Owner med Energi erfaring",
+"url": "https://www.linkedin.com/jobs/view/4497510541/",
+"visa": ""
+},
+"4497534448": {
+"company": "Huspy",
+"dup": false,
+"first_seen_at": "2026-12-05T09:23Z",
+"id": "4497534448",
+"level": "unlevelled",
+"location": "Portugal",
+"posted": "2026-12-04",
+"posted_ts": "2026-12-04T15:24Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Owner",
+"url": "https://www.linkedin.com/jobs/view/4497534448/",
+"visa": ""
+},
+"4497716822": {
+"company": "NAB",
+"dup": false,
+"first_seen_at": "2026-12-05T09:23Z",
+"id": "4497716822",
+"level": "unlevelled",
+"location": "Melbourne, Victoria, Australia",
+"posted": "2026-12-05",
+"posted_ts": "2026-12-05T07:24Z",
+"regions": [
+"Australia"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Owner, AI (C&IB)",
+"url": "https://www.linkedin.com/jobs/view/4497716822/",
 "visa": ""
 },
 "4497875280": {
@@ -3492,6 +3911,44 @@
 "url": "https://www.linkedin.com/jobs/view/4498501551/",
 "visa": ""
 },
+"4498502532": {
+"company": "Commonwealth Bank",
+"dup": false,
+"first_seen_at": "2026-12-05T09:23Z",
+"id": "4498502532",
+"level": "unlevelled",
+"location": "Sydney, New South Wales, Australia",
+"posted": "2026-12-04",
+"posted_ts": "2026-12-04T13:24Z",
+"regions": [
+"UK",
+"Australia"
+],
+"score": 54,
+"tier": 3,
+"title": "Executive Product Owner, Entity Onboarding",
+"url": "https://www.linkedin.com/jobs/view/4498502532/",
+"visa": ""
+},
+"4498505603": {
+"company": "MYOB",
+"dup": false,
+"first_seen_at": "2026-12-05T09:23Z",
+"id": "4498505603",
+"level": "reach",
+"location": "Sydney, New South Wales, Australia",
+"posted": "2026-12-04",
+"posted_ts": "2026-12-04T10:24Z",
+"regions": [
+"UK",
+"Australia"
+],
+"score": 54,
+"tier": 3,
+"title": "Principal Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4498505603/",
+"visa": ""
+},
 "4498507092": {
 "company": "Melbourne Airport",
 "dup": false,
@@ -3509,10 +3966,137 @@
 "title": "Product Manager, Aviation Technology",
 "url": "https://www.linkedin.com/jobs/view/4498507092/",
 "visa": ""
+},
+"4498508993": {
+"company": "Blackhawk Network",
+"dup": false,
+"first_seen_at": "2026-12-05T09:23Z",
+"id": "4498508993",
+"level": "reach",
+"location": "Richmond, Victoria, Australia",
+"posted": "2026-12-04",
+"posted_ts": "2026-12-04T12:24Z",
+"regions": [
+"Australia"
+],
+"score": 54,
+"tier": 3,
+"title": "Principal Product Manager (Technology)",
+"url": "https://www.linkedin.com/jobs/view/4498508993/",
+"visa": ""
+},
+"4498545279": {
+"company": "Untile",
+"dup": false,
+"first_seen_at": "2026-12-05T09:23Z",
+"id": "4498545279",
+"level": "unlevelled",
+"location": "Castelo Branco, Castelo Branco, Portugal",
+"posted": "2026-12-04",
+"posted_ts": "2026-12-04T13:24Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Untile - Product Manager (Software) - €35.000 - €45.000 A Year - Remote",
+"url": "https://www.linkedin.com/jobs/view/4498545279/",
+"visa": ""
+},
+"4498549127": {
+"company": "Untile",
+"dup": false,
+"first_seen_at": "2026-12-05T09:23Z",
+"id": "4498549127",
+"level": "unlevelled",
+"location": "Setúbal, Setúbal, Portugal",
+"posted": "2026-12-04",
+"posted_ts": "2026-12-04T13:24Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Untile - Product Manager (Software) - €35.000 - €45.000 A Year - Remote",
+"url": "https://www.linkedin.com/jobs/view/4498549127/",
+"visa": ""
+},
+"4498563305": {
+"company": "Motorola Solutions",
+"dup": false,
+"first_seen_at": "2026-12-05T09:23Z",
+"id": "4498563305",
+"level": "unlevelled",
+"location": "Glostrup, Capital Region of Denmark, Denmark",
+"posted": "2026-12-04",
+"posted_ts": "2026-12-04T17:23Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4498563305/",
+"visa": ""
+},
+"4498595374": {
+"company": "AL Sydbank",
+"dup": false,
+"first_seen_at": "2026-12-05T09:23Z",
+"id": "4498595374",
+"level": "unlevelled",
+"location": "Silkeborg, Central Denmark Region, Denmark",
+"posted": "2026-12-04",
+"posted_ts": "2026-12-04T19:23Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Owner til Risiko",
+"url": "https://www.linkedin.com/jobs/view/4498595374/",
+"visa": ""
+},
+"4498830834": {
+"company": "Cover Genius",
+"dup": false,
+"first_seen_at": "2026-12-05T09:23Z",
+"id": "4498830834",
+"level": "reach",
+"location": "Sydney, New South Wales, Australia",
+"posted": "2026-12-05",
+"posted_ts": "2026-12-05T01:24Z",
+"regions": [
+"UK",
+"Australia"
+],
+"score": 54,
+"tier": 3,
+"title": "Staff Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4498830834/",
+"visa": ""
+},
+"4498833491": {
+"company": "Malwarebytes",
+"dup": false,
+"first_seen_at": "2026-12-05T09:23Z",
+"id": "4498833491",
+"level": "unlevelled",
+"location": "Lisboa, Lisbon, Portugal",
+"posted": "2026-12-05",
+"posted_ts": "2026-12-05T00:24Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager, Platform Growth",
+"url": "https://www.linkedin.com/jobs/view/4498833491/",
+"visa": ""
 }
 },
-"last_block_ping": "2026-12-05T01:21Z",
-"last_rollup": "2026-12-04T09:51Z",
+"last_block_ping": "2026-12-05T09:23Z",
+"last_rollup": "2026-12-05T09:23Z",
 "last_scan": "2026-11-17T22:05Z",
-"updated": "2026-12-05T01:21Z"
+"updated": "2026-12-05T09:23Z"
 }

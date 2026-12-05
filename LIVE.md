@@ -1,6 +1,6 @@
 # Live LinkedIn roles (last 48 hours, newest first)
 
-Updated 05 Dec 06:51 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
+Updated 05 Dec 14:53 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
 
 ## Target companies (3)
 
@@ -10,11 +10,41 @@ Updated 05 Dec 06:51 IST. Scanned every 15 minutes across 21 countries. A leadin
 | 03 Dec 18:17 | ⭐ Google | [Product Manager, Google Wallet](https://www.linkedin.com/jobs/view/4489003928/) | Singapore | unlevelled | 81 |
 | 03 Dec 06:17 | Visa | [Sr. Product Manager, Digital Solutions Australia, New Zealand and Pacific Islands](https://www.linkedin.com/jobs/view/4497875280/) | Melbourne, Victoria, Australia | senior | 83 |
 
-## Everyone else, every level except junior (43)
+## Everyone else, every level except junior (73)
 
 | Posted (IST) | Company | Role | Where | Level | Score |
 |---|---|---|---|---|---|
+| 05 Dec 12:54 | NAB | [Product Owner, AI (C&IB)](https://www.linkedin.com/jobs/view/4497716822/) | Melbourne, Victoria, Australia | unlevelled | 54 |
+| 05 Dec 11:54 | Allegion | [Product Manager - OEM](https://www.linkedin.com/jobs/view/4497298156/) | Blackburn, Victoria, Australia | unlevelled | 54 |
+| 05 Dec 06:54 | Cover Genius | [Staff Product Manager](https://www.linkedin.com/jobs/view/4498830834/) | Sydney, New South Wales, Australia | reach | 54 |
+| 05 Dec 05:54 | Malwarebytes | [Product Manager, Platform Growth](https://www.linkedin.com/jobs/view/4498833491/) | Lisboa, Lisbon, Portugal | unlevelled | 54 |
+| 05 Dec 00:53 | AL Sydbank | [Product Owner til Risiko](https://www.linkedin.com/jobs/view/4498595374/) | Silkeborg, Central Denmark Region, Denmark | unlevelled | 54 |
+| 04 Dec 23:54 | Wrike | [Senior Product Manager, AI Platform & Ecosystem](https://www.linkedin.com/jobs/view/4490747741/) | Lisbon, Lisbon, Portugal | senior | 70 |
+| 04 Dec 23:53 | Danske Bank | [Product Owner for Open Banking in Customer and Sector Integrations Tribe](https://www.linkedin.com/jobs/view/4489115204/) | Copenhagen, Capital Region of Denmark, Denmark | unlevelled | 54 |
+| 04 Dec 22:53 | Motorola Solutions | [Product Manager](https://www.linkedin.com/jobs/view/4498563305/) | Glostrup, Capital Region of Denmark, Denmark | unlevelled | 54 |
+| 04 Dec 22:53 | Nobia | [Product Manager for INVITA](https://www.linkedin.com/jobs/view/4494860970/) | Aarhus, Central Denmark Region, Denmark | unlevelled | 54 |
+| 04 Dec 21:54 | Ignite Travel Group | [Travel Product Manager (My Cruises) - Broadbeach, QLD](https://www.linkedin.com/jobs/view/4455714691/) | Queensland, Australia | unlevelled | 54 |
+| 04 Dec 21:53 | the LEGO Group | [Senior Digital Product Manager](https://www.linkedin.com/jobs/view/4488536545/) | Billund, Region of Southern Denmark, Denmark | senior | 70 |
+| 04 Dec 20:54 | Huspy | [Product Owner](https://www.linkedin.com/jobs/view/4497534448/) | Portugal | unlevelled | 54 |
+| 04 Dec 20:53 | Dalux | [Product Manager – AI](https://www.linkedin.com/jobs/view/4458210113/) | Copenhagen Municipality, Capital Region of Denmark | unlevelled | 54 |
+| 04 Dec 20:53 | Dalux | [Product Manager – Construction](https://www.linkedin.com/jobs/view/4456714291/) | Copenhagen Municipality, Capital Region of Denmark | unlevelled | 54 |
+| 04 Dec 19:54 | Macquarie Group | [Technical Product Owner](https://www.linkedin.com/jobs/view/4434528312/) | Sydney, New South Wales, Australia | unlevelled | 54 |
+| 04 Dec 18:54 | Untile | [Untile - Product Manager (Software) - €35.000 - €45.000 A Year - Remote](https://www.linkedin.com/jobs/view/4498549127/) | Setúbal, Setúbal, Portugal | unlevelled | 54 |
+| 04 Dec 18:54 | Untile | [Untile - Product Manager (Software) - €35.000 - €45.000 A Year - Remote](https://www.linkedin.com/jobs/view/4498545279/) | Castelo Branco, Castelo Branco, Portugal | unlevelled | 54 |
+| 04 Dec 18:54 | ASSA ABLOY Group | [Product Manager Aluminum Hardware (M/F)](https://www.linkedin.com/jobs/view/4438438485/) | Águeda, Aveiro, Portugal | unlevelled | 54 |
+| 04 Dec 18:54 | Kraken | [Sr Product Manager - Virality, Referrals & KOL](https://www.linkedin.com/jobs/view/4489514027/) | Portugal | senior | 70 |
+| 04 Dec 18:54 | Commonwealth Bank | [Executive Product Owner, Entity Onboarding](https://www.linkedin.com/jobs/view/4498502532/) | Sydney, New South Wales, Australia | unlevelled | 54 |
+| 04 Dec 18:53 | Riverty | [(Senior) Product Manager Consumer Touchpoints (m/f/d)](https://www.linkedin.com/jobs/view/4489445841/) | Copenhagen, Capital Region of Denmark, Denmark | senior | 70 |
+| 04 Dec 17:54 | Blackhawk Network | [Principal Product Manager (Technology)](https://www.linkedin.com/jobs/view/4498508993/) | Richmond, Victoria, Australia | reach | 54 |
 | 04 Dec 17:04 | Pandora | [Director, Product Management](https://www.linkedin.com/jobs/view/4463595506/) | Bangkok, Bangkok City, Thailand | stretch | 48 |
+| 04 Dec 16:54 | Critical Software | [Senior Product Manager – Space](https://www.linkedin.com/jobs/view/4437414714/) | Porto, Porto, Portugal | senior | 70 |
+| 04 Dec 16:54 | Critical Software | [Senior Product Manager – Defence](https://www.linkedin.com/jobs/view/4437412771/) | Lisbon, Lisbon, Portugal | senior | 70 |
+| 04 Dec 16:53 | emagine | [Product Owner med Energi erfaring](https://www.linkedin.com/jobs/view/4497510541/) | Fredericia, Region of Southern Denmark, Denmark | unlevelled | 54 |
+| 04 Dec 15:54 | Doxis | [Senior Product Manager - CCM](https://www.linkedin.com/jobs/view/4485802638/) | Portugal | senior | 70 |
+| 04 Dec 15:54 | MYOB | [Principal Product Manager](https://www.linkedin.com/jobs/view/4498505603/) | Sydney, New South Wales, Australia | reach | 54 |
+| 04 Dec 15:54 | UST | [Product Owner](https://www.linkedin.com/jobs/view/4472925989/) | Sydney, New South Wales, Australia | unlevelled | 54 |
+| 04 Dec 15:54 | ASUS | [Commercial Product Lead](https://www.linkedin.com/jobs/view/4497509547/) | Macquarie Park, New South Wales, Australia | senior | 70 |
+| 04 Dec 15:53 | Ascendis Pharma | [IT Product Owner for Scientific Solutions](https://www.linkedin.com/jobs/view/4497502788/) | Gentofte, Capital Region of Denmark, Denmark | unlevelled | 54 |
 | 04 Dec 13:04 | IBM Digital Talent for Business (IBMDT) | [Product Owner](https://www.linkedin.com/jobs/view/4495771983/) | Bangkok City, Thailand | unlevelled | 54 |
 | 04 Dec 12:21 | Commonwealth Bank | [Senior Product Manager](https://www.linkedin.com/jobs/view/4498501551/) | Sydney, New South Wales, Australia | senior | 70 |
 | 04 Dec 12:21 | Melbourne Airport | [Product Manager, Aviation Technology](https://www.linkedin.com/jobs/view/4498507092/) | Melbourne, Victoria, Australia | unlevelled | 54 |
