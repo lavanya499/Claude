@@ -1,13 +1,13 @@
 {
-"blocked_until": "2026-12-05T10:03Z",
+"blocked_until": "2026-12-05T18:56Z",
 "health": {
-"calls": 5,
-"cards": 40,
+"calls": 2,
+"cards": 10,
 "errors": 1,
 "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-"new": 32,
+"new": 10,
 "rate_limited": true,
-"requests": 5,
+"requests": 2,
 "window_min": 1440
 },
 "jobs": {
@@ -244,23 +244,6 @@
 "tier": 3,
 "title": "Senior Product Manager, CCYC",
 "url": "https://www.linkedin.com/jobs/view/4425587598/",
-"visa": ""
-},
-"4434301157": {
-"company": "Affirm",
-"dup": true,
-"first_seen_at": "2026-11-28T10:41Z",
-"id": "4434301157",
-"level": "senior",
-"location": "Kelowna, British Columbia, Canada",
-"posted": "2026-11-27",
-"regions": [
-"Canada"
-],
-"score": 80,
-"tier": 2,
-"title": "Senior Product Manager, Credit & Pricing",
-"url": "https://www.linkedin.com/jobs/view/4434301157/",
 "visa": ""
 },
 "4434460279": {
@@ -516,6 +499,24 @@
 "url": "https://www.linkedin.com/jobs/view/4455714691/",
 "visa": ""
 },
+"4455901013": {
+"company": "Amazon",
+"dup": true,
+"first_seen_at": "2026-12-05T18:16Z",
+"id": "4455901013",
+"level": "senior",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-05",
+"posted_ts": "2026-12-05T13:16Z",
+"regions": [
+"Canada"
+],
+"score": 87,
+"tier": 1,
+"title": "Sr. Product Manager (Bilingual- French/ English), Alexa Canada",
+"url": "https://www.linkedin.com/jobs/view/4455901013/",
+"visa": ""
+},
 "4456714291": {
 "company": "Dalux",
 "dup": false,
@@ -568,24 +569,6 @@
 "tier": 3,
 "title": "Senior Product Manager - Identity & Application Security",
 "url": "https://www.linkedin.com/jobs/view/4459985308/",
-"visa": ""
-},
-"4461112459": {
-"company": "Thumbtack",
-"dup": false,
-"first_seen_at": "2026-11-28T10:41Z",
-"id": "4461112459",
-"level": "unlevelled",
-"location": "Victoria, British Columbia, Canada",
-"posted": "2026-11-28",
-"posted_ts": "2026-11-28T09:41Z",
-"regions": [
-"Canada"
-],
-"score": 51,
-"tier": 3,
-"title": "Product Manager, Pro Integrations & Foundations",
-"url": "https://www.linkedin.com/jobs/view/4461112459/",
 "visa": ""
 },
 "4461765488": {
@@ -730,6 +713,24 @@
 "tier": 3,
 "title": "Product Manager, Fixed Case and Tote Storage(m/w/d)",
 "url": "https://www.linkedin.com/jobs/view/4470194207/",
+"visa": ""
+},
+"4471745123": {
+"company": "IBM",
+"dup": false,
+"first_seen_at": "2026-12-05T18:16Z",
+"id": "4471745123",
+"level": "senior",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-05",
+"posted_ts": "2026-12-05T16:16Z",
+"regions": [
+"Canada"
+],
+"score": 67,
+"tier": 3,
+"title": "Confluent - Senior Product Manager, Cluster Linking",
+"url": "https://www.linkedin.com/jobs/view/4471745123/",
 "visa": ""
 },
 "4472071957": {
@@ -986,6 +987,24 @@
 "url": "https://www.linkedin.com/jobs/view/4480035407/",
 "visa": ""
 },
+"4480076398": {
+"company": "Robinhood",
+"dup": false,
+"first_seen_at": "2026-12-05T18:16Z",
+"id": "4480076398",
+"level": "reach",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-05",
+"posted_ts": "2026-12-05T10:16Z",
+"regions": [
+"Canada"
+],
+"score": 51,
+"tier": 3,
+"title": "Staff Product Manager, Canada Expansion",
+"url": "https://www.linkedin.com/jobs/view/4480076398/",
+"visa": ""
+},
 "4480096194": {
 "company": "TD SYNNEX Spain",
 "dup": false,
@@ -1203,24 +1222,6 @@
 "url": "https://www.linkedin.com/jobs/view/4484326123/",
 "visa": ""
 },
-"4484491378": {
-"company": "Blue J",
-"dup": false,
-"first_seen_at": "2026-11-28T10:41Z",
-"id": "4484491378",
-"level": "unlevelled",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-11-27",
-"posted_ts": "2026-11-27T14:41Z",
-"regions": [
-"Canada"
-],
-"score": 51,
-"tier": 3,
-"title": "Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4484491378/",
-"visa": ""
-},
 "4484945765": {
 "company": "FFI Advisory GmbH",
 "dup": false,
@@ -1310,24 +1311,6 @@
 "tier": 3,
 "title": "Senior Product Manager - CCM",
 "url": "https://www.linkedin.com/jobs/view/4485802638/",
-"visa": ""
-},
-"4485882030": {
-"company": "Asana",
-"dup": true,
-"first_seen_at": "2026-11-28T10:41Z",
-"id": "4485882030",
-"level": "senior",
-"location": "Vancouver, British Columbia, Canada",
-"posted": "2026-11-27",
-"posted_ts": "2026-11-27T13:41Z",
-"regions": [
-"Canada"
-],
-"score": 87,
-"tier": 1,
-"title": "Lead Product Manager, APIs and MCP",
-"url": "https://www.linkedin.com/jobs/view/4485882030/",
 "visa": ""
 },
 "4486257318": {
@@ -1509,42 +1492,6 @@
 "tier": 3,
 "title": "Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4488421022/",
-"visa": ""
-},
-"4488433392": {
-"company": "Kinaxis",
-"dup": false,
-"first_seen_at": "2026-11-28T10:41Z",
-"id": "4488433392",
-"level": "senior",
-"location": "Calgary, Alberta, Canada",
-"posted": "2026-11-28",
-"posted_ts": "2026-11-28T09:41Z",
-"regions": [
-"Canada"
-],
-"score": 71,
-"tier": 3,
-"title": "Senior Product Manager, AI Innovation Team, Operations Orchestration",
-"url": "https://www.linkedin.com/jobs/view/4488433392/",
-"visa": ""
-},
-"4488438161": {
-"company": "Kinaxis",
-"dup": false,
-"first_seen_at": "2026-11-28T10:41Z",
-"id": "4488438161",
-"level": "senior",
-"location": "Halifax, Nova Scotia, Canada",
-"posted": "2026-11-28",
-"posted_ts": "2026-11-28T09:41Z",
-"regions": [
-"Canada"
-],
-"score": 71,
-"tier": 3,
-"title": "Senior Product Manager, AI Innovation Team, Operations Orchestration",
-"url": "https://www.linkedin.com/jobs/view/4488438161/",
 "visa": ""
 },
 "4488456359": {
@@ -1909,6 +1856,60 @@
 "url": "https://www.linkedin.com/jobs/view/4490747741/",
 "visa": ""
 },
+"4490771407": {
+"company": "Warner Music Group",
+"dup": false,
+"first_seen_at": "2026-12-05T18:16Z",
+"id": "4490771407",
+"level": "senior",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-05",
+"posted_ts": "2026-12-05T14:16Z",
+"regions": [
+"Canada"
+],
+"score": 67,
+"tier": 3,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4490771407/",
+"visa": ""
+},
+"4490780248": {
+"company": "Sectigo",
+"dup": false,
+"first_seen_at": "2026-12-05T18:16Z",
+"id": "4490780248",
+"level": "senior",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-05",
+"posted_ts": "2026-12-05T17:16Z",
+"regions": [
+"Canada"
+],
+"score": 67,
+"tier": 3,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4490780248/",
+"visa": ""
+},
+"4491011969": {
+"company": "Amazon",
+"dup": true,
+"first_seen_at": "2026-12-05T18:16Z",
+"id": "4491011969",
+"level": "unlevelled",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-05",
+"posted_ts": "2026-12-05T16:16Z",
+"regions": [
+"Canada"
+],
+"score": 81,
+"tier": 1,
+"title": "Product Manager Technical (PMT) - 2027",
+"url": "https://www.linkedin.com/jobs/view/4491011969/",
+"visa": ""
+},
 "4491613817": {
 "company": "PHC Partners",
 "dup": false,
@@ -2267,42 +2268,6 @@
 "tier": 3,
 "title": "Product Manager for INVITA",
 "url": "https://www.linkedin.com/jobs/view/4494860970/",
-"visa": ""
-},
-"4495284339": {
-"company": "RR",
-"dup": false,
-"first_seen_at": "2026-11-28T10:41Z",
-"id": "4495284339",
-"level": "senior",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-11-27",
-"posted_ts": "2026-11-27T11:41Z",
-"regions": [
-"Canada"
-],
-"score": 71,
-"tier": 3,
-"title": "Senior Product Manager – AI Agents – Global Legal Tech SaaS. Remote. – 20449",
-"url": "https://www.linkedin.com/jobs/view/4495284339/",
-"visa": ""
-},
-"4495346882": {
-"company": "Hopper",
-"dup": false,
-"first_seen_at": "2026-11-28T10:41Z",
-"id": "4495346882",
-"level": "senior",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-11-28",
-"posted_ts": "2026-11-28T05:41Z",
-"regions": [
-"Canada"
-],
-"score": 71,
-"tier": 3,
-"title": "Senior Product Manager, Offers & Loyalty Partnerships",
-"url": "https://www.linkedin.com/jobs/view/4495346882/",
 "visa": ""
 },
 "4495375018": {
@@ -2698,6 +2663,42 @@
 "tier": 3,
 "title": "(Senior) Product Manager Consumer Touchpoints (m/f/d)",
 "url": "https://www.linkedin.com/jobs/view/4496099396/",
+"visa": ""
+},
+"4496136895": {
+"company": "IBM",
+"dup": false,
+"first_seen_at": "2026-12-05T18:16Z",
+"id": "4496136895",
+"level": "unlevelled",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-04",
+"posted_ts": "2026-12-05T00:16Z",
+"regions": [
+"Canada"
+],
+"score": 51,
+"tier": 3,
+"title": "Confluent - Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4496136895/",
+"visa": ""
+},
+"4496150115": {
+"company": "Cytiva",
+"dup": false,
+"first_seen_at": "2026-12-05T18:16Z",
+"id": "4496150115",
+"level": "unlevelled",
+"location": "Burnaby, British Columbia, Canada",
+"posted": "2026-12-04",
+"posted_ts": "2026-12-04T23:16Z",
+"regions": [
+"Canada"
+],
+"score": 51,
+"tier": 3,
+"title": "Consumables Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4496150115/",
 "visa": ""
 },
 "4496215141": {
@@ -3692,6 +3693,42 @@
 "url": "https://www.linkedin.com/jobs/view/4497534448/",
 "visa": ""
 },
+"4497567651": {
+"company": "Caseware",
+"dup": false,
+"first_seen_at": "2026-12-05T18:16Z",
+"id": "4497567651",
+"level": "unlevelled",
+"location": "Greater Toronto Area, Canada",
+"posted": "2026-12-04",
+"posted_ts": "2026-12-04T21:16Z",
+"regions": [
+"Canada"
+],
+"score": 51,
+"tier": 3,
+"title": "Technical Product Manager, Core Platform",
+"url": "https://www.linkedin.com/jobs/view/4497567651/",
+"visa": ""
+},
+"4497706732": {
+"company": "ClickHouse",
+"dup": false,
+"first_seen_at": "2026-12-05T18:16Z",
+"id": "4497706732",
+"level": "reach",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-05",
+"posted_ts": "2026-12-05T05:16Z",
+"regions": [
+"Canada"
+],
+"score": 51,
+"tier": 3,
+"title": "Principal Product Manager - ClickStack",
+"url": "https://www.linkedin.com/jobs/view/4497706732/",
+"visa": ""
+},
 "4497716822": {
 "company": "NAB",
 "dup": false,
@@ -4095,8 +4132,8 @@
 "visa": ""
 }
 },
-"last_block_ping": "2026-12-05T09:23Z",
+"last_block_ping": "2026-12-05T18:16Z",
 "last_rollup": "2026-12-05T09:23Z",
 "last_scan": "2026-11-17T22:05Z",
-"updated": "2026-12-05T09:23Z"
+"updated": "2026-12-05T18:16Z"
 }
