@@ -1,13 +1,13 @@
 {
-"blocked_until": "2026-12-06T08:35Z",
+"blocked_until": "2026-12-06T17:23Z",
 "health": {
-"calls": 2,
-"cards": 10,
+"calls": 4,
+"cards": 30,
 "errors": 1,
 "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-"new": 4,
+"new": 12,
 "rate_limited": true,
-"requests": 2,
+"requests": 4,
 "window_min": 1440
 },
 "jobs": {
@@ -174,6 +174,24 @@
 "url": "https://www.linkedin.com/jobs/view/4416387940/",
 "visa": ""
 },
+"4426473258": {
+"company": "Moomoo SG",
+"dup": false,
+"first_seen_at": "2026-12-06T16:43Z",
+"id": "4426473258",
+"level": "senior",
+"location": "Singapore, Singapore",
+"posted": "2026-12-06",
+"posted_ts": "2026-12-06T15:43Z",
+"regions": [
+"Singapore"
+],
+"score": 67,
+"tier": 3,
+"title": "Senior Product Manager - Derivatives Risk",
+"url": "https://www.linkedin.com/jobs/view/4426473258/",
+"visa": ""
+},
 "4434460279": {
 "company": "Theodo",
 "dup": false,
@@ -301,6 +319,24 @@
 "url": "https://www.linkedin.com/jobs/view/4444917928/",
 "visa": ""
 },
+"4447259978": {
+"company": "Shah Alam, Selangor, Malaysia\n 3 hours ago",
+"dup": false,
+"first_seen_at": "2026-12-06T16:43Z",
+"id": "4447259978",
+"level": "unlevelled",
+"location": "Shah Alam, Selangor, Malaysia",
+"posted": "2026-12-06",
+"posted_ts": "2026-12-06T13:43Z",
+"regions": [
+"Malaysia"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4447259978/",
+"visa": ""
+},
 "4449378057": {
 "company": "Grab",
 "dup": true,
@@ -355,24 +391,6 @@
 "url": "https://www.linkedin.com/jobs/view/4453387769/",
 "visa": ""
 },
-"4453389717": {
-"company": "Begun",
-"dup": false,
-"first_seen_at": "2026-11-29T13:48Z",
-"id": "4453389717",
-"level": "unlevelled",
-"location": "Basel, Basel, Switzerland",
-"posted": "2026-11-29",
-"posted_ts": "2026-11-29T11:48Z",
-"regions": [
-"Europe"
-],
-"score": 54,
-"tier": 3,
-"title": "Expert Opportunity - Product Manager ($80/hr, up to $1,600/week)",
-"url": "https://www.linkedin.com/jobs/view/4453389717/",
-"visa": ""
-},
 "4453701508": {
 "company": "Lovable",
 "dup": true,
@@ -389,6 +407,24 @@
 "tier": 2,
 "title": "Product Manager (Identity & Access Management)",
 "url": "https://www.linkedin.com/jobs/view/4453701508/",
+"visa": ""
+},
+"4454627044": {
+"company": "Moomoo SG",
+"dup": false,
+"first_seen_at": "2026-12-06T16:43Z",
+"id": "4454627044",
+"level": "unlevelled",
+"location": "Singapore, Singapore",
+"posted": "2026-12-06",
+"posted_ts": "2026-12-06T13:43Z",
+"regions": [
+"Singapore"
+],
+"score": 51,
+"tier": 3,
+"title": "Product Manager, Web 3 - Trading, Growth & UX",
+"url": "https://www.linkedin.com/jobs/view/4454627044/",
 "visa": ""
 },
 "4455714691": {
@@ -479,24 +515,6 @@
 "tier": 3,
 "title": "Product Manager – Notifications",
 "url": "https://www.linkedin.com/jobs/view/4458748515/",
-"visa": ""
-},
-"4459985308": {
-"company": "Ergon Informatik AG",
-"dup": false,
-"first_seen_at": "2026-11-29T13:48Z",
-"id": "4459985308",
-"level": "senior",
-"location": "Zurich, Zurich, Switzerland",
-"posted": "2026-11-28",
-"posted_ts": "2026-11-28T16:48Z",
-"regions": [
-"Europe"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager - Identity & Application Security",
-"url": "https://www.linkedin.com/jobs/view/4459985308/",
 "visa": ""
 },
 "4462855695": {
@@ -607,24 +625,6 @@
 "url": "https://www.linkedin.com/jobs/view/4465053142/",
 "visa": ""
 },
-"4470194207": {
-"company": "Dematic",
-"dup": false,
-"first_seen_at": "2026-11-29T13:48Z",
-"id": "4470194207",
-"level": "unlevelled",
-"location": "Heusenstamm, Hesse, Germany",
-"posted": "2026-11-28",
-"posted_ts": "2026-11-28T15:48Z",
-"regions": [
-"Europe"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager, Fixed Case and Tote Storage(m/w/d)",
-"url": "https://www.linkedin.com/jobs/view/4470194207/",
-"visa": ""
-},
 "4471745123": {
 "company": "IBM",
 "dup": false,
@@ -641,42 +641,6 @@
 "tier": 3,
 "title": "Confluent - Senior Product Manager, Cluster Linking",
 "url": "https://www.linkedin.com/jobs/view/4471745123/",
-"visa": ""
-},
-"4472071957": {
-"company": "plancraft",
-"dup": false,
-"first_seen_at": "2026-11-29T13:48Z",
-"id": "4472071957",
-"level": "senior",
-"location": "Greater Hamburg Area",
-"posted": "2026-11-29",
-"posted_ts": "2026-11-29T11:48Z",
-"regions": [
-"Europe"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior AI Product Manager (f/m/d)",
-"url": "https://www.linkedin.com/jobs/view/4472071957/",
-"visa": ""
-},
-"4472072064": {
-"company": "PUMA Group",
-"dup": false,
-"first_seen_at": "2026-11-29T13:48Z",
-"id": "4472072064",
-"level": "senior",
-"location": "Herzogenaurach, Bavaria, Germany",
-"posted": "2026-11-29",
-"posted_ts": "2026-11-29T12:49Z",
-"regions": [
-"Europe"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Owner – Checkout",
-"url": "https://www.linkedin.com/jobs/view/4472072064/",
 "visa": ""
 },
 "4472403058": {
@@ -716,6 +680,24 @@
 "url": "https://www.linkedin.com/jobs/view/4472925989/",
 "visa": ""
 },
+"4474145381": {
+"company": "OCBC",
+"dup": false,
+"first_seen_at": "2026-12-06T16:43Z",
+"id": "4474145381",
+"level": "stretch",
+"location": "Singapore, Singapore",
+"posted": "2026-12-05",
+"posted_ts": "2026-12-05T17:43Z",
+"regions": [
+"Singapore"
+],
+"score": 45,
+"tier": 3,
+"title": "MGR/AVP, Product Owner, Global Wholesale Banking Digital & Transformation Office",
+"url": "https://www.linkedin.com/jobs/view/4474145381/",
+"visa": ""
+},
 "4474322654": {
 "company": "SimCorp",
 "dup": false,
@@ -750,24 +732,6 @@
 "tier": 3,
 "title": "Senior Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4474713538/",
-"visa": ""
-},
-"4477319001": {
-"company": "Takeda",
-"dup": false,
-"first_seen_at": "2026-11-29T13:48Z",
-"id": "4477319001",
-"level": "senior",
-"location": "Neuchâtel, Neuchâtel, Switzerland",
-"posted": "2026-11-28",
-"posted_ts": "2026-11-28T18:48Z",
-"regions": [
-"Europe"
-],
-"score": 70,
-"tier": 3,
-"title": "Analytical LCM Product Lead - Biologics",
-"url": "https://www.linkedin.com/jobs/view/4477319001/",
 "visa": ""
 },
 "4479406716": {
@@ -933,6 +897,24 @@
 "url": "https://www.linkedin.com/jobs/view/4481532400/",
 "visa": ""
 },
+"4481679235": {
+"company": "Agoda",
+"dup": true,
+"first_seen_at": "2026-12-06T16:43Z",
+"id": "4481679235",
+"level": "reach",
+"location": "Bangkok, Bangkok City, Thailand",
+"posted": "2026-12-05",
+"posted_ts": "2026-12-05T19:43Z",
+"regions": [
+"Thailand"
+],
+"score": 67,
+"tier": 2,
+"title": "Principal Product Manager (Bangkok-based)",
+"url": "https://www.linkedin.com/jobs/view/4481679235/",
+"visa": ""
+},
 "4482474517": {
 "company": "Amazon",
 "dup": true,
@@ -1043,24 +1025,6 @@
 "url": "https://www.linkedin.com/jobs/view/4485563409/",
 "visa": ""
 },
-"4485636164": {
-"company": "Riverty",
-"dup": false,
-"first_seen_at": "2026-11-29T13:48Z",
-"id": "4485636164",
-"level": "senior",
-"location": "Varbergs kommun, Halland County, Sweden",
-"posted": "2026-11-29",
-"posted_ts": "2026-11-29T11:48Z",
-"regions": [
-"Europe"
-],
-"score": 70,
-"tier": 3,
-"title": "(Senior) Product Manager Consumer Touchpoints (m/f/d)",
-"url": "https://www.linkedin.com/jobs/view/4485636164/",
-"visa": ""
-},
 "4485761435": {
 "company": "Coloplast",
 "dup": false,
@@ -1168,42 +1132,6 @@
 "tier": 3,
 "title": "Senior Product Manager (AI)",
 "url": "https://www.linkedin.com/jobs/view/4488226160/",
-"visa": ""
-},
-"4488421022": {
-"company": "AddSecure",
-"dup": false,
-"first_seen_at": "2026-11-29T13:48Z",
-"id": "4488421022",
-"level": "unlevelled",
-"location": "Hägersten, Stockholm County, Sweden",
-"posted": "2026-11-28",
-"posted_ts": "2026-11-28T14:48Z",
-"regions": [
-"Europe"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4488421022/",
-"visa": ""
-},
-"4488456359": {
-"company": "Snyk",
-"dup": true,
-"first_seen_at": "2026-11-29T13:48Z",
-"id": "4488456359",
-"level": "reach",
-"location": "Zurich, Zurich, Switzerland",
-"posted": "2026-11-28",
-"posted_ts": "2026-11-28T14:48Z",
-"regions": [
-"Europe"
-],
-"score": 67,
-"tier": 2,
-"title": "Staff Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4488456359/",
 "visa": ""
 },
 "4488536545": {
@@ -1514,24 +1442,6 @@
 "url": "https://www.linkedin.com/jobs/view/4490396314/",
 "visa": ""
 },
-"4490437190": {
-"company": "Mind Detect",
-"dup": false,
-"first_seen_at": "2026-11-29T13:48Z",
-"id": "4490437190",
-"level": "senior",
-"location": "Berlin Metropolitan Area",
-"posted": "2026-11-29",
-"posted_ts": "2026-11-29T12:48Z",
-"regions": [
-"Europe"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager – Investing",
-"url": "https://www.linkedin.com/jobs/view/4490437190/",
-"visa": ""
-},
 "4490747741": {
 "company": "Wrike",
 "dup": false,
@@ -1692,24 +1602,6 @@
 "tier": 3,
 "title": "Product Manager - ECommerce / OmniChannel",
 "url": "https://www.linkedin.com/jobs/view/4493891721/",
-"visa": ""
-},
-"4494274037": {
-"company": "GeneralMind",
-"dup": false,
-"first_seen_at": "2026-11-29T13:48Z",
-"id": "4494274037",
-"level": "senior",
-"location": "Berlin, Berlin, Germany",
-"posted": "2026-11-29",
-"posted_ts": "2026-11-29T02:48Z",
-"regions": [
-"Europe"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager (all genders)",
-"url": "https://www.linkedin.com/jobs/view/4494274037/",
 "visa": ""
 },
 "4494278189": {
@@ -3280,6 +3172,78 @@
 "url": "https://www.linkedin.com/jobs/view/4497716822/",
 "visa": ""
 },
+"4497782925": {
+"company": "Bybit",
+"dup": false,
+"first_seen_at": "2026-12-06T16:43Z",
+"id": "4497782925",
+"level": "unlevelled",
+"location": "Greater Kuala Lumpur",
+"posted": "2026-12-06",
+"posted_ts": "2026-12-06T12:43Z",
+"regions": [
+"Malaysia"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager- Trading",
+"url": "https://www.linkedin.com/jobs/view/4497782925/",
+"visa": ""
+},
+"4497790384": {
+"company": "Bybit",
+"dup": false,
+"first_seen_at": "2026-12-06T16:43Z",
+"id": "4497790384",
+"level": "unlevelled",
+"location": "Greater Kuala Lumpur",
+"posted": "2026-12-06",
+"posted_ts": "2026-12-06T11:43Z",
+"regions": [
+"Malaysia"
+],
+"score": 54,
+"tier": 3,
+"title": "Platform Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4497790384/",
+"visa": ""
+},
+"4497791112": {
+"company": "WP. Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia\n Be an early applicant\n 9 hours ago",
+"dup": false,
+"first_seen_at": "2026-12-06T16:43Z",
+"id": "4497791112",
+"level": "unlevelled",
+"location": "WP. Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+"posted": "2026-12-06",
+"posted_ts": "2026-12-06T07:43Z",
+"regions": [
+"Malaysia"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4497791112/",
+"visa": ""
+},
+"4497799197": {
+"company": "Axiler",
+"dup": false,
+"first_seen_at": "2026-12-06T16:43Z",
+"id": "4497799197",
+"level": "senior",
+"location": "Singapore",
+"posted": "2026-12-06",
+"posted_ts": "2026-12-06T12:43Z",
+"regions": [
+"Singapore"
+],
+"score": 67,
+"tier": 3,
+"title": "AppSec Product Lead",
+"url": "https://www.linkedin.com/jobs/view/4497799197/",
+"visa": ""
+},
 "4497875280": {
 "alerted": true,
 "company": "Visa",
@@ -3663,10 +3627,64 @@
 "title": "Product Manager, Platform Growth",
 "url": "https://www.linkedin.com/jobs/view/4498833491/",
 "visa": ""
+},
+"4498921851": {
+"company": "dtcpay",
+"dup": false,
+"first_seen_at": "2026-12-06T16:43Z",
+"id": "4498921851",
+"level": "senior",
+"location": "Singapore",
+"posted": "2026-12-05",
+"posted_ts": "2026-12-05T21:43Z",
+"regions": [
+"Singapore"
+],
+"score": 67,
+"tier": 3,
+"title": "Senior Product Manager (Payment Network/Channel Integration)",
+"url": "https://www.linkedin.com/jobs/view/4498921851/",
+"visa": ""
+},
+"4498934272": {
+"company": "dtcpay",
+"dup": false,
+"first_seen_at": "2026-12-06T16:43Z",
+"id": "4498934272",
+"level": "senior",
+"location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+"posted": "2026-12-05",
+"posted_ts": "2026-12-05T21:43Z",
+"regions": [
+"Malaysia"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager (Payment Network/Channel Integration)",
+"url": "https://www.linkedin.com/jobs/view/4498934272/",
+"visa": ""
+},
+"4498972288": {
+"company": "IITMatrix",
+"dup": false,
+"first_seen_at": "2026-12-06T16:43Z",
+"id": "4498972288",
+"level": "senior",
+"location": "Singapore, Singapore",
+"posted": "2026-12-06",
+"posted_ts": "2026-12-06T13:43Z",
+"regions": [
+"Singapore"
+],
+"score": 71,
+"tier": 3,
+"title": "Senior AI Product Owner - Life Insurance (Agency & Distribution)",
+"url": "https://www.linkedin.com/jobs/view/4498972288/",
+"visa": ""
 }
 },
-"last_block_ping": "2026-12-06T07:55Z",
-"last_rollup": "2026-12-06T07:55Z",
+"last_block_ping": "2026-12-06T16:43Z",
+"last_rollup": "2026-12-06T16:43Z",
 "last_scan": "2026-11-17T22:05Z",
-"updated": "2026-12-06T07:55Z"
+"updated": "2026-12-06T16:43Z"
 }

@@ -1,16 +1,30 @@
 # Live LinkedIn roles (last 48 hours, newest first)
 
-Updated 06 Dec 13:25 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
+Updated 06 Dec 22:13 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
 
 ## Target companies (0)
 
 | Posted (IST) | Company | Role | Where | Level | Score |
 |---|---|---|---|---|---|
 
-## Everyone else, every level except junior (53)
+## Everyone else, every level except junior (56)
 
 | Posted (IST) | Company | Role | Where | Level | Score |
 |---|---|---|---|---|---|
+| 06 Dec 21:13 | Moomoo SG | [Senior Product Manager - Derivatives Risk](https://www.linkedin.com/jobs/view/4426473258/) | Singapore, Singapore | senior | 67 |
+| 06 Dec 19:13 | IITMatrix | [Senior AI Product Owner - Life Insurance (Agency & Distribution)](https://www.linkedin.com/jobs/view/4498972288/) | Singapore, Singapore | senior | 71 |
+| 06 Dec 19:13 | Moomoo SG | [Product Manager, Web 3 - Trading, Growth & UX](https://www.linkedin.com/jobs/view/4454627044/) | Singapore, Singapore | unlevelled | 51 |
+| 06 Dec 19:13 | Shah Alam, Selangor, Malaysia
+ 3 hours ago | [Product Manager](https://www.linkedin.com/jobs/view/4447259978/) | Shah Alam, Selangor, Malaysia | unlevelled | 54 |
+| 06 Dec 18:13 | Axiler | [AppSec Product Lead](https://www.linkedin.com/jobs/view/4497799197/) | Singapore | senior | 67 |
+| 06 Dec 18:13 | Bybit | [Product Manager- Trading](https://www.linkedin.com/jobs/view/4497782925/) | Greater Kuala Lumpur | unlevelled | 54 |
+| 06 Dec 17:13 | Bybit | [Platform Product Manager](https://www.linkedin.com/jobs/view/4497790384/) | Greater Kuala Lumpur | unlevelled | 54 |
+| 06 Dec 13:13 | WP. Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia
+ Be an early applicant
+ 9 hours ago | [Product Manager](https://www.linkedin.com/jobs/view/4497791112/) | WP. Kuala Lumpur, Federal Territory of Kuala Lumpu | unlevelled | 54 |
+| 06 Dec 03:13 | dtcpay | [Senior Product Manager (Payment Network/Channel Integration)](https://www.linkedin.com/jobs/view/4498921851/) | Singapore | senior | 67 |
+| 06 Dec 03:13 | dtcpay | [Senior Product Manager (Payment Network/Channel Integration)](https://www.linkedin.com/jobs/view/4498934272/) | Kuala Lumpur, Federal Territory of Kuala Lumpur, M | senior | 70 |
+| 05 Dec 23:13 | OCBC | [MGR/AVP, Product Owner, Global Wholesale Banking Digital & Transformation Office](https://www.linkedin.com/jobs/view/4474145381/) | Singapore, Singapore | stretch | 45 |
 | 05 Dec 22:46 | Sectigo | [Senior Product Manager](https://www.linkedin.com/jobs/view/4490780248/) | Ottawa, Ontario, Canada | senior | 67 |
 | 05 Dec 22:25 | Systematic | [Product Manager with Solution Architecture Foundation (Asset Protection)](https://www.linkedin.com/jobs/view/4450719346/) | Aarhus, Central Denmark Region, Denmark | unlevelled | 54 |
 | 05 Dec 21:46 | IBM | [Confluent - Senior Product Manager, Cluster Linking](https://www.linkedin.com/jobs/view/4471745123/) | Vancouver, British Columbia, Canada | senior | 67 |
@@ -55,12 +69,4 @@ Updated 06 Dec 13:25 IST. Scanned every 15 minutes across 21 countries. A leadin
 | 04 Dec 15:54 | MYOB | [Principal Product Manager](https://www.linkedin.com/jobs/view/4498505603/) | Sydney, New South Wales, Australia | reach | 54 |
 | 04 Dec 15:53 | Ascendis Pharma | [IT Product Owner for Scientific Solutions](https://www.linkedin.com/jobs/view/4497502788/) | Gentofte, Capital Region of Denmark, Denmark | unlevelled | 54 |
 | 04 Dec 13:04 | IBM Digital Talent for Business (IBMDT) | [Product Owner](https://www.linkedin.com/jobs/view/4495771983/) | Bangkok City, Thailand | unlevelled | 54 |
-| 04 Dec 12:21 | Commonwealth Bank | [Senior Product Manager](https://www.linkedin.com/jobs/view/4498501551/) | Sydney, New South Wales, Australia | senior | 70 |
-| 04 Dec 12:21 | Melbourne Airport | [Product Manager, Aviation Technology](https://www.linkedin.com/jobs/view/4498507092/) | Melbourne, Victoria, Australia | unlevelled | 54 |
 | 04 Dec 12:04 | social.plus | [Product Manager Lead](https://www.linkedin.com/jobs/view/4497386916/) | Bangkok City, Thailand | senior | 70 |
-| 04 Dec 10:21 | Fortescue | [Senior Digital Product Owner](https://www.linkedin.com/jobs/view/4497380653/) | Perth, Western Australia, Australia | senior | 70 |
-| 04 Dec 10:21 | iterate | [Senior Product Manager](https://www.linkedin.com/jobs/view/4497389143/) | Melbourne, Victoria, Australia | senior | 70 |
-| 04 Dec 10:21 | Cricket Australia | [Senior Product Manager](https://www.linkedin.com/jobs/view/4497389240/) | Melbourne, Victoria, Australia | senior | 70 |
-| 04 Dec 10:21 | Westpac Institutional and Business | [Product Owner – Commodities, Electricity & Trade Financing](https://www.linkedin.com/jobs/view/4498279456/) | Sydney, New South Wales, Australia | unlevelled | 54 |
-| 04 Dec 08:21 | KFC South Pacific (Yum! Brands Subsidiary) | [Product Manager – Planning Systems](https://www.linkedin.com/jobs/view/4497368839/) | Frenchs Forest, New South Wales, Australia | unlevelled | 54 |
-| 04 Dec 08:21 | Australia Post | [Product Owner - Integration](https://www.linkedin.com/jobs/view/4498269855/) | Cremorne, Victoria, Australia | unlevelled | 54 |
