@@ -1,19 +1,23 @@
 # Live LinkedIn roles (last 48 hours, newest first)
 
-Updated 06 Dec 05:52 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
+Updated 06 Dec 13:25 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
 
 ## Target companies (0)
 
 | Posted (IST) | Company | Role | Where | Level | Score |
 |---|---|---|---|---|---|
 
-## Everyone else, every level except junior (49)
+## Everyone else, every level except junior (53)
 
 | Posted (IST) | Company | Role | Where | Level | Score |
 |---|---|---|---|---|---|
 | 05 Dec 22:46 | Sectigo | [Senior Product Manager](https://www.linkedin.com/jobs/view/4490780248/) | Ottawa, Ontario, Canada | senior | 67 |
+| 05 Dec 22:25 | Systematic | [Product Manager with Solution Architecture Foundation (Asset Protection)](https://www.linkedin.com/jobs/view/4450719346/) | Aarhus, Central Denmark Region, Denmark | unlevelled | 54 |
 | 05 Dec 21:46 | IBM | [Confluent - Senior Product Manager, Cluster Linking](https://www.linkedin.com/jobs/view/4471745123/) | Vancouver, British Columbia, Canada | senior | 67 |
+| 05 Dec 20:25 | Dalux | [Product Manager – Notifications](https://www.linkedin.com/jobs/view/4458748515/) | Copenhagen Municipality, Capital Region of Denmark | unlevelled | 54 |
 | 05 Dec 19:46 | Warner Music Group | [Senior Product Manager](https://www.linkedin.com/jobs/view/4490771407/) | Toronto, Ontario, Canada | senior | 67 |
+| 05 Dec 17:25 | BEC Financial Technologies | [Product owner (senior) - Cards](https://www.linkedin.com/jobs/view/4482864429/) | Copenhagen, Capital Region of Denmark, Denmark | senior | 70 |
+| 05 Dec 16:25 | SimCorp | [Principal Product Manager - Portfolio Management](https://www.linkedin.com/jobs/view/4474322654/) | Copenhagen, Capital Region of Denmark, Denmark | reach | 54 |
 | 05 Dec 15:46 | Robinhood | [Staff Product Manager, Canada Expansion](https://www.linkedin.com/jobs/view/4480076398/) | Toronto, Ontario, Canada | reach | 51 |
 | 05 Dec 12:54 | NAB | [Product Owner, AI (C&IB)](https://www.linkedin.com/jobs/view/4497716822/) | Melbourne, Victoria, Australia | unlevelled | 54 |
 | 05 Dec 11:54 | Allegion | [Product Manager - OEM](https://www.linkedin.com/jobs/view/4497298156/) | Blackburn, Victoria, Australia | unlevelled | 54 |

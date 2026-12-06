@@ -1,13 +1,13 @@
 {
-"blocked_until": "2026-12-06T01:02Z",
+"blocked_until": "2026-12-06T08:35Z",
 "health": {
-"calls": 1,
-"cards": 0,
+"calls": 2,
+"cards": 10,
 "errors": 1,
 "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-"new": 0,
+"new": 4,
 "rate_limited": true,
-"requests": 1,
+"requests": 2,
 "window_min": 1440
 },
 "jobs": {
@@ -83,24 +83,6 @@
 "url": "https://www.linkedin.com/jobs/view/4361285831/",
 "visa": ""
 },
-"4375229829": {
-"company": "bp",
-"dup": false,
-"first_seen_at": "2026-11-29T04:42Z",
-"id": "4375229829",
-"level": "reach",
-"location": "Singapore, Singapore",
-"posted": "2026-11-28",
-"posted_ts": "2026-11-28T10:42Z",
-"regions": [
-"Singapore"
-],
-"score": 51,
-"tier": 3,
-"title": "Staff Product Manager — AI-Enabled Shipping Digital Solutions",
-"url": "https://www.linkedin.com/jobs/view/4375229829/",
-"visa": ""
-},
 "4378281948": {
 "company": "Extia",
 "dup": false,
@@ -156,24 +138,6 @@
 "url": "https://www.linkedin.com/jobs/view/4387399252/",
 "visa": ""
 },
-"4405925717": {
-"company": "AvePoint",
-"dup": false,
-"first_seen_at": "2026-11-29T04:42Z",
-"id": "4405925717",
-"level": "unlevelled",
-"location": "Singapore",
-"posted": "2026-11-28",
-"posted_ts": "2026-11-28T18:42Z",
-"regions": [
-"Singapore"
-],
-"score": 51,
-"tier": 3,
-"title": "Product Manager (Technical)",
-"url": "https://www.linkedin.com/jobs/view/4405925717/",
-"visa": ""
-},
 "4415686632": {
 "company": "Hermès",
 "dup": false,
@@ -208,24 +172,6 @@
 "tier": 3,
 "title": "(Senior) Data Infra Product Manager, On Chain (Algorithm and Search)",
 "url": "https://www.linkedin.com/jobs/view/4416387940/",
-"visa": ""
-},
-"4425587598": {
-"company": "GovTech Singapore",
-"dup": false,
-"first_seen_at": "2026-11-29T04:42Z",
-"id": "4425587598",
-"level": "senior",
-"location": "Singapore, Singapore",
-"posted": "2026-11-28",
-"posted_ts": "2026-11-28T15:42Z",
-"regions": [
-"Singapore"
-],
-"score": 67,
-"tier": 3,
-"title": "Senior Product Manager, CCYC",
-"url": "https://www.linkedin.com/jobs/view/4425587598/",
 "visa": ""
 },
 "4434460279": {
@@ -373,22 +319,22 @@
 "url": "https://www.linkedin.com/jobs/view/4449378057/",
 "visa": ""
 },
-"4452998664": {
-"company": "GovTech Singapore",
+"4450719346": {
+"company": "Systematic",
 "dup": false,
-"first_seen_at": "2026-11-29T04:42Z",
-"id": "4452998664",
-"level": "senior",
-"location": "Singapore, Singapore",
-"posted": "2026-11-28",
-"posted_ts": "2026-11-28T16:42Z",
+"first_seen_at": "2026-12-06T07:55Z",
+"id": "4450719346",
+"level": "unlevelled",
+"location": "Aarhus, Central Denmark Region, Denmark",
+"posted": "2026-12-05",
+"posted_ts": "2026-12-05T16:55Z",
 "regions": [
-"Singapore"
+"Europe"
 ],
-"score": 67,
+"score": 54,
 "tier": 3,
-"title": "Senior / Product Manager (AGD)",
-"url": "https://www.linkedin.com/jobs/view/4452998664/",
+"title": "Product Manager with Solution Architecture Foundation (Asset Protection)",
+"url": "https://www.linkedin.com/jobs/view/4450719346/",
 "visa": ""
 },
 "4453387769": {
@@ -517,6 +463,24 @@
 "url": "https://www.linkedin.com/jobs/view/4458210113/",
 "visa": ""
 },
+"4458748515": {
+"company": "Dalux",
+"dup": false,
+"first_seen_at": "2026-12-06T07:55Z",
+"id": "4458748515",
+"level": "unlevelled",
+"location": "Copenhagen Municipality, Capital Region of Denmark, Denmark",
+"posted": "2026-12-05",
+"posted_ts": "2026-12-05T14:55Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager – Notifications",
+"url": "https://www.linkedin.com/jobs/view/4458748515/",
+"visa": ""
+},
 "4459985308": {
 "company": "Ergon Informatik AG",
 "dup": false,
@@ -533,24 +497,6 @@
 "tier": 3,
 "title": "Senior Product Manager - Identity & Application Security",
 "url": "https://www.linkedin.com/jobs/view/4459985308/",
-"visa": ""
-},
-"4461765488": {
-"company": "Klook",
-"dup": false,
-"first_seen_at": "2026-11-29T04:42Z",
-"id": "4461765488",
-"level": "senior",
-"location": "Singapore, Singapore",
-"posted": "2026-11-28",
-"posted_ts": "2026-11-28T11:42Z",
-"regions": [
-"Singapore"
-],
-"score": 67,
-"tier": 3,
-"title": "Senior Product Manager, User Journey",
-"url": "https://www.linkedin.com/jobs/view/4461765488/",
 "visa": ""
 },
 "4462855695": {
@@ -770,6 +716,24 @@
 "url": "https://www.linkedin.com/jobs/view/4472925989/",
 "visa": ""
 },
+"4474322654": {
+"company": "SimCorp",
+"dup": false,
+"first_seen_at": "2026-12-06T07:55Z",
+"id": "4474322654",
+"level": "reach",
+"location": "Copenhagen, Capital Region of Denmark, Denmark",
+"posted": "2026-12-05",
+"posted_ts": "2026-12-05T10:55Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Principal Product Manager - Portfolio Management",
+"url": "https://www.linkedin.com/jobs/view/4474322654/",
+"visa": ""
+},
 "4474713538": {
 "company": "Orisha",
 "dup": false,
@@ -804,42 +768,6 @@
 "tier": 3,
 "title": "Analytical LCM Product Lead - Biologics",
 "url": "https://www.linkedin.com/jobs/view/4477319001/",
-"visa": ""
-},
-"4477333138": {
-"company": "UST",
-"dup": false,
-"first_seen_at": "2026-11-29T04:42Z",
-"id": "4477333138",
-"level": "senior",
-"location": "Singapore",
-"posted": "2026-11-28",
-"posted_ts": "2026-11-28T09:42Z",
-"regions": [
-"Singapore"
-],
-"score": 67,
-"tier": 3,
-"title": "Artificial Intelligence Governance Product Lead (AI Product Lead)",
-"url": "https://www.linkedin.com/jobs/view/4477333138/",
-"visa": ""
-},
-"4479361456": {
-"company": "Micron Technology",
-"dup": false,
-"first_seen_at": "2026-11-29T04:42Z",
-"id": "4479361456",
-"level": "reach",
-"location": "Singapore, Singapore",
-"posted": "2026-11-28",
-"posted_ts": "2026-11-28T09:42Z",
-"regions": [
-"Singapore"
-],
-"score": 51,
-"tier": 3,
-"title": "Senior/Staff AI Product Owner, SMAI",
-"url": "https://www.linkedin.com/jobs/view/4479361456/",
 "visa": ""
 },
 "4479406716": {
@@ -1024,6 +952,24 @@
 "url": "https://www.linkedin.com/jobs/view/4482474517/",
 "visa": ""
 },
+"4482864429": {
+"company": "BEC Financial Technologies",
+"dup": false,
+"first_seen_at": "2026-12-06T07:55Z",
+"id": "4482864429",
+"level": "senior",
+"location": "Copenhagen, Capital Region of Denmark, Denmark",
+"posted": "2026-12-05",
+"posted_ts": "2026-12-05T11:55Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Product owner (senior) - Cards",
+"url": "https://www.linkedin.com/jobs/view/4482864429/",
+"visa": ""
+},
 "4483682483": {
 "company": "Coloplast",
 "dup": false,
@@ -1151,24 +1097,6 @@
 "url": "https://www.linkedin.com/jobs/view/4485802638/",
 "visa": ""
 },
-"4486257318": {
-"company": "Airwallex",
-"dup": true,
-"first_seen_at": "2026-11-29T04:42Z",
-"id": "4486257318",
-"level": "senior",
-"location": "Singapore, Singapore",
-"posted": "2026-11-28",
-"posted_ts": "2026-11-28T11:42Z",
-"regions": [
-"Singapore"
-],
-"score": 80,
-"tier": 2,
-"title": "Senior Product Manager, Business Accounts",
-"url": "https://www.linkedin.com/jobs/view/4486257318/",
-"visa": ""
-},
 "4486562445": {
 "company": "Fivecast",
 "dup": false,
@@ -1221,24 +1149,6 @@
 "tier": 3,
 "title": "Senior Product Manager - Product Development",
 "url": "https://www.linkedin.com/jobs/view/4487909162/",
-"visa": ""
-},
-"4488183247": {
-"company": "Global Payments Inc.",
-"dup": false,
-"first_seen_at": "2026-11-29T04:42Z",
-"id": "4488183247",
-"level": "senior",
-"location": "Singapore, Singapore",
-"posted": "2026-11-28",
-"posted_ts": "2026-11-28T14:42Z",
-"regions": [
-"Singapore"
-],
-"score": 67,
-"tier": 3,
-"title": "Senior Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4488183247/",
 "visa": ""
 },
 "4488226160": {
@@ -2232,24 +2142,6 @@
 "tier": 2,
 "title": "Staff Product Manager - Fincrime",
 "url": "https://www.linkedin.com/jobs/view/4495987495/",
-"visa": ""
-},
-"4496059524": {
-"company": "Coins.ph",
-"dup": false,
-"first_seen_at": "2026-11-29T04:42Z",
-"id": "4496059524",
-"level": "reach",
-"location": "Singapore, Singapore",
-"posted": "2026-11-29",
-"posted_ts": "2026-11-29T04:17Z",
-"regions": [
-"Singapore"
-],
-"score": 51,
-"tier": 3,
-"title": "Principal Product Manager - Compliance / AML / Risk Platform",
-"url": "https://www.linkedin.com/jobs/view/4496059524/",
 "visa": ""
 },
 "4496089194": {
@@ -3773,8 +3665,8 @@
 "visa": ""
 }
 },
-"last_block_ping": "2026-12-06T00:22Z",
-"last_rollup": "2026-12-05T09:23Z",
+"last_block_ping": "2026-12-06T07:55Z",
+"last_rollup": "2026-12-06T07:55Z",
 "last_scan": "2026-11-17T22:05Z",
-"updated": "2026-12-06T00:22Z"
+"updated": "2026-12-06T07:55Z"
 }
