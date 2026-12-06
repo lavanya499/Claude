@@ -1,23 +1,23 @@
 # Live LinkedIn roles (last 48 hours, newest first)
 
-Updated 06 Dec 22:13 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
+Updated 07 Dec 04:26 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
 
 ## Target companies (0)
 
 | Posted (IST) | Company | Role | Where | Level | Score |
 |---|---|---|---|---|---|
 
-## Everyone else, every level except junior (56)
+## Everyone else, every level except junior (53)
 
 | Posted (IST) | Company | Role | Where | Level | Score |
 |---|---|---|---|---|---|
 | 06 Dec 21:13 | Moomoo SG | [Senior Product Manager - Derivatives Risk](https://www.linkedin.com/jobs/view/4426473258/) | Singapore, Singapore | senior | 67 |
-| 06 Dec 19:13 | IITMatrix | [Senior AI Product Owner - Life Insurance (Agency & Distribution)](https://www.linkedin.com/jobs/view/4498972288/) | Singapore, Singapore | senior | 71 |
-| 06 Dec 19:13 | Moomoo SG | [Product Manager, Web 3 - Trading, Growth & UX](https://www.linkedin.com/jobs/view/4454627044/) | Singapore, Singapore | unlevelled | 51 |
 | 06 Dec 19:13 | Shah Alam, Selangor, Malaysia
  3 hours ago | [Product Manager](https://www.linkedin.com/jobs/view/4447259978/) | Shah Alam, Selangor, Malaysia | unlevelled | 54 |
-| 06 Dec 18:13 | Axiler | [AppSec Product Lead](https://www.linkedin.com/jobs/view/4497799197/) | Singapore | senior | 67 |
+| 06 Dec 19:13 | Moomoo SG | [Product Manager, Web 3 - Trading, Growth & UX](https://www.linkedin.com/jobs/view/4454627044/) | Singapore, Singapore | unlevelled | 51 |
+| 06 Dec 19:13 | IITMatrix | [Senior AI Product Owner - Life Insurance (Agency & Distribution)](https://www.linkedin.com/jobs/view/4498972288/) | Singapore, Singapore | senior | 71 |
 | 06 Dec 18:13 | Bybit | [Product Manager- Trading](https://www.linkedin.com/jobs/view/4497782925/) | Greater Kuala Lumpur | unlevelled | 54 |
+| 06 Dec 18:13 | Axiler | [AppSec Product Lead](https://www.linkedin.com/jobs/view/4497799197/) | Singapore | senior | 67 |
 | 06 Dec 17:13 | Bybit | [Platform Product Manager](https://www.linkedin.com/jobs/view/4497790384/) | Greater Kuala Lumpur | unlevelled | 54 |
 | 06 Dec 13:13 | WP. Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia
  Be an early applicant
@@ -59,7 +59,6 @@ Updated 06 Dec 22:13 IST. Scanned every 15 minutes across 21 countries. A leadin
 | 04 Dec 18:54 | Untile | [Untile - Product Manager (Software) - €35.000 - €45.000 A Year - Remote](https://www.linkedin.com/jobs/view/4498549127/) | Setúbal, Setúbal, Portugal | unlevelled | 54 |
 | 04 Dec 18:53 | Riverty | [(Senior) Product Manager Consumer Touchpoints (m/f/d)](https://www.linkedin.com/jobs/view/4489445841/) | Copenhagen, Capital Region of Denmark, Denmark | senior | 70 |
 | 04 Dec 17:54 | Blackhawk Network | [Principal Product Manager (Technology)](https://www.linkedin.com/jobs/view/4498508993/) | Richmond, Victoria, Australia | reach | 54 |
-| 04 Dec 17:04 | Pandora | [Director, Product Management](https://www.linkedin.com/jobs/view/4463595506/) | Bangkok, Bangkok City, Thailand | stretch | 48 |
 | 04 Dec 16:54 | Critical Software | [Senior Product Manager – Defence](https://www.linkedin.com/jobs/view/4437412771/) | Lisbon, Lisbon, Portugal | senior | 70 |
 | 04 Dec 16:54 | Critical Software | [Senior Product Manager – Space](https://www.linkedin.com/jobs/view/4437414714/) | Porto, Porto, Portugal | senior | 70 |
 | 04 Dec 16:53 | emagine | [Product Owner med Energi erfaring](https://www.linkedin.com/jobs/view/4497510541/) | Fredericia, Region of Southern Denmark, Denmark | unlevelled | 54 |
@@ -68,5 +67,3 @@ Updated 06 Dec 22:13 IST. Scanned every 15 minutes across 21 countries. A leadin
 | 04 Dec 15:54 | ASUS | [Commercial Product Lead](https://www.linkedin.com/jobs/view/4497509547/) | Macquarie Park, New South Wales, Australia | senior | 70 |
 | 04 Dec 15:54 | MYOB | [Principal Product Manager](https://www.linkedin.com/jobs/view/4498505603/) | Sydney, New South Wales, Australia | reach | 54 |
 | 04 Dec 15:53 | Ascendis Pharma | [IT Product Owner for Scientific Solutions](https://www.linkedin.com/jobs/view/4497502788/) | Gentofte, Capital Region of Denmark, Denmark | unlevelled | 54 |
-| 04 Dec 13:04 | IBM Digital Talent for Business (IBMDT) | [Product Owner](https://www.linkedin.com/jobs/view/4495771983/) | Bangkok City, Thailand | unlevelled | 54 |
-| 04 Dec 12:04 | social.plus | [Product Manager Lead](https://www.linkedin.com/jobs/view/4497386916/) | Bangkok City, Thailand | senior | 70 |
