@@ -1,16 +1,34 @@
 {
-"blocked_until": "2026-12-07T04:38Z",
+"blocked_until": "2026-12-07T15:23Z",
 "health": {
-"calls": 1,
-"cards": 0,
+"calls": 3,
+"cards": 20,
 "errors": 1,
 "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-"new": 0,
+"new": 10,
 "rate_limited": true,
-"requests": 1,
+"requests": 3,
 "window_min": 1440
 },
 "jobs": {
+"4238787922": {
+"company": "Picnic Technologies",
+"dup": false,
+"first_seen_at": "2026-12-07T14:43Z",
+"id": "4238787922",
+"level": "unlevelled",
+"location": "Amsterdam, North Holland, Netherlands",
+"posted": "2026-12-07",
+"posted_ts": "2026-12-07T13:43Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager - Consumer App",
+"url": "https://www.linkedin.com/jobs/view/4238787922/",
+"visa": ""
+},
 "4283730914": {
 "company": "OKX",
 "dup": false,
@@ -27,6 +45,24 @@
 "tier": 3,
 "title": "Product Manager / Product Director, Copy Trading / Trading Bot",
 "url": "https://www.linkedin.com/jobs/view/4283730914/",
+"visa": ""
+},
+"4297751040": {
+"company": "Databricks",
+"dup": false,
+"first_seen_at": "2026-12-07T14:43Z",
+"id": "4297751040",
+"level": "reach",
+"location": "Amsterdam, North Holland, Netherlands",
+"posted": "2026-12-07",
+"posted_ts": "2026-12-07T10:43Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Staff Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4297751040/",
 "visa": ""
 },
 "4361285831": {
@@ -118,6 +154,42 @@
 "tier": 3,
 "title": "Senior Product Manager - Derivatives Risk",
 "url": "https://www.linkedin.com/jobs/view/4426473258/",
+"visa": ""
+},
+"4427758260": {
+"company": "Wolters Kluwer",
+"dup": false,
+"first_seen_at": "2026-12-07T14:43Z",
+"id": "4427758260",
+"level": "unlevelled",
+"location": "Hoevelaken, Gelderland, Netherlands",
+"posted": "2026-12-06",
+"posted_ts": "2026-12-06T18:43Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4427758260/",
+"visa": ""
+},
+"4430907645": {
+"company": "Voodoo",
+"dup": false,
+"first_seen_at": "2026-12-07T14:43Z",
+"id": "4430907645",
+"level": "senior",
+"location": "Amsterdam, North Holland, Netherlands",
+"posted": "2026-12-07",
+"posted_ts": "2026-12-07T13:43Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Product Lead - Portfolio Midcore Games",
+"url": "https://www.linkedin.com/jobs/view/4430907645/",
 "visa": ""
 },
 "4434460279": {
@@ -516,6 +588,24 @@
 "tier": 3,
 "title": "Product Owner",
 "url": "https://www.linkedin.com/jobs/view/4472925989/",
+"visa": ""
+},
+"4473297091": {
+"company": "Howspace",
+"dup": false,
+"first_seen_at": "2026-12-07T14:43Z",
+"id": "4473297091",
+"level": "senior",
+"location": "Netherlands",
+"posted": "2026-12-07",
+"posted_ts": "2026-12-07T12:43Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4473297091/",
 "visa": ""
 },
 "4474145381": {
@@ -990,6 +1080,42 @@
 "url": "https://www.linkedin.com/jobs/view/4488794770/",
 "visa": ""
 },
+"4488823816": {
+"company": "Zeppelin Energy Solutions",
+"dup": false,
+"first_seen_at": "2026-12-07T14:43Z",
+"id": "4488823816",
+"level": "senior",
+"location": "Papendrecht, South Holland, Netherlands",
+"posted": "2026-12-07",
+"posted_ts": "2026-12-07T08:43Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager EMS",
+"url": "https://www.linkedin.com/jobs/view/4488823816/",
+"visa": ""
+},
+"4488839290": {
+"company": "Zeppelin Energy Solutions",
+"dup": false,
+"first_seen_at": "2026-12-07T14:43Z",
+"id": "4488839290",
+"level": "senior",
+"location": "Papendrecht, South Holland, Netherlands",
+"posted": "2026-12-07",
+"posted_ts": "2026-12-07T08:43Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager BESS & PCS",
+"url": "https://www.linkedin.com/jobs/view/4488839290/",
+"visa": ""
+},
 "4489003928": {
 "alerted": true,
 "company": "Google",
@@ -1332,24 +1458,6 @@
 "tier": 1,
 "title": "Product Manager Technical (PMT) - 2027",
 "url": "https://www.linkedin.com/jobs/view/4491011969/",
-"visa": ""
-},
-"4491613817": {
-"company": "PHC Partners",
-"dup": false,
-"first_seen_at": "2026-11-30T12:50Z",
-"id": "4491613817",
-"level": "stretch",
-"location": "Dubai, United Arab Emirates",
-"posted": "2026-11-29",
-"posted_ts": "2026-11-29T18:50Z",
-"regions": [
-"Gulf"
-],
-"score": 48,
-"tier": 3,
-"title": "Head of Product Development",
-"url": "https://www.linkedin.com/jobs/view/4491613817/",
 "visa": ""
 },
 "4492085226": {
@@ -1908,24 +2016,6 @@
 "tier": 3,
 "title": "Product Manager – Accounting & Payments",
 "url": "https://www.linkedin.com/jobs/view/4496293200/",
-"visa": ""
-},
-"4496306773": {
-"company": "ADIB - Abu Dhabi Islamic Bank",
-"dup": false,
-"first_seen_at": "2026-11-30T12:50Z",
-"id": "4496306773",
-"level": "unlevelled",
-"location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
-"posted": "2026-11-30",
-"posted_ts": "2026-11-30T05:50Z",
-"regions": [
-"Gulf"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager - Home Finance",
-"url": "https://www.linkedin.com/jobs/view/4496306773/",
 "visa": ""
 },
 "4496317942": {
@@ -2975,6 +3065,24 @@
 "url": "https://www.linkedin.com/jobs/view/4497875280/",
 "visa": ""
 },
+"4498099832": {
+"company": "Intel",
+"dup": false,
+"first_seen_at": "2026-12-07T14:43Z",
+"id": "4498099832",
+"level": "unlevelled",
+"location": "Groningen, Groningen, Netherlands",
+"posted": "2026-12-07",
+"posted_ts": "2026-12-07T10:43Z",
+"regions": [
+"Europe"
+],
+"score": 58,
+"tier": 3,
+"title": "Edge Agentic AI and Models Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4498099832/",
+"visa": ""
+},
 "4498102872": {
 "company": "Trust Bank Singapore",
 "dup": false,
@@ -3136,6 +3244,24 @@
 "tier": 3,
 "title": "Product Owner – Commodities, Electricity & Trade Financing",
 "url": "https://www.linkedin.com/jobs/view/4498279456/",
+"visa": ""
+},
+"4498455678": {
+"company": "Jobgether",
+"dup": false,
+"first_seen_at": "2026-12-07T14:43Z",
+"id": "4498455678",
+"level": "unlevelled",
+"location": "Netherlands",
+"posted": "2026-12-07",
+"posted_ts": "2026-12-07T13:43Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4498455678/",
 "visa": ""
 },
 "4498501551": {
@@ -3393,10 +3519,28 @@
 "title": "Senior AI Product Owner - Life Insurance (Agency & Distribution)",
 "url": "https://www.linkedin.com/jobs/view/4498972288/",
 "visa": ""
+},
+"4499222571": {
+"company": "Hukx Sensor Technology",
+"dup": false,
+"first_seen_at": "2026-12-07T14:43Z",
+"id": "4499222571",
+"level": "unlevelled",
+"location": "Delft, South Holland, Netherlands",
+"posted": "2026-12-07",
+"posted_ts": "2026-12-07T07:43Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager - New Product & Market Development",
+"url": "https://www.linkedin.com/jobs/view/4499222571/",
+"visa": ""
 }
 },
-"last_block_ping": "2026-12-06T22:56Z",
-"last_rollup": "2026-12-07T03:58Z",
+"last_block_ping": "2026-12-07T14:43Z",
+"last_rollup": "2026-12-07T14:43Z",
 "last_scan": "2026-11-17T22:05Z",
-"updated": "2026-12-07T03:58Z"
+"updated": "2026-12-07T14:43Z"
 }
