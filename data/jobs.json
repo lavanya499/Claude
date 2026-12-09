@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:52+00:00",
+ "updated": "2026-12-09T21:15+00:00",
  "baselined": [
   "1Password",
   "Adobe",
@@ -350,8 +350,8 @@
    "regions": [
     "Europe"
    ],
-   "last_seen": "2026-12-08",
-   "active": false,
+   "last_seen": "2026-12-09",
+   "active": true,
    "desc": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.  \n For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. \n Senior Product Manager - Developer Experience \n The Internal Developer Platform (IDP) cluster is on a mission to create standardized, scalable, and delightful experiences across the software development life cycle (SDLC) so Adyen engineers are empowered to deliver value more efficiently and reliably for our customers.\n As a Senior Product Manager within the IDP cluster, you will manage a key stream of our platform evolution. Your goal is to transition our engineering organization from fragmented, \"tribal knowledge\" based flows to a cohesive, automated ecosystem that reduces cognitive load, minimizes manual toil, and ensures our platform scales with our global engineering footprint. 2026 is our year of deep optimization and resilience; you are a product leader who understands that scaling a platform requires balancing innovation with mandatory reliability and stability mandates\n What you’ll do: \n Optimize the SDLC: Drive initiatives to reduce SDLC friction, such as reducing CI flakiness and improving build insights, to help teams shift from centralized, manual processes to systemic, automated \"golden paths\".\n Drive Product Maturity: Take ownership of product lifecycle management by assessing the maturity of our toolset, executing on necessary deprecations, and ensuring our core products have clear adoption paths and value propositions.\n Build Technical Context: Partner with IDP engineering to bridge the gap between generic AI models and Adyen’s complex architecture. You will prioritize the rollout of AGENTS.md standards, internal RAG pipelines, and Model Context Protocol (MCP) servers for tools like GitLab and Jira.\n Foster Developer Autonomy: Work across the organization to bridge the gap between infrastructure and developer needs, building \"LEGO-block\" style abstractions that allow teams to own their pipelines and release cycles while maintaining secure, compliant guardrails.\n Validate ROI & Manage Vendors: Implement data-driven feedback loops to track adoption and measure SDLC improvements against core metrics like DXI, Change Failure Rate, and developer velocity\n Who you are: \n 10+ years of product experience ideally within Platform Engineering, Developer Experience (DevEx), or AI-enabled technical products.\n You are technically credible. You can confidently spar with engineers about system architecture, CI/CD pipeline constraints, and the balance between centralized governance and team autonomy.\n You are a master of change management. You know how to influence developer habits and drive adoption in highly opinionated technical environments.\n You are data-driven, capable of translating subjective developer feedback and system/usage data into clear impact metrics.\n You thrive in ambiguity. You can execute quickly without waiting for perfect information and adapt quickly to new information\n Our Diversity, Equity and Inclusion commitments  \n Our unique approach is a product of our diverse perspectives. This diversity of backgrounds and cultures is essential in helping us maintain our momentum. Our business and technical challenges are unique, and we need as many different voices as possible to join us in solving them - voices like yours. No matter who you are or where you’re from, we welcome you to be your true self at Adyen.  \n Studies show that women and members of underrepresented communities apply for jobs only if they meet 100% of the qualifications. Does this sound like you? If so, Adyen encourages you to reconsider and apply. We look forward to your application! \n What’s next? \n Ensuring a smooth and enjoyable candidate experience is critical for us. We aim to get back to you regarding your application within 5 business days. Our interview process tends to take about 4 weeks to complete, but may fluctuate depending on the role. Learn more about our hiring process here . Don’t be afraid to let us know if you need more flexibility. \n This role is based out of our [CITY NAME] office. We are an office-first company and value in-person collaboration; we do not offer remote-only roles.",
    "visa": "",
    "score": 67,
@@ -867,19 +867,19 @@
    "key": "agoda:8046187",
    "company": "Agoda",
    "tier": 2,
-   "title": "Director of Product, Tax Platform (Bangkok-based)",
+   "title": "Tax Product Leader (Bangkok-based)",
    "location": "Bangkok, Thailand",
    "url": "https://job-boards.greenhouse.io/agoda/jobs/8046187",
    "source": "greenhouse",
    "posted": "2026-07-07",
-   "level": "stretch",
+   "level": "senior",
    "regions": [
     "Thailand"
    ],
-   "last_seen": "2026-11-21",
-   "active": false,
+   "last_seen": "2026-12-09",
+   "active": true,
    "visa": "",
-   "score": 51,
+   "score": 73,
    "notified": true
   },
   "agoda:8230094": {
@@ -3383,6 +3383,28 @@
    "score": 79,
    "notified": true
   },
+  "amazon:10602310": {
+   "first_seen": "2026-12-09",
+   "key": "amazon:10602310",
+   "first_seen_at": "2026-12-09T21:15Z",
+   "company": "Amazon",
+   "tier": 1,
+   "title": "Sr Product Manager, Technical, AWS Forward Deployed Engineering (FDE)",
+   "location": "London, England, GBR",
+   "url": "https://www.amazon.jobs/en/jobs/10602310/sr-product-manager-technical-aws-forward-deployed-engineering-fde",
+   "source": "amazon",
+   "posted": "2026-11-11",
+   "level": "senior",
+   "regions": [
+    "UK"
+   ],
+   "last_seen": "2026-12-09",
+   "active": true,
+   "desc": "95% of enterprise technology pilots deliver zero measurable P&L impact. The technology works — the gap is in the last mile: getting production systems running inside complex enterprises where legacy infrastructure, regulated data, and organizational complexity collide. AWS is making a billion-dollar investment in Forward Deployed Engineering to close that gap.\nYou are a product manager embedded inside an FDE delivery pod, owning the product lifecycle for customer engagements — from discovery through production delivery. You work directly inside enterprise customers: performing discovery, defining outcomes, writing specs, managing trade-offs, and working hand-in-hand with engineering to ship production systems under compressed timelines.\nThis is not a traditional AWS PM role. You are field-facing — you work with customers regularly and turn engagement learnings into platform improvements. You own the why and what for your engagements, while engineering owns the how.\nTraveling 30-50% is required for this role. \nKey job responsibilities\nCustomer Discovery and Scoping\n• Partner with sales and senior PMs to perform customer discovery — mapping business goals, technical landscape, and problems worth solving\n• Engage with Director-level and senior technical stakeholders at enterprise customers to understand how AI technology can address their business challenges\n• Work with your engineering counterparts to define the minimum lovable product, write success criteria, and quantify expected business value\nProduct Ownership and Delivery\n• Own customer outcomes for your engagements, operating inside customer environments with real constraints — regulated data, brownfield infrastructure, multi-stakeholder governance\n• Follow AI DLC to iteratively define problems, write requirements, and deliver production code in weeks, not months\n• Drive solutions from launch to adoption by capturing user feedback, iterating, and proving defined business value\n• Make judgment calls about what simplifications are acceptable and when a product is ready to ship versus when it needs more iteration\nPlatform Feedback\n• Identify what breaks or slows down across your deployments and surface those findings to senior PMs and engineering\n• Contribute to the feedback loop between field delivery and the product/engineering roadmap\n• Advocate for graduating custom pod work into reusable platform capabilities with supporting data\nIndustry Learning and Reuse\n• Build domain expertise within your engagement vertical\n• Contribute to industry-specific accelerators, reference architectures, and blueprints that make future engagements faster\n• Document repeatable patterns from your work so solved problems become reusable assets\nGo-to-Market Contribution\n• Contribute to customer stories and reference architectures drawn from your engagements\n• Provide field-level input on pricing, positioning, and what it takes to deliver outcomes to sales and marketing partners\n10047\nAbout the team\nABOUT AWS:\nDiverse Experiences \nAmazon values diverse experiences. Even if you do not meet all of the preferred qualifications and skills listed in the job description, we encourage candidates to apply. If your career is just starting, hasn’t followed a traditional path, or includes alternative experiences, don’t let it stop you from applying. \nWhy AWS \nAmazon Web Services (AWS) is the world’s most comprehensive and broadly adopted cloud platform. We pioneered cloud computing and never stopped innovating — that’s why customers from the most successful startups to Global 500 companies trust our robust suite of products and services to power their businesses.\nWork/Life Balance \nWe value work-life harmony. Achieving success at work should never come at the expense of sacrifices at home, which is why we strive for flexibility as part of our working culture. When we feel supported in the workplace and at home, there’s nothing we can’t achieve in the cloud. \nInclusive Team Culture \nAWS values curiosity and connection. Our employee-led and company-sponsored affinity groups promote inclusion and empower our people to take pride in what makes us unique. Our inclusion events foster stronger, more collaborative teams. Our continual innovation is fueled by the bold ideas, fresh perspectives, and passionate voices our teams bring to everything we do.\nMentorship and Career Growth\nWe’re continuously raising our performance bar as we strive to become Earth’s Best Employer. That’s why you’ll find endless knowledge-sharing, mentorship and other career-advancing resources here to help you develop into a better-rounded professional. \n10047\n- Bachelor's degree in engineering, statistics, computer science, operations research, business analytics, information systems or equivalent\n- Experience in product or program management, product marketing, business development or technology\n- Experience in building AI/ML products or working with agentic systems and enterprise workflow automation\n- Experience defin",
+   "visa": "",
+   "score": 86,
+   "notified": true
+  },
   "amazon:10602645": {
    "first_seen": "2026-11-11",
    "key": "amazon:10602645",
@@ -4419,6 +4441,28 @@
    "score": 80,
    "notified": true
   },
+  "amazon:10624248": {
+   "first_seen": "2026-12-09",
+   "key": "amazon:10624248",
+   "first_seen_at": "2026-12-09T21:15Z",
+   "company": "Amazon",
+   "tier": 1,
+   "title": "Senior Product Manager - Tech, WW Seller Economics and Fees",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10624248/senior-product-manager-tech-ww-seller-economics-and-fees",
+   "source": "amazon",
+   "posted": "2026-12-09",
+   "level": "senior",
+   "regions": [
+    "India"
+   ],
+   "last_seen": "2026-12-09",
+   "active": true,
+   "desc": "Amazon is building a compliant, automated platform that enables internal teams to launch incentives end to end — complete with seller experience, measurement, and guardrails out of the box. As a Senior Product Manager, Technical on this team, you will own the product vision and roadmap for this platform and the agentic experiences that lets internal teams configure and launch incentive programs in a compliant manner. \nThis is a high-visibility role where you will partner directly with engineering to make architecture and design trade-off decisions, prioritize roadmaps grounded in technical constraints and customer needs, and ship products that measurably improve how internal customers interact with our incentives platform.\nKey job responsibilities\n- Define and own the product roadmap for the incentives platform, sequencing deliverables based on technical constraints, customer impact, and business priorities.\n- Partner with engineering teams on architecture and design trade-off decisions to build agentic, automated experiences for internal teams launching incentives.\n- Develop functional and non-functional requirements — including scalability, compliance, and performance considerations — and validate them through prototypes and usability testing.\n- Collaborate with cross-functional partners in finance, legal, data science, and operations to ensure incentive programs meet compliance standards and deliver measurable outcomes.\n- Analyze usage data, tenant feedback, and market trends to refine the platform's measurement and guardrail capabilities and inform future investments.\nA day in the life\nYou will start many mornings reviewing tenant feedback and platform metrics before joining a design review with your engineering partners, where you will debate trade-offs on the next iteration of the agentic launch experience. Afternoons often shift to writing requirements documents, aligning with compliance and legal stakeholders on guardrail design, or running a roadmap prioritization session with your product and engineering leads. You will regularly present progress and strategic recommendations to senior leadership.\nAbout the team\nOur team is responsible for the platform that powers how tenants create, launch, and measure incentive programs at Amazon. We are investing heavily in building the future of this platform so teams can go from idea to live incentive with built-in compliance, measurement, and guardrails reducing manual steps and accelerating time to market. We value collaboration, technical curiosity, and a genuine commitment to making our customers successful.\n- Bachelor's degree\n- Experience owning/driving roadmap strategy and definition\n- Experience with feature delivery and tradeoffs of a product\n- Experience contributing to engineering discussions around technology decisions and strategy related to a product\n- Experience managing technical products or online services\n- Experience in representing and advocating for a variety of critical customers and stakeholders during executive-level prioritization and planning\n- Experience in using analytical tools, such as Tableau, Qlikview, QuickSight\n- Experience in building and driving adoption of new tools\n- MBA\nOur inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.",
+   "visa": "",
+   "score": 89,
+   "notified": true
+  },
   "asana:7586966": {
    "first_seen": "2026-11-10",
    "key": "asana:7586966",
@@ -5085,6 +5129,28 @@
    "score": 57,
    "notified": true
   },
+  "celonis:8207126003": {
+   "first_seen": "2026-12-09",
+   "key": "celonis:8207126003",
+   "first_seen_at": "2026-12-09T21:15Z",
+   "company": "Celonis",
+   "tier": 2,
+   "title": "Associate Principal Product Manager, Process Management",
+   "location": "Munich, Germany",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8207126003?gh_jid=8207126003",
+   "source": "greenhouse",
+   "posted": "2026-12-09",
+   "level": "reach",
+   "regions": [
+    "Europe"
+   ],
+   "last_seen": "2026-12-09",
+   "active": true,
+   "desc": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global ecosystem of partners to make their AI agents, people, systems, and processes work together, achieving transformational outcomes. We believe there's a massive opportunity to unlock global productivity and sustainability by giving AI the context to understand how every business process really works. Join our mission to make processes work for people, companies, and the planet.\n The Role \n We are seeking a strategic and customer-centric Product Manager to lead the Consumption experience of Celonis' Business Process Management offering. You will be responsible for making process knowledge easily accessible, actionable and consumable across the Celonis platform, ensuring that process models become an integral part of how users understand, execute and improve their operations. \n Your mission is to transform process models from static documentation into living operational assets. You will build experiences that enable business users and AI agents to consume process knowledge in context—whether through Views, workflows, enterprise integrations or intelligent guidance. Working across Product, Design and Engineering, you will ensure process knowledge is available wherever decisions are made and work gets done. As AI increasingly becomes a consumer of enterprise knowledge, you will define how process models and related content can be exposed in structured, contextual and scalable ways to power intelligent assistants and autonomous workflows. \n The work you'll do: \n Define the Consumption Strategy: Own the product vision and multi-year roadmap for process knowledge consumption across the Celonis platform, making process information discoverable, contextual and actionable for both human users and AI-powered experiences. \n Deliver Best-in-Class User Experiences: Lead the evolution of process consumption experiences in Views, including the navigation experience, standard reports, manuals and other business-facing components. \n Enable AI Consumption: Define the capabilities and content structures that allow AI agents and intelligent assistants to reliably consume process knowledge, while partnering with AI teams on agentic experiences built on top of these foundations. \n Platform Integration: Partner closely with the Studio, Process Intelligence and Workflow teams to embed process knowledge into operational experiences and ensure seamless integration across the Celonis platform. \n Enterprise Connectivity: Drive integrations with third-party ecosystems and enterprise applications (e.g. Enterprise Architecture Management, HR Management) to surface process knowledge where users already work. \n Cross Functional Leadership: Collaborate with Product Design, Engineering, AI teams, Customer Success and Solution Engineering to translate customer needs into intuitive product experiences and ensure successful customer adoption. \n Customer & Market Engagement: Work directly with customers and internal stakeholders to validate product direction, support strategic opportunities and continuously evolve the offering based on market feedback. \n Qualifications: \n Educational Background: An analytical background, with a passion for user experience, data and methodologies. \n Product Experience: 5-10 years of experience in product management within the enterprise software field, enterprise SaaS/Cloud products. \n Skills: Proactive mindset, collaborative approach, and exceptional communication skills. \n Leadership: Proven experience in leading and streamlining efforts across multiple engineering teams. \n Adaptability: Comfortable driving clarity in ambiguous situations and thriving in a dynamic, fast-paced environment. \n Language Skills: Excellent English communication skills; German communication skills are a plus. \n Preferred Qualifications: \n Domain expertise: Familiarity with business process management, i.e. process modeling (BPM), org modeling, system modeling, customer journey modelling is a plus. Familiarity with process mining is another plus. \n Industry Knowledge: Understanding of the Process Intelligence market and trends. \n Early-Stage Product Experience : Proven track record of bringing a product from early stages through the discovery phase to the scale phase. \n 197289803 \n What Celonis can offer you: \n Pioneer Innovation: Work with the global leader in Process Mining and the Process Intelligence Graph to shape the future of AI-driven business operations.\n Ownership from Day 1: Every full-time \"Celonaut\" is an owner, receiving Restricted Stock Units (RSUs) and merit-based refresh grants.\n Unrivaled Family Support: Benefit from our inclusive parental leave policy—24 wee",
+   "visa": "",
+   "score": 61,
+   "notified": true
+  },
   "cloudflare:8158527": {
    "first_seen": "2026-10-21",
    "key": "cloudflare:8158527",
@@ -5319,6 +5385,28 @@
    "active": false,
    "visa": "",
    "score": 58,
+   "notified": true
+  },
+  "datadog:8405975": {
+   "first_seen": "2026-12-09",
+   "key": "datadog:8405975",
+   "first_seen_at": "2026-12-09T21:15Z",
+   "company": "Datadog",
+   "tier": 1,
+   "title": "Group Product Manager, Shared Security Platform Capabilities",
+   "location": "Paris, France",
+   "url": "https://careers.datadoghq.com/detail/8405975/?gh_jid=8405975",
+   "source": "greenhouse",
+   "posted": "2026-11-23",
+   "level": "reach",
+   "regions": [
+    "Europe"
+   ],
+   "last_seen": "2026-12-09",
+   "active": true,
+   "desc": "About Datadog: \n We're on a mission to build the best platform in the world to defend the enterprise from code-to-SOC. Used by thousands of companies globally, Datadog security products uniquely leverage Datadog’s unified security and observability platform so Security, DevOps and SRE can collaborate rapidly and seamlessly to deliver better detection, prioritization and remediation. Our product and engineering culture values pragmatism, honesty, and simplicity to solve hard problems the right way.\n The Opportunity: \n In this competitive market, the Group Product Manager (GPM) for Shared Security Platform Capabilities will play a mission-critical role in providing product, strategy and team leadership to grow Datadog’s security market share through differentiation, innovation and compelling customer value enabled through platform capabilities supporting critical security use cases and workflows across the entire Datadog Security product portfolio.\n You Will:  \n Lead and own product strategy and roadmap for shared security platform capabilities supporting the complete Datadog security portfolio, including the autonomous loop foundations, security graph, common data models, MCP , workflows and unified platform UX.\n Ensure predictable roadmap execution across direct and partner teams to achieve product roadmap and business goals.\n Manage and grow individual contributor (IC) Product Managers, ensuring they are motivated, delivering high quality work and finding high fulfillment.\n Model and contribute to a culture of learning and collaboration across product management and the broader organization\n Raise the bar of PM leadership through leadership in strategy development, roadmap planning and execution, GTM and overall product-leader responsibilities.\n You Are: \n An experienced leader in Product Management with demonstrated experience driving shared platform capabilities in service of multiple products, as well as business growth and customer adoption success.\n A seasoned team leader with experience directly managing product management teams and mentoring talent into sustained high performers. \n Passionate about GTM and have demonstrated success in developing GTM programs and achieving GTM targets with counterparts in sales, sales engineering, channels, marketing and customer success. \n Excellent at cross-functional alignment and ensuring all partner organizations are fully aligned and committed to delivering what is needed to achieve roadmap and business goals.\n Highly customer-centric and a convincing champion of the needs of the customer to deliver a compelling, high value and high quality customer experience across all phases of the customer lifecycle\n Previously an software engineer, security engineer or have demonstrated technical knowledge to be able to discuss technical concepts with customers and engineering counterparts\n A compelling presenter with excellent verbal and written communication skills with a proven track record of presenting and defending your ideas to executive, technical and non-technical audiences, as well as external audiences including industry analysts.\n Highly data-driven with an advanced analytical aptitude that can draw critical insights through synthesizing market, competitive, usage, pipeline and other data sources.\n Why You Should Apply:  \n New hire stock equity (RSUs) and employee stock purchase plan (ESPP)\n Continuous professional development, product training, and career pathing\n Intra-departmental mentor and buddy program for in-house networking\n An inclusive company culture, ability to join our Community Guilds\n Access to Inclusion Talks, our Internal panel discussions\n Free, global Spring Health benefits for employees and dependents age 6+\n Competitive global benefits\n #LI-Hybrid\n About Datadog:  \n Datadog is the leading observability and security platform for the AI era, providing businesses with unified visibility across the technology stack to manage complexity at scale. It brings applications, infrastructure, data, models, and security into one place, using AI to detect and resolve issues before they impact customers. Trusted globally by Fortune 500 companies and high-growth AI leaders, Datadog enables businesses to move faster with clarity and confidence. Learn more about #DatadogLife on Instagram , LinkedIn, and Datadog Learning Center. \n Equal Opportunity at Datadog: \n Datadog is proud to offer equal employment opportunity to everyone regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity, veteran status, and other characteristics protected by law. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. Here are our Candidate Legal Notices for your reference. \n Datadog endeavors to make our Careers Page accessible to all users. If you would like to contact us regarding the accessibility of our website or need assistance ",
+   "visa": "",
+   "score": 70,
    "notified": true
   },
   "datadog:8437666": {
@@ -10138,16 +10226,16 @@
    "location": "India, Karnataka, Bangalore; India, Telangana, Hyderabad",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557040598",
    "source": "microsoft",
-   "posted": "2026-10-16",
+   "posted": "2026-12-09",
    "level": "senior",
    "regions": [
     "India"
    ],
-   "last_seen": "2026-11-27",
-   "active": false,
+   "last_seen": "2026-12-09",
+   "active": true,
    "notified": true,
    "visa": "",
-   "score": 73
+   "score": 83
   },
   "microsoft:1970393557041935": {
    "first_seen": "2026-10-21",
@@ -10324,15 +10412,15 @@
    "location": "Canada, British Columbia, Vancouver",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557070625",
    "source": "microsoft",
-   "posted": "2026-11-10",
+   "posted": "2026-12-09",
    "level": "senior",
    "regions": [
     "Canada"
    ],
-   "last_seen": "2026-11-14",
-   "active": false,
+   "last_seen": "2026-12-09",
+   "active": true,
    "visa": "",
-   "score": 77,
+   "score": 87,
    "notified": true
   },
   "microsoft:1970393557073389": {
@@ -14988,6 +15076,50 @@
    "desc": "Wise is a global technology company, building the best way to move and manage the world’s money.\n Min fees. Max ease. Full speed. \n Whether people and businesses are sending money to another country, spending abroad, or making and receiving international payments, Wise is on a mission to make their lives easier and save them money.\n As part of our team, you will be helping us create an entirely new network for the world's money.\n For everyone, everywhere. \n More about our mission and what we offer .\n About the Role \n Criminals love fast, cheap cross-border money movement just as much as our genuine customers do. Our vision is clean money without borders, and we’re looking for a Senior Product Manager to build the next generation of AI-augmented investigative tools that help us catch financial crime at a global scale.\n Sitting inside our Anti-Money Laundering (AML) Squad across London and Tallinn, you will lead product for AML Investigations. When our real-time models flag potential money laundering, terrorism financing, or human exploitation, specialist investigators step in to analyse complex behaviours, map criminal networks, and report findings to Financial Intelligence Units (FIUs) and law enforcement across 65+ regulatory licences.\n Your mission is to build a \"super-investigator\" experience: combining strong product taste and UX with Large Language Models (LLMs), network graph intelligence, and automation so our teams can adjudicate complex cases faster and more accurately than humanly possible alone.\n What You’ll Own \n Reimagine Investigative UX & Tooling: Partner closely with Product Design and Operations to turn complex data transaction patterns, adverse media, and multi-account criminal network graphs into an intuitive, high-speed workspace.\n Deploy LLMs to Augment Human Judgement: Identify where LLMs and automation can eliminate manual grunt work (such as automated evidence synthesis, web intelligence gathering, and Suspicious Activity Report drafting) so investigators focus purely on high-judgement decisions.\n Drive Core Squad Metrics: Own and optimise Decision Accuracy (DA), Average Handling Time (AHT), and Cost per SAR, balancing operational efficiency with uncompromising regulatory quality.\n Lead Cross-Functional Execution: Work side-by-side with Engineers, Data Scientists, Product Designers, Operations Leads, and Product Compliance Managers to define the product vision, prioritise your roadmap, and ship iteratively.\n A Bit About You \n Experienced Product Builder: 4–8+ years of direct Product Management experience solving complex, high-scale problems with measurable impact.\n Exceptional UX Taste & Internal Tooling Empathy: Proven track record building workflows or internal tools with a heavy user-experience component—deeply understanding human behaviour and how great design drives speed and accuracy.\n Hands-On LLM / AI Experience: Direct experience building with LLMs or AI-assisted workflows to synthesise complex information, automate manual processes, or augment human decision-making.\n Data-Driven & Outcome-Focused: Proficient in using both quantitative metrics (A/B testing, cohort analysis, precision/accuracy tracking) and qualitative user research to diagnose bottlenecks and validate impact.\n Pragmatic Stakeholder Partner: Able to work seamlessly with non-technical Operations teams alongside Engineering and Data Science, translating regulatory obligations into clear, shippable product building blocks.\n Bonus Points: Prior experience in Financial Crime, AML, Fraud, Trust & Safety, or network/entity-resolution platforms.\n Why You’ll Want to Join Us \n High-Impact Global Mission: Protect 19M+ customers and £145B+ in annual volume against real-world harm, working directly with global regulators and law enforcement.\n Product-Led Autonomy: Wise teams own their vision, roadmap, and metrics—you have the freedom to rethink our investigative platform from the ground up.\n Experienced Product Leadership: Report directly to Susana Lopes (Product Director, AML) and learn from seasoned product leaders including Gergő Horányi and Nilan Peiris.\n For everyone, everywhere. We're people building money without borders  — without judgement or prejudice, too. We believe teams are strongest when they are diverse, equitable and inclusive.\n We're proud to have a truly international team, and we celebrate our differences.\nInclusive teams help us live our values and make sure every Wiser feels respected, empowered to contribute towards our mission and able to progress in their careers.\n If you want to find out more about what it's like to work at Wise visit  Wise.Jobs .\n Keep up to date with life at Wise by following us on  LinkedIn  and  Instagram .",
    "visa": "",
    "score": 84,
+   "notified": true
+  },
+  "wise:744000166200864": {
+   "first_seen": "2026-12-09",
+   "key": "wise:744000166200864",
+   "first_seen_at": "2026-12-09T21:15Z",
+   "company": "Wise",
+   "tier": 2,
+   "title": "Senior Product Manager - AML Investigator Experience",
+   "location": "London, , United Kingdom",
+   "url": "https://jobs.smartrecruiters.com/Wise/744000166200864",
+   "source": "smartrecruiters",
+   "posted": "2026-12-09",
+   "level": "senior",
+   "regions": [
+    "UK"
+   ],
+   "last_seen": "2026-12-09",
+   "active": true,
+   "desc": "Wise is a global technology company, building the best way to move and manage the world’s money.\n Min fees. Max ease. Full speed. \n Whether people and businesses are sending money to another country, spending abroad, or making and receiving international payments, Wise is on a mission to make their lives easier and save them money.\n As part of our team, you will be helping us create an entirely new network for the world's money.\n For everyone, everywhere. \n More about our mission and what we offer .\n Why You’ll Want to Join Us \n Meaningful team mission with huge global reach: You’ll be fighting money laundering, terrorism financing and human exploitation across Wise’s £145B+ annual cross-border volume. You’ll be working with global regulators and law enforcement across 65+ licenses and 160+ countries. \n Cutting edge tech: You’ll be developing state of the art systems to investigate crime in real time, spanning machine learning, LLMs and anything else your team feels is needed to tackle the problem.\n Product led company: Wise lives and breathes empowerment. Our growth and progress is all down to autonomous product teams investing in what they believe will get us to our mission. You and the team have full authority to decide and the responsibility to get results.\n Learn from experienced product leadership: You’ll work directly with product management veterans who will invest in your growth and development. You’ll report to Susana and learn from Gergő and Nilan .\n Beloved products: Imagine every time you tell someone you work at Wise being showered with compliments about how much they love the product. Our most recent Net Promoter Score was 65+, and over 70% of new customers come through “word-of-mouth”.\n About the Role \n Criminals love fast, cheap cross-border money movement just as much as our genuine customers do. Our vision is clean money without borders, and we’re looking for a Senior Product Manager to build the next generation of AI-augmented investigative tools that help us catch financial crime at a global scale.\n Sitting inside our Anti-Money Laundering (AML) Squad across London and Tallinn, you will lead product for AML Investigations. When our real-time models flag potential money laundering, terrorism financing, or human exploitation, specialist investigators step in to analyse complex behaviours, map criminal networks, and report findings to Financial Intelligence Units (FIUs) and law enforcement across 65+ regulatory licences.\n Your mission is to build a \"super-investigator\" experience: combining strong product taste and UX with Large Language Models (LLMs), network graph intelligence, and automation so our teams can adjudicate complex cases faster and more accurately than humanly possible alone.\n What You’ll Own \n Reimagine Investigative UX & Tooling: Partner closely with Product Design and Operations to turn complex data transaction patterns, adverse media, and multi-account criminal network graphs into an intuitive, high-speed workspace.\n Deploy LLMs to Augment Human Judgement: Identify where LLMs and automation can eliminate manual grunt work (such as automated evidence synthesis, web intelligence gathering, and Suspicious Activity Report drafting) so investigators focus purely on high-judgement decisions.\n Drive Core Squad Metrics: Own and optimise Decision Accuracy (DA), Average Handling Time (AHT), and Cost per SAR, balancing operational efficiency with uncompromising regulatory quality.\n Lead Cross-Functional Execution: Work side-by-side with Engineers, Data Scientists, Product Designers, Operations Leads, and Product Compliance Managers to define the product vision, prioritise your roadmap, and ship iteratively.\n A Bit About You \n Experienced Product Builder: 4–8+ years of direct Product Management experience solving complex, high-scale problems with measurable impact.\n Exceptional UX Taste & Internal Tooling Empathy: Proven track record building workflows or internal tools with a heavy user-experience component—deeply understanding human behaviour and how great design drives speed and accuracy.\n Hands-On LLM / AI Experience: Direct experience building with LLMs or AI-assisted workflows to synthesise complex information, automate manual processes, or augment human decision-making.\n Data-Driven & Outcome-Focused: Proficient in using both quantitative metrics (A/B testing, cohort analysis, precision/accuracy tracking) and qualitative user research to diagnose bottlenecks and validate impact.\n Pragmatic Stakeholder Partner: Able to work seamlessly with non-technical Operations teams alongside Engineering and Data Science, translating regulatory obligations into clear, shippable product building blocks.\n Bonus Points: Prior experience in Financial Crime, AML, Fraud, Trust & Safety, or network/entity-resolution platforms.\n For everyone, everywhere. We're people building money without borders  — without judgement or prejudice, too. We believe teams are strongest when they are diverse, equitab",
+   "visa": "",
+   "score": 89,
+   "notified": true
+  },
+  "wise:744000166271849": {
+   "first_seen": "2026-12-09",
+   "key": "wise:744000166271849",
+   "first_seen_at": "2026-12-09T21:15Z",
+   "company": "Wise",
+   "tier": 2,
+   "title": "Principal Product Manager - EU & UK Money Movement ",
+   "location": "London, , United Kingdom",
+   "url": "https://jobs.smartrecruiters.com/Wise/744000166271849",
+   "source": "smartrecruiters",
+   "posted": "2026-12-09",
+   "level": "reach",
+   "regions": [
+    "UK"
+   ],
+   "last_seen": "2026-12-09",
+   "active": true,
+   "desc": "Wise is a global technology company, building the best way to move and manage the world’s money.\n Min fees. Max ease. Full speed. \n Whether people and businesses are sending money to another country, spending abroad, or making and receiving international payments, Wise is on a mission to make their lives easier and save them money.\n As part of our team, you'll help us build an international payments network that works for everyone – with direct connections to domestic payment systems, a global banking partner network, and infrastructure that moves billions for millions of customers every year.\n More about our mission and what we offer .\n Every transfer on Wise relies on money moving: coming in, being converted, and arriving in the recipient's account, on time and at the lowest possible cost. Money Movement owns the rails and regional experience that make this happen. That means payment scheme integrations, banking partner connectivity, routing, and the payment lifecycle from pay-in to payout.\n We're looking for a Principal Product Manager to own the roadmap and build out for Money Movement in the UK and our Western Europe markets. Most of this role is payments infrastructure: making transfers instant, cheaper and more reliable, and shaping how Wise connects to the world's payment systems for years to come.\n But payments infrastructure is only valuable when customers get to use it. A meaningful part of the role is working with our localisation and growth teams to launch new branches and local payment methods, and owning money movement products where the customer experience is central. You'll also help build a shared strategy with these teams and work out how we collaborate best.\n You'll work with engineers on scheme integrations and system design, with our Banking & Partnerships team on partner and central bank relationships, and with Design, Treasury, Finance, Compliance and Operations to launch new capabilities safely in regulated environments.\n What you'll be doing \n Own the strategy and roadmap for your money movement area. You'll set the vision, define the KPI targets, and turn ambiguous problems into a clear, prioritised roadmap.\n Make money move faster and cheaper. Find and deliver the changes that increase the share of instant transfers, lower cost per transaction and improve payment success rates.\n Build direct access to payment schemes. Lead the product work for new scheme integrations and direct participation. Work with banking partners, central banks and scheme operators to get there. For existing integrations, fulfill ongoing requirements such as annual and ad-hoc assurance requests.\n Drive resilience and reliability. Own the KPIs for the rails in your remit (speed, cost, success rate, availability, unit economics). Ensure we have redundancy to keep serving customers when our partners have problems.\n Design for scale. Help build multi-rail, multi-partner routing and payment lifecycle capabilities that let Wise add new routes, currencies and markets quickly. Help Wise Platform partners embed Wise's money movement capabilities in their own products.\n Be data-led. Do your own analysis, frame hypotheses and measure impact. You should be comfortable writing SQL and digging into the data yourself.\n Launch new products in new markets. With Localisation and Growth teams, deliver the money movement capabilities behind new branches and new local payment methods, from integration through to a great first experience for customers.\n Influence beyond your team. Set direction beyond your own team. Define how Wise approaches direct payment system access and best practice for new integrations, influencing other teams and all levels of leadership. Coach and mentor other PMs.\n What success looks like \n Faster money movement - particularly improving our instant and Lower cost per transaction through direct access, smarter routing and better partner economics\n Higher payment success rates, and fewer returns, rejects and manual interventions\n New schemes, routes or partners launched safely, with Compliance, Treasury and Operations ready from day one\n New branches and local payment methods launched with Localisation and Growth teams that customers adopt quickly\n A clear, credible multi-year roadmap that leadership and partner teams understand and support\n What we're looking for \n Significant product management experience. You’ve honed the skills needed to ship products with high quality and at scale. You have a proven track record in driving business outcomes. You’re comfortable setting multi-team product strategy\n Payments or money movement experience. You've built payment products, banking partner integrations, and / or clearing and settlement infrastructure\n Technical depth. You can talk system architecture, APIs, message standards (e.g. ISO 20022) and trade-offs credibly with engineers, and you're happy to get into the details\n Strong analytical skills. You make decisions using data and commercial judgement, and y",
+   "visa": "",
+   "score": 73,
    "notified": true
   },
   "wolt:8164157": {
