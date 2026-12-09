@@ -1,13 +1,13 @@
 {
-"blocked_until": "2026-12-08T15:41Z",
+"blocked_until": "2026-12-09T01:56Z",
 "health": {
-"calls": 1,
-"cards": 0,
+"calls": 2,
+"cards": 10,
 "errors": 1,
 "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-"new": 0,
+"new": 10,
 "rate_limited": true,
-"requests": 1,
+"requests": 2,
 "window_min": 1440
 },
 "jobs": {
@@ -118,6 +118,24 @@
 "tier": 3,
 "title": "(Senior) Data Infra Product Manager, On Chain (Algorithm and Search)",
 "url": "https://www.linkedin.com/jobs/view/4416387940/",
+"visa": ""
+},
+"4423509173": {
+"company": "Pixalate",
+"dup": false,
+"first_seen_at": "2026-12-09T01:16Z",
+"id": "4423509173",
+"level": "unlevelled",
+"location": "Singapore, Singapore",
+"posted": "2026-12-08",
+"posted_ts": "2026-12-08T23:16Z",
+"regions": [
+"Singapore"
+],
+"score": 55,
+"tier": 3,
+"title": "Product Manager - Trust & Safety",
+"url": "https://www.linkedin.com/jobs/view/4423509173/",
 "visa": ""
 },
 "4426473258": {
@@ -554,22 +572,22 @@
 "url": "https://www.linkedin.com/jobs/view/4474322654/",
 "visa": ""
 },
-"4474713538": {
-"company": "Orisha",
+"4479040044": {
+"company": "Shopee",
 "dup": false,
-"first_seen_at": "2026-12-01T21:42Z",
-"id": "4474713538",
-"level": "senior",
-"location": "Stockholm, Stockholm County, Sweden",
-"posted": "2026-12-01",
-"posted_ts": "2026-12-01T12:42Z",
+"first_seen_at": "2026-12-09T01:16Z",
+"id": "4479040044",
+"level": "unlevelled",
+"location": "Singapore, Singapore",
+"posted": "2026-12-08",
+"posted_ts": "2026-12-08T13:16Z",
 "regions": [
-"Europe"
+"Singapore"
 ],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4474713538/",
+"score": 64,
+"tier": 2,
+"title": "Product Manager, App & Growth - Payment",
+"url": "https://www.linkedin.com/jobs/view/4479040044/",
 "visa": ""
 },
 "4479406716": {
@@ -627,24 +645,6 @@
 "url": "https://www.linkedin.com/jobs/view/4480076398/",
 "visa": ""
 },
-"4480096194": {
-"company": "TD SYNNEX Spain",
-"dup": false,
-"first_seen_at": "2026-12-01T21:42Z",
-"id": "4480096194",
-"level": "unlevelled",
-"location": "Barcelona, Catalonia, Spain",
-"posted": "2026-12-01",
-"posted_ts": "2026-12-01T17:42Z",
-"regions": [
-"Europe"
-],
-"score": 54,
-"tier": 3,
-"title": "Google Cloud Product Manager - Distribution & API Integrations",
-"url": "https://www.linkedin.com/jobs/view/4480096194/",
-"visa": ""
-},
 "4480753608": {
 "company": "Agoda",
 "dup": true,
@@ -681,24 +681,6 @@
 "url": "https://www.linkedin.com/jobs/view/4480765202/",
 "visa": ""
 },
-"4480961699": {
-"company": "Viatris",
-"dup": false,
-"first_seen_at": "2026-12-01T21:42Z",
-"id": "4480961699",
-"level": "senior",
-"location": "Zürich Metropolitan Area",
-"posted": "2026-12-01",
-"posted_ts": "2026-12-01T09:42Z",
-"regions": [
-"Europe"
-],
-"score": 70,
-"tier": 3,
-"title": "(Senior) Product Manager (m/f/d) CH & AT",
-"url": "https://www.linkedin.com/jobs/view/4480961699/",
-"visa": ""
-},
 "4481318497": {
 "company": "pay.com.au",
 "dup": false,
@@ -715,24 +697,6 @@
 "tier": 3,
 "title": "Senior Product Manager, AI",
 "url": "https://www.linkedin.com/jobs/view/4481318497/",
-"visa": ""
-},
-"4481532400": {
-"company": "Suva",
-"dup": false,
-"first_seen_at": "2026-12-01T21:42Z",
-"id": "4481532400",
-"level": "unlevelled",
-"location": "Lucerne, Lucerne, Switzerland",
-"posted": "2026-12-01",
-"posted_ts": "2026-12-01T12:42Z",
-"regions": [
-"Europe"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager:in Datenschutz 80 - 100 %",
-"url": "https://www.linkedin.com/jobs/view/4481532400/",
 "visa": ""
 },
 "4481679235": {
@@ -790,22 +754,22 @@
 "url": "https://www.linkedin.com/jobs/view/4482864429/",
 "visa": ""
 },
-"4484326123": {
-"company": "Woolsocks - The money app",
+"4484047895": {
+"company": "Rockwell Automation",
 "dup": false,
-"first_seen_at": "2026-12-01T21:42Z",
-"id": "4484326123",
+"first_seen_at": "2026-12-09T01:16Z",
+"id": "4484047895",
 "level": "unlevelled",
-"location": "Lucerne, Switzerland",
-"posted": "2026-12-01",
-"posted_ts": "2026-12-01T08:42Z",
+"location": "Singapore, Singapore",
+"posted": "2026-12-08",
+"posted_ts": "2026-12-08T14:16Z",
 "regions": [
-"Europe"
+"Singapore"
 ],
-"score": 54,
+"score": 51,
 "tier": 3,
-"title": "Product Manager - Investing",
-"url": "https://www.linkedin.com/jobs/view/4484326123/",
+"title": "Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4484047895/",
 "visa": ""
 },
 "4485563409": {
@@ -861,24 +825,6 @@
 "tier": 3,
 "title": "Technical Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4486562445/",
-"visa": ""
-},
-"4487909162": {
-"company": "Silex Microsystems",
-"dup": false,
-"first_seen_at": "2026-12-01T21:42Z",
-"id": "4487909162",
-"level": "senior",
-"location": "Järfälla, Stockholm County, Sweden",
-"posted": "2026-12-01",
-"posted_ts": "2026-12-01T10:42Z",
-"regions": [
-"Europe"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager - Product Development",
-"url": "https://www.linkedin.com/jobs/view/4487909162/",
 "visa": ""
 },
 "4488226160": {
@@ -1010,96 +956,6 @@
 "url": "https://www.linkedin.com/jobs/view/4489115204/",
 "visa": ""
 },
-"4489141660": {
-"company": "Grafana Labs",
-"dup": true,
-"first_seen_at": "2026-12-01T21:42Z",
-"id": "4489141660",
-"level": "senior",
-"location": "Madrid, Community of Madrid, Spain",
-"posted": "2026-12-01",
-"posted_ts": "2026-12-01T11:42Z",
-"regions": [
-"Europe"
-],
-"score": 90,
-"tier": 1,
-"title": "Senior Product Manager, App o11y | Spain | Remote",
-"url": "https://www.linkedin.com/jobs/view/4489141660/",
-"visa": ""
-},
-"4489141904": {
-"company": "Stripe",
-"dup": true,
-"first_seen_at": "2026-12-01T21:42Z",
-"id": "4489141904",
-"level": "reach",
-"location": "Barcelona, Catalonia, Spain",
-"posted": "2026-12-01",
-"posted_ts": "2026-12-01T18:42Z",
-"regions": [
-"Europe"
-],
-"score": 74,
-"tier": 1,
-"title": "Staff Product Manager, Mobile",
-"url": "https://www.linkedin.com/jobs/view/4489141904/",
-"visa": ""
-},
-"4489145551": {
-"company": "Grafana Labs",
-"dup": true,
-"first_seen_at": "2026-12-01T21:42Z",
-"id": "4489145551",
-"level": "senior",
-"location": "Stockholm, Stockholm County, Sweden",
-"posted": "2026-12-01",
-"posted_ts": "2026-12-01T12:42Z",
-"regions": [
-"Europe"
-],
-"score": 90,
-"tier": 1,
-"title": "Senior Product Manager, App o11y | Sweden | Remote",
-"url": "https://www.linkedin.com/jobs/view/4489145551/",
-"visa": ""
-},
-"4489147807": {
-"company": "Stripe",
-"dup": true,
-"first_seen_at": "2026-12-01T21:42Z",
-"id": "4489147807",
-"level": "reach",
-"location": "Spain",
-"posted": "2026-12-01",
-"posted_ts": "2026-12-01T18:42Z",
-"regions": [
-"Europe"
-],
-"score": 74,
-"tier": 1,
-"title": "Staff Product Manager, Mobile",
-"url": "https://www.linkedin.com/jobs/view/4489147807/",
-"visa": ""
-},
-"4489283028": {
-"company": "TeamSystem",
-"dup": false,
-"first_seen_at": "2026-12-01T21:42Z",
-"id": "4489283028",
-"level": "unlevelled",
-"location": "Madrid, Community of Madrid, Spain",
-"posted": "2026-12-01",
-"posted_ts": "2026-12-01T16:42Z",
-"regions": [
-"Europe"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager AI",
-"url": "https://www.linkedin.com/jobs/view/4489283028/",
-"visa": ""
-},
 "4489445841": {
 "company": "Riverty",
 "dup": false,
@@ -1134,6 +990,25 @@
 "tier": 3,
 "title": "Sr Product Manager - Virality, Referrals & KOL",
 "url": "https://www.linkedin.com/jobs/view/4489514027/",
+"visa": ""
+},
+"4489740532": {
+"alerted": true,
+"company": "Google",
+"dup": false,
+"first_seen_at": "2026-12-09T01:16Z",
+"id": "4489740532",
+"level": "unlevelled",
+"location": "Singapore",
+"posted": "2026-12-08",
+"posted_ts": "2026-12-08T11:16Z",
+"regions": [
+"Singapore"
+],
+"score": 81,
+"tier": 1,
+"title": "Product Manager, Google Wallet, OEM and SE Integrations, CPX",
+"url": "https://www.linkedin.com/jobs/view/4489740532/",
 "visa": ""
 },
 "4489913210": {
@@ -1244,22 +1119,22 @@
 "url": "https://www.linkedin.com/jobs/view/4491011969/",
 "visa": ""
 },
-"4492085226": {
-"company": "Sonar",
-"dup": false,
-"first_seen_at": "2026-12-01T21:42Z",
-"id": "4492085226",
+"4491150315": {
+"company": "Stripe",
+"dup": true,
+"first_seen_at": "2026-12-09T01:16Z",
+"id": "4491150315",
 "level": "unlevelled",
-"location": "Geneva, Geneva, Switzerland",
-"posted": "2026-12-01",
-"posted_ts": "2026-12-01T12:42Z",
+"location": "Singapore, Singapore",
+"posted": "2026-12-08",
+"posted_ts": "2026-12-08T18:16Z",
 "regions": [
-"Europe"
+"Singapore"
 ],
-"score": 54,
-"tier": 3,
-"title": "Analysis Experience Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4492085226/",
+"score": 81,
+"tier": 1,
+"title": "Product Manager, Card Networks",
+"url": "https://www.linkedin.com/jobs/view/4491150315/",
 "visa": ""
 },
 "4492801053": {
@@ -1278,24 +1153,6 @@
 "tier": 3,
 "title": "Senior Technical Product Manager (Account & Billing)",
 "url": "https://www.linkedin.com/jobs/view/4492801053/",
-"visa": ""
-},
-"4493891721": {
-"company": "Capitole",
-"dup": false,
-"first_seen_at": "2026-12-01T21:42Z",
-"id": "4493891721",
-"level": "unlevelled",
-"location": "Madrid, Community of Madrid, Spain",
-"posted": "2026-12-01",
-"posted_ts": "2026-12-01T16:42Z",
-"regions": [
-"Europe"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager - ECommerce / OmniChannel",
-"url": "https://www.linkedin.com/jobs/view/4493891721/",
 "visa": ""
 },
 "4494860970": {
@@ -1406,186 +1263,6 @@
 "url": "https://www.linkedin.com/jobs/view/4496150115/",
 "visa": ""
 },
-"4496293200": {
-"company": "BizAway",
-"dup": false,
-"first_seen_at": "2026-12-01T21:42Z",
-"id": "4496293200",
-"level": "unlevelled",
-"location": "Barcelona, Catalonia, Spain",
-"posted": "2026-12-01",
-"posted_ts": "2026-12-01T10:42Z",
-"regions": [
-"Europe"
-],
-"score": 58,
-"tier": 3,
-"title": "Product Manager – Accounting & Payments",
-"url": "https://www.linkedin.com/jobs/view/4496293200/",
-"visa": ""
-},
-"4496757895": {
-"company": "Arrive",
-"dup": false,
-"first_seen_at": "2026-12-01T21:42Z",
-"id": "4496757895",
-"level": "unlevelled",
-"location": "Stockholm, Stockholm County, Sweden",
-"posted": "2026-12-01",
-"posted_ts": "2026-12-01T16:42Z",
-"regions": [
-"Europe"
-],
-"score": 58,
-"tier": 3,
-"title": "Product Manager - Partner Integrations",
-"url": "https://www.linkedin.com/jobs/view/4496757895/",
-"visa": ""
-},
-"4496762978": {
-"company": "Axelera AI",
-"dup": false,
-"first_seen_at": "2026-12-01T21:42Z",
-"id": "4496762978",
-"level": "stretch",
-"location": "Zurich, Zurich, Switzerland",
-"posted": "2026-12-01",
-"posted_ts": "2026-12-01T16:42Z",
-"regions": [
-"Europe"
-],
-"score": 48,
-"tier": 3,
-"title": "Product Manager/Director - AI Inference Accelerators",
-"url": "https://www.linkedin.com/jobs/view/4496762978/",
-"visa": ""
-},
-"4496763298": {
-"company": "Professionals Nord",
-"dup": false,
-"first_seen_at": "2026-12-01T21:42Z",
-"id": "4496763298",
-"level": "senior",
-"location": "Stockholm, Stockholm County, Sweden",
-"posted": "2026-12-01",
-"posted_ts": "2026-12-01T15:42Z",
-"regions": [
-"Europe"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4496763298/",
-"visa": ""
-},
-"4496763602": {
-"company": "Nordea",
-"dup": false,
-"first_seen_at": "2026-12-01T21:42Z",
-"id": "4496763602",
-"level": "unlevelled",
-"location": "Stockholm, Stockholm County, Sweden",
-"posted": "2026-12-01",
-"posted_ts": "2026-12-01T16:42Z",
-"regions": [
-"Europe"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager, Risk Management Data Warehouse & Risk Modelling Software",
-"url": "https://www.linkedin.com/jobs/view/4496763602/",
-"visa": ""
-},
-"4496764987": {
-"company": "Axelera AI",
-"dup": false,
-"first_seen_at": "2026-12-01T21:42Z",
-"id": "4496764987",
-"level": "stretch",
-"location": "Sweden",
-"posted": "2026-12-01",
-"posted_ts": "2026-12-01T16:42Z",
-"regions": [
-"Europe"
-],
-"score": 48,
-"tier": 3,
-"title": "Product Manager/Director - AI Inference Accelerators",
-"url": "https://www.linkedin.com/jobs/view/4496764987/",
-"visa": ""
-},
-"4496770690": {
-"company": "Tripledot Studios",
-"dup": false,
-"first_seen_at": "2026-12-01T21:42Z",
-"id": "4496770690",
-"level": "senior",
-"location": "Barcelona, Catalonia, Spain",
-"posted": "2026-12-01",
-"posted_ts": "2026-12-01T17:42Z",
-"regions": [
-"Europe"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Technical Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4496770690/",
-"visa": ""
-},
-"4496776045": {
-"company": "Arrive",
-"dup": false,
-"first_seen_at": "2026-12-01T21:42Z",
-"id": "4496776045",
-"level": "unlevelled",
-"location": "Stockholm, Stockholm County, Sweden",
-"posted": "2026-12-01",
-"posted_ts": "2026-12-01T16:42Z",
-"regions": [
-"Europe"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager - Insights",
-"url": "https://www.linkedin.com/jobs/view/4496776045/",
-"visa": ""
-},
-"4496780145": {
-"company": "Axelera AI",
-"dup": false,
-"first_seen_at": "2026-12-01T21:42Z",
-"id": "4496780145",
-"level": "stretch",
-"location": "Switzerland",
-"posted": "2026-12-01",
-"posted_ts": "2026-12-01T16:42Z",
-"regions": [
-"Europe"
-],
-"score": 48,
-"tier": 3,
-"title": "Product Manager/Director - AI Inference Accelerators",
-"url": "https://www.linkedin.com/jobs/view/4496780145/",
-"visa": ""
-},
-"4496786153": {
-"company": "CGI",
-"dup": false,
-"first_seen_at": "2026-12-01T21:42Z",
-"id": "4496786153",
-"level": "unlevelled",
-"location": "Stockholm, Stockholm County, Sweden",
-"posted": "2026-12-01",
-"posted_ts": "2026-12-01T17:42Z",
-"regions": [
-"Europe"
-],
-"score": 54,
-"tier": 3,
-"title": "Produktägare / Product Owner – e-ID och e-legitimation",
-"url": "https://www.linkedin.com/jobs/view/4496786153/",
-"visa": ""
-},
 "4496817571": {
 "company": "Moshtix",
 "dup": false,
@@ -1639,24 +1316,6 @@
 "tier": 3,
 "title": "Digital Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4496996765/",
-"visa": ""
-},
-"4497029490": {
-"company": "properti",
-"dup": false,
-"first_seen_at": "2026-12-01T21:42Z",
-"id": "4497029490",
-"level": "unlevelled",
-"location": "Zurich, Zurich, Switzerland",
-"posted": "2026-12-01",
-"posted_ts": "2026-12-01T18:42Z",
-"regions": [
-"Europe"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager & Builder – Real Estate Brokerage (w/m/d) 100% – Zürich",
-"url": "https://www.linkedin.com/jobs/view/4497029490/",
 "visa": ""
 },
 "4497103368": {
@@ -2019,6 +1678,24 @@
 "tier": 3,
 "title": "Technical Product Manager, Core Platform",
 "url": "https://www.linkedin.com/jobs/view/4497567651/",
+"visa": ""
+},
+"4497655461": {
+"company": "DHL Express",
+"dup": false,
+"first_seen_at": "2026-12-09T01:16Z",
+"id": "4497655461",
+"level": "senior",
+"location": "Singapore, Singapore",
+"posted": "2026-12-08",
+"posted_ts": "2026-12-08T03:16Z",
+"regions": [
+"Singapore"
+],
+"score": 67,
+"tier": 3,
+"title": "Senior Product Manager, Customs Clearance Platforms",
+"url": "https://www.linkedin.com/jobs/view/4497655461/",
 "visa": ""
 },
 "4497706732": {
@@ -2530,6 +2207,24 @@
 "url": "https://www.linkedin.com/jobs/view/4498595374/",
 "visa": ""
 },
+"4498671521": {
+"company": "ADDX",
+"dup": false,
+"first_seen_at": "2026-12-09T01:16Z",
+"id": "4498671521",
+"level": "senior",
+"location": "Singapore, Singapore",
+"posted": "2026-12-08",
+"posted_ts": "2026-12-08T02:16Z",
+"regions": [
+"Singapore"
+],
+"score": 67,
+"tier": 3,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4498671521/",
+"visa": ""
+},
 "4498682261": {
 "company": "Talent",
 "dup": false,
@@ -2732,10 +2427,64 @@
 "title": "Cybersecurity Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4499435066/",
 "visa": ""
+},
+"4499820754": {
+"company": "Nas Company",
+"dup": false,
+"first_seen_at": "2026-12-09T01:16Z",
+"id": "4499820754",
+"level": "senior",
+"location": "Singapore, Singapore",
+"posted": "2026-12-08",
+"posted_ts": "2026-12-08T08:16Z",
+"regions": [
+"Singapore"
+],
+"score": 67,
+"tier": 3,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4499820754/",
+"visa": ""
+},
+"4499825474": {
+"company": "Hays",
+"dup": false,
+"first_seen_at": "2026-12-09T01:16Z",
+"id": "4499825474",
+"level": "senior",
+"location": "Singapore, Singapore",
+"posted": "2026-12-08",
+"posted_ts": "2026-12-08T08:16Z",
+"regions": [
+"Singapore"
+],
+"score": 67,
+"tier": 3,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4499825474/",
+"visa": ""
+},
+"4499861649": {
+"company": "dtcpay",
+"dup": false,
+"first_seen_at": "2026-12-09T01:16Z",
+"id": "4499861649",
+"level": "senior",
+"location": "Singapore",
+"posted": "2026-12-08",
+"posted_ts": "2026-12-08T13:16Z",
+"regions": [
+"Singapore"
+],
+"score": 67,
+"tier": 3,
+"title": "Sr./Product Manager, Payment",
+"url": "https://www.linkedin.com/jobs/view/4499861649/",
+"visa": ""
 }
 },
-"last_block_ping": "2026-12-08T15:01Z",
+"last_block_ping": "2026-12-09T01:16Z",
 "last_rollup": "2026-12-08T15:01Z",
 "last_scan": "2026-11-17T22:05Z",
-"updated": "2026-12-08T15:01Z"
+"updated": "2026-12-09T01:16Z"
 }
