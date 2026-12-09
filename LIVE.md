@@ -1,6 +1,6 @@
 # Live LinkedIn roles (last 48 hours, newest first)
 
-Updated 09 Dec 06:46 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
+Updated 09 Dec 18:34 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
 
 ## Target companies (2)
 
@@ -16,8 +16,8 @@ Updated 09 Dec 06:46 IST. Scanned every 15 minutes across 21 countries. A leadin
 | 09 Dec 04:46 | Pixalate | [Product Manager - Trust & Safety](https://www.linkedin.com/jobs/view/4423509173/) | Singapore, Singapore | unlevelled | 55 |
 | 08 Dec 19:46 | Rockwell Automation | [Product Manager](https://www.linkedin.com/jobs/view/4484047895/) | Singapore, Singapore | unlevelled | 51 |
 | 08 Dec 18:46 | dtcpay | [Sr./Product Manager, Payment](https://www.linkedin.com/jobs/view/4499861649/) | Singapore | senior | 67 |
-| 08 Dec 13:46 | Hays | [Senior Product Manager](https://www.linkedin.com/jobs/view/4499825474/) | Singapore, Singapore | senior | 67 |
 | 08 Dec 13:46 | Nas Company | [Senior Product Manager](https://www.linkedin.com/jobs/view/4499820754/) | Singapore, Singapore | senior | 67 |
+| 08 Dec 13:46 | Hays | [Senior Product Manager](https://www.linkedin.com/jobs/view/4499825474/) | Singapore, Singapore | senior | 67 |
 | 08 Dec 08:46 | DHL Express | [Senior Product Manager, Customs Clearance Platforms](https://www.linkedin.com/jobs/view/4497655461/) | Singapore, Singapore | senior | 67 |
 | 08 Dec 08:18 | Talent | [Product Owner](https://www.linkedin.com/jobs/view/4498682261/) | Adelaide, South Australia, Australia | unlevelled | 54 |
 | 08 Dec 07:46 | ADDX | [Senior Product Manager](https://www.linkedin.com/jobs/view/4498671521/) | Singapore, Singapore | senior | 67 |
