@@ -1,13 +1,13 @@
 {
-"blocked_until": "2026-12-09T13:44Z",
+"blocked_until": "2026-12-10T04:45Z",
 "health": {
-"calls": 1,
-"cards": 0,
+"calls": 2,
+"cards": 10,
 "errors": 1,
 "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-"new": 0,
+"new": 10,
 "rate_limited": true,
-"requests": 1,
+"requests": 2,
 "window_min": 1440
 },
 "jobs": {
@@ -572,6 +572,79 @@
 "url": "https://www.linkedin.com/jobs/view/4474322654/",
 "visa": ""
 },
+"4475867123": {
+"company": "Envato",
+"dup": false,
+"first_seen_at": "2026-12-10T04:05Z",
+"id": "4475867123",
+"level": "senior",
+"location": "Australia",
+"posted": "2026-12-09",
+"posted_ts": "2026-12-09T16:05Z",
+"regions": [
+"Australia"
+],
+"score": 74,
+"tier": 3,
+"title": "Senior Product Manager - GenAI",
+"url": "https://www.linkedin.com/jobs/view/4475867123/",
+"visa": ""
+},
+"4476135030": {
+"company": "ROLLER",
+"dup": false,
+"first_seen_at": "2026-12-10T04:05Z",
+"id": "4476135030",
+"level": "senior",
+"location": "Melbourne, Victoria, Australia",
+"posted": "2026-12-09",
+"posted_ts": "2026-12-09T16:05Z",
+"regions": [
+"Australia"
+],
+"score": 74,
+"tier": 3,
+"title": "Senior Product Manager - Payments & Platform",
+"url": "https://www.linkedin.com/jobs/view/4476135030/",
+"visa": ""
+},
+"4476176932": {
+"company": "Endeavour Group",
+"dup": false,
+"first_seen_at": "2026-12-10T04:05Z",
+"id": "4476176932",
+"level": "senior",
+"location": "Sydney, New South Wales, Australia",
+"posted": "2026-12-09",
+"posted_ts": "2026-12-09T16:05Z",
+"regions": [
+"UK",
+"Australia"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager - D&AI",
+"url": "https://www.linkedin.com/jobs/view/4476176932/",
+"visa": ""
+},
+"4476548257": {
+"company": "Netwealth - See Wealth Differently (ASX:NWL)",
+"dup": false,
+"first_seen_at": "2026-12-10T04:05Z",
+"id": "4476548257",
+"level": "senior",
+"location": "Melbourne, Victoria, Australia",
+"posted": "2026-12-09",
+"posted_ts": "2026-12-09T06:05Z",
+"regions": [
+"Australia"
+],
+"score": 74,
+"tier": 3,
+"title": "Senior Product Manager, Fraud",
+"url": "https://www.linkedin.com/jobs/view/4476548257/",
+"visa": ""
+},
 "4479040044": {
 "company": "Shopee",
 "dup": false,
@@ -1047,6 +1120,24 @@
 "url": "https://www.linkedin.com/jobs/view/4489937332/",
 "visa": ""
 },
+"4490180183": {
+"company": "HUB24 Limited",
+"dup": false,
+"first_seen_at": "2026-12-10T04:05Z",
+"id": "4490180183",
+"level": "senior",
+"location": "Melbourne, Victoria, Australia",
+"posted": "2026-12-09",
+"posted_ts": "2026-12-09T12:05Z",
+"regions": [
+"Australia"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager, Enterprise Solutions",
+"url": "https://www.linkedin.com/jobs/view/4490180183/",
+"visa": ""
+},
 "4490747741": {
 "company": "Wrike",
 "dup": false,
@@ -1155,6 +1246,42 @@
 "url": "https://www.linkedin.com/jobs/view/4492801053/",
 "visa": ""
 },
+"4492921780": {
+"company": "Amazon",
+"dup": true,
+"first_seen_at": "2026-12-10T04:05Z",
+"id": "4492921780",
+"level": "senior",
+"location": "Melbourne, Victoria, Australia",
+"posted": "2026-12-09",
+"posted_ts": "2026-12-09T17:05Z",
+"regions": [
+"Australia"
+],
+"score": 90,
+"tier": 1,
+"title": "Sr Product Manager, Technical, AWS Forward Deployed Engineering (FDE)",
+"url": "https://www.linkedin.com/jobs/view/4492921780/",
+"visa": ""
+},
+"4493493210": {
+"company": "Synchro",
+"dup": false,
+"first_seen_at": "2026-12-10T04:05Z",
+"id": "4493493210",
+"level": "senior",
+"location": "Greater Melbourne Area",
+"posted": "2026-12-09",
+"posted_ts": "2026-12-09T23:05Z",
+"regions": [
+"Australia"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4493493210/",
+"visa": ""
+},
 "4494860970": {
 "company": "Nobia",
 "dup": false,
@@ -1261,6 +1388,25 @@
 "tier": 3,
 "title": "Consumables Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4496150115/",
+"visa": ""
+},
+"4496745062": {
+"company": "Amazon",
+"dup": true,
+"first_seen_at": "2026-12-10T04:05Z",
+"id": "4496745062",
+"level": "senior",
+"location": "Sydney, New South Wales, Australia",
+"posted": "2026-12-09",
+"posted_ts": "2026-12-09T17:05Z",
+"regions": [
+"UK",
+"Australia"
+],
+"score": 94,
+"tier": 1,
+"title": "Senior Product Manager, AU Consumer Business, Marketplace",
+"url": "https://www.linkedin.com/jobs/view/4496745062/",
 "visa": ""
 },
 "4496817571": {
@@ -2481,10 +2627,47 @@
 "title": "Sr./Product Manager, Payment",
 "url": "https://www.linkedin.com/jobs/view/4499861649/",
 "visa": ""
+},
+"4500216704": {
+"company": "ShiftCare",
+"dup": false,
+"first_seen_at": "2026-12-10T04:05Z",
+"id": "4500216704",
+"level": "senior",
+"location": "Macquarie Park, New South Wales, Australia",
+"posted": "2026-12-09",
+"posted_ts": "2026-12-09T05:05Z",
+"regions": [
+"UK",
+"Australia"
+],
+"score": 70,
+"tier": 3,
+"title": "Technical Product Lead",
+"url": "https://www.linkedin.com/jobs/view/4500216704/",
+"visa": ""
+},
+"4500625017": {
+"company": "RMS",
+"dup": false,
+"first_seen_at": "2026-12-10T04:05Z",
+"id": "4500625017",
+"level": "senior",
+"location": "Greater Melbourne Area",
+"posted": "2026-12-10",
+"posted_ts": "2026-12-10T01:05Z",
+"regions": [
+"Australia"
+],
+"score": 70,
+"tier": 3,
+"title": "Lead Product Manager - Integrations",
+"url": "https://www.linkedin.com/jobs/view/4500625017/",
+"visa": ""
 }
 },
-"last_block_ping": "2026-12-09T13:04Z",
-"last_rollup": "2026-12-09T13:04Z",
+"last_block_ping": "2026-12-10T04:05Z",
+"last_rollup": "2026-12-10T04:05Z",
 "last_scan": "2026-11-17T22:05Z",
-"updated": "2026-12-09T13:04Z"
+"updated": "2026-12-10T04:05Z"
 }
