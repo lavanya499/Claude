@@ -1,6 +1,6 @@
 # SPM Job Radar
 
-_Updated 2026-12-11 03:34 UTC · 408 open matches · 7 new in the last 24h · 88/98 sources healthy_
+_Updated 2026-12-11 20:59 UTC · 425 open matches · 18 new in the last 24h · 88/98 sources healthy_
 
 Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa/relocation signal (±10) + freshness (10) + required experience (±) + domain fit with your background (up to 12). ⭐ = Tier-1 big tech. Full data: [`data/jobs.json`](data/jobs.json). How to use it: [PLAYBOOK.md](PLAYBOOK.md).
 
@@ -8,15 +8,26 @@ Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa
 
 | Score | Company | Role | Location | Visa | Posted |
 |---:|---|---|---|---|---|
+| 98 | ⭐ MongoDB | [Senior Product Manager, Analytics Engine](https://www.mongodb.com/careers/job/?gh_jid=8398699) | Montreal; Quebec; Toronto |  | 2026-12-10 |
+| 93 | ⭐ Amazon | [Senior Product Manager - Technical, World Wide Operations Security Tech(WWOS Tech)](https://www.amazon.jobs/en/jobs/10626714/senior-product-manager-technical-world-wide-operations-security-tech-wwos-tech) | Bengaluru, Karnataka, IND |  | 2026-12-11 |
 | 90 | ⭐ Microsoft | [Senior Product Manager - CISO](https://apply.careers.microsoft.com/careers/job/1970393557079275) | Ireland, Dublin, Dublin |  | 2026-12-10 |
 | 89 | Adyen | [Senior Product Manager - Local Payment Methods EMEA](https://job-boards.greenhouse.io/adyen/jobs/8471167) | Amsterdam |  | 2026-12-09 |
+| 89 | ⭐ Amazon | [Sr. Product Manager Tech, WW Vendor Experience](https://www.amazon.jobs/en/jobs/10626638/sr-product-manager-tech-ww-vendor-experience) | Bengaluru, Karnataka, IND |  | 2026-12-11 |
+| 89 | ⭐ Amazon | [Sr. Product Manager - Tech, NCRC](https://www.amazon.jobs/en/jobs/10626664/sr-product-manager-tech-ncrc) | Bengaluru, Karnataka, IND |  | 2026-12-11 |
+| 88 | Geotab | [Product Manager](https://job-boards.greenhouse.io/geotab/jobs/5436378008) | Dubai - Dubai | ✅ sponsor/relocation | 2026-12-11 |
+| 87 | ⭐ Google | [Senior Product Manager, Google Cloud Storage](https://www.google.com/about/careers/applications/jobs/results/131637270095504070-senior-product-manager-google-cloud-storage) | Hyderabad, Telangana, India; Bengaluru, Karnataka, India |  | 2026-12-11 |
+| 87 | Toast | [Senior Product Manager, New Ventures](https://careers.toasttab.com/jobs?gh_jid=8428702) | Bengaluru |  | 2026-12-11 |
 | 87 | Wise | [Senior Product Manager - Account Details ](https://jobs.smartrecruiters.com/Wise/744000166503569) | London, , United Kingdom |  | 2026-12-10 |
 | 83 | ⭐ Microsoft | [Sr Product Manager](https://apply.careers.microsoft.com/careers/job/1970393557131477) | India, Telangana, Hyderabad |  | 2026-12-10 |
+| 82 | ⭐ Amazon | [Product Manager II, Rapid Local Fulfillment](https://www.amazon.jobs/en/jobs/10626704/product-manager-ii-rapid-local-fulfillment) | Bengaluru, Karnataka, IND |  | 2026-12-11 |
+| 77 | Delivery Hero | [Product Manager - (Logistics, Service Flows)](https://jobs.smartrecruiters.com/DeliveryHero/744000166606681) | Berlin, , Germany |  | 2026-12-11 |
 | 74 | Meesho | [Product Manager II - Voice AI](https://jobs.lever.co/meesho/b7a70580-e63c-4ea2-a6eb-d3a7053a86a6) | Bangalore, Karnataka |  | 2026-12-10 |
+| 71 | Delivery Hero | [Group Product Manager](https://jobs.smartrecruiters.com/DeliveryHero/744000166589236) | Dubai, Dubai, United Arab Emirates |  | 2026-12-11 |
 | 70 | Razorpay | [Product Manager II](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759463005) | Bengaluru |  | 2026-12-10 |
 | 58 | Delivery Hero | [Product Manager - People Processes & AI Products (fixed-term, 1 year)](https://jobs.smartrecruiters.com/DeliveryHero/744000166381394) | Berlin, , Germany |  | 2026-12-10 |
+| 46 | Expedia Group | [Director, Product Management](https://expedia.wd108.myworkdayjobs.com/en-US/search/job/India---Gurgaon/Director--Product-Management_R-111385) | India - Gurgaon |  | 2026-12-11 |
 
-## UK — 92 open
+## UK — 94 open
 
 | Score | Company | Role | Location | Visa | Posted |
 |---:|---|---|---|---|---|
@@ -58,6 +69,8 @@ Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa
 | 79 | Intercom | [Senior Forward Deployed Product Manager ](https://job-boards.greenhouse.io/intercom/jobs/8437863) | London, England |  | 2026-12-02 |
 | 79 | Tide | [Lead Product Manager](https://job-boards.greenhouse.io/tide/jobs/8217821003) | United Kingdom |  | 2026-12-02 |
 | 79 | Toast | [Senior Product Manager, Team Management](https://careers.toasttab.com/jobs?gh_jid=8289201) | London |  | 2026-10-16 |
+| 79 | Trustpilot | [Senior Product Manager, Growth](https://corporate.trustpilot.com/careers/job/8236566?gh_jid=8236566) | London |  | 2026-10-02 |
+| 79 | Trustpilot | [Senior Product Manager, Growth](https://corporate.trustpilot.com/careers/job/8249172?gh_jid=8249172) | Edinburgh |  | 2026-10-02 |
 | 79 | Visa | [Senior Product Manager, Multi-Currency Cards (Global FX & Cross-Border Issuer Solutions)](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/GB---London-United-Kingdom/Senior-Product-Manager--Global-FX---Cross-Border-Issuer-Solutions_REF087579W) | GB - London, United Kingdom |  | 2026-11-30 |
 | 79 | Wise | [Senior Product Manager – Payment integrations](https://jobs.smartrecruiters.com/Wise/744000163654279) | London, , United Kingdom |  | 2026-11-25 |
 | 79 | Wise | [Product Lead, Wise for Banks](https://jobs.smartrecruiters.com/Wise/744000164040481) | London, , United Kingdom |  | 2026-11-27 |
@@ -78,12 +91,10 @@ Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa
 | 74 | Wise | [Principal Product Manager - Agentic Support Automation](https://jobs.smartrecruiters.com/Wise/744000165235651) | London, , United Kingdom |  | 2026-12-04 |
 | 73 | Airwallex | [Product Lead, Agentic Payments Platform](https://jobs.ashbyhq.com/airwallex/a7108bf6-2e75-4688-85fc-f034d339d949) | UK - London; NL - Amsterdam; United Kingdom |  | 2026-06-24 |
 | 73 | Wise | [Principal Product Manager - EU & UK Money Movement ](https://jobs.smartrecruiters.com/Wise/744000166271849) | London, , United Kingdom |  | 2026-12-09 |
-| 72 | Cresta | [Forward Deployed Product Manager - AI Agent (EMEA)](https://job-boards.greenhouse.io/cresta/jobs/5068157008) | United Kingdom (Remote) |  | 2026-01-13 |
-| 72 | Moneybox | [Product Manager - Transfers & Payments](https://jobs.ashbyhq.com/moneybox/248b29f4-2b81-4655-9914-4364bc914234) | London; Remote |  | 2026-10-15 |
 
-_…and 32 more in data/jobs.json_
+_…and 34 more in data/jobs.json_
 
-## Europe — 117 open
+## Europe — 120 open
 
 | Score | Company | Role | Location | Visa | Posted |
 |---:|---|---|---|---|---|
@@ -148,7 +159,7 @@ _…and 32 more in data/jobs.json_
 | 79 | n8n | [Senior Product Manager - Core Experience](https://jobs.ashbyhq.com/n8n/98d8bc2f-ee58-4732-8977-61a761aac8b0) | Germany; Bosnia; Romania; Norway; Estonia; Latvia; Slovenia; |  | 2026-11-19 |
 | 79 | n8n | [Senior Product Manager (Enterprise)](https://jobs.ashbyhq.com/n8n/bcf96878-d41a-479d-b506-7753356077c4) | Germany; Bosnia; Romania; Norway; Estonia; Latvia; Slovenia; |  | 2026-10-22 |
 
-_…and 57 more in data/jobs.json_
+_…and 60 more in data/jobs.json_
 
 ## Australia — 2 open
 
@@ -162,7 +173,7 @@ _…and 57 more in data/jobs.json_
 | Score | Company | Role | Location | Visa | Posted |
 |---:|---|---|---|---|---|
 | 94 | Agoda | [[TPM] Senior Technical Product Manager, CI Platform (Bangkok-based, relocation provided) ](https://job-boards.greenhouse.io/agoda/jobs/8436654) | Bangkok, Thailand | ✅ sponsor/relocation | 2026-12-02 |
-| 79 | Agoda | [Senior Product Manager, Product Systems](https://job-boards.greenhouse.io/agoda/jobs/8358225) | Bangkok, Thailand |  | 2026-11-06 |
+| 83 | Agoda | [Senior Product Manager, Product Systems (Booking Partner Division) ](https://job-boards.greenhouse.io/agoda/jobs/8358225) | Bangkok, Thailand |  | 2026-11-06 |
 | 73 | Agoda | [Senior Product Manager (Japanese Speaking, Tokyo or Bangkok based)](https://job-boards.greenhouse.io/agoda/jobs/3317368) | Japan or Bangkok (One Bangkok) |  | 2021-08-16 |
 | 73 | Agoda | [Senior Product Manager (Bangkok-based)](https://job-boards.greenhouse.io/agoda/jobs/3855570) | Bangkok |  | 2022-01-24 |
 | 73 | Agoda | [Tax Product Leader (Bangkok-based)](https://job-boards.greenhouse.io/agoda/jobs/8046187) | Bangkok, Thailand |  | 2026-07-07 |
@@ -205,13 +216,19 @@ _…and 57 more in data/jobs.json_
 | 48 | Wise | [Director, Product Analytics (APAC)](https://jobs.smartrecruiters.com/Wise/744000154396550) | Singapore, , Singapore |  | 2026-10-08 |
 | 42 | Visa | [Director, Product Manager AI and Innovation, Asia Pacific](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/SG---Singapore/Director--Innovation--Asia-Pacific_REF087222W-1) | SG - Singapore |  | 2026-11-27 |
 
-## India — 108 open
+## India — 117 open
 
 | Score | Company | Role | Location | Visa | Posted |
 |---:|---|---|---|---|---|
+| 93 | ⭐ Amazon | [Senior Product Manager - Technical, World Wide Operations Security Tech(WWOS Tech)](https://www.amazon.jobs/en/jobs/10626714/senior-product-manager-technical-world-wide-operations-security-tech-wwos-tech) | Bengaluru, Karnataka, IND |  | 2026-12-11 |
 | 89 | ⭐ Amazon | [Senior Product Manager - Tech, WW Seller Economics and Fees](https://www.amazon.jobs/en/jobs/10624248/senior-product-manager-tech-ww-seller-economics-and-fees) | Bengaluru, Karnataka, IND |  | 2026-12-09 |
+| 89 | ⭐ Amazon | [Sr. Product Manager Tech, WW Vendor Experience](https://www.amazon.jobs/en/jobs/10626638/sr-product-manager-tech-ww-vendor-experience) | Bengaluru, Karnataka, IND |  | 2026-12-11 |
+| 89 | ⭐ Amazon | [Sr. Product Manager - Tech, NCRC](https://www.amazon.jobs/en/jobs/10626664/sr-product-manager-tech-ncrc) | Bengaluru, Karnataka, IND |  | 2026-12-11 |
 | 88 | ⭐ Amazon | [Sr. Technical Product Manager, Trust CX Innovations](https://www.amazon.jobs/en/jobs/10566206/sr-technical-product-manager-trust-cx-innovations) | Bengaluru, Karnataka, IND |  | 2026-10-01 |
 | 88 | Xendit | [Senior Product Manager - Payments Acceptance (Merchant of Record)](https://job-boards.greenhouse.io/xendit/jobs/8204621003) | Bangalore, India ; Jakarta, Indonesia; Kuala Lumpur, Malaysi |  | 2026-11-16 |
+| 87 | ⭐ Google | [Senior Product Manager, Google Cloud Storage](https://www.google.com/about/careers/applications/jobs/results/131637270095504070-senior-product-manager-google-cloud-storage) | Hyderabad, Telangana, India; Bengaluru, Karnataka, India |  | 2026-12-11 |
+| 87 | Toast | [Senior Product Manager, New Ventures](https://careers.toasttab.com/jobs?gh_jid=8428702) | Bengaluru |  | 2026-12-11 |
+| 86 | Expedia Group | [Senior Product manager-Payments](https://expedia.wd108.myworkdayjobs.com/en-US/search/job/India---Gurgaon/Senior-Product-manager_R-110203) | India - Gurgaon |  | 2026-12-11 |
 | 84 | ⭐ Amazon | [Senior Product Manager, Alexa Automotive, Scaling Initiatives, Amazon Smart Vehicles](https://www.amazon.jobs/en/jobs/10469361/senior-product-manager-alexa-automotive-scaling-initiatives-amazon-smart-vehicles) | Bengaluru, Karnataka, IND |  | 2026-07-08 |
 | 84 | ⭐ Amazon | [Sr Product Manager - Tech, Basket Building](https://www.amazon.jobs/en/jobs/10613805/sr-product-manager-tech-basket-building) | Bengaluru, Karnataka, IND |  | 2026-12-04 |
 | 84 | ⭐ Amazon | [Senior Product Manager - Tech, Transportation Financial Systems](https://www.amazon.jobs/en/jobs/10619005/senior-product-manager-tech-transportation-financial-systems) | Bengaluru, Karnataka, IND |  | 2026-12-02 |
@@ -227,6 +244,7 @@ _…and 57 more in data/jobs.json_
 | 83 | ⭐ Microsoft | [Sr Product Manager](https://apply.careers.microsoft.com/careers/job/1970393557131477) | India, Telangana, Hyderabad |  | 2026-12-10 |
 | 82 | ⭐ Amazon | [Sr. Product Manager, Seller Performance, External Fulfillment](https://www.amazon.jobs/en/jobs/10619801/sr-product-manager-seller-performance-external-fulfillment) | Bengaluru, Karnataka, IND |  | 2026-12-04 |
 | 82 | ⭐ Amazon | [Senior Product Manager, ROW (Rest Of World- APAC, LATAM, MENA) First Mile Product](https://www.amazon.jobs/en/jobs/10621736/senior-product-manager-row-rest-of-world-apac-latam-mena-first-mile-product) | Bengaluru, Karnataka, IND |  | 2026-12-07 |
+| 82 | ⭐ Amazon | [Product Manager II, Rapid Local Fulfillment](https://www.amazon.jobs/en/jobs/10626704/product-manager-ii-rapid-local-fulfillment) | Bengaluru, Karnataka, IND |  | 2026-12-11 |
 | 81 | Genesys | [Sr Product Manager, Cloud Voice and Media](https://genesys.wd1.myworkdayjobs.com/en-US/Genesys/job/Indiana-USA/Sr-Product-Manager--Cloud-Voice-and-Media_JR113132-1) | Indiana, USA; Texas, USA; Georgia, USA; North Carolina, USA |  | 2026-11-20 |
 | 81 | eBay | [Sr. Product Manager, Digital Services AI](https://ebay.wd5.myworkdayjobs.com/en-US/apply/job/Bengaluru-India/Sr-Product-Manager--Digital-Services-AI_R0076494) | Bengaluru, India |  | 2026-10-01 |
 | 80 | ⭐ Google | [Senior Product Manager, GPay](https://www.google.com/about/careers/applications/jobs/results/81894831478973126-senior-product-manager-gpay) | Bengaluru, Karnataka, India |  | 2026-12-08 |
@@ -262,117 +280,110 @@ _…and 57 more in data/jobs.json_
 | 78 | ⭐ Amazon | [Product Manager, IN P3P](https://www.amazon.jobs/en/jobs/10572974/product-manager-in-p3p) | Bengaluru, Karnataka, IND |  | 2026-10-08 |
 | 77 | ⭐ Amazon | [Product Manager, Amazon Payment Services](https://www.amazon.jobs/en/jobs/10456178/product-manager-amazon-payment-services) | Chennai, Tamil Nadu, IND |  | 2026-06-23 |
 | 77 | ⭐ Amazon | [Sr. Product Manager Tech, IN Prime](https://www.amazon.jobs/en/jobs/10589604/sr-product-manager-tech-in-prime) | Bengaluru, Karnataka, IND |  | 2026-10-27 |
-| 77 | ⭐ Amazon | [Sr. Product Manager, WW MFN CSBA](https://www.amazon.jobs/en/jobs/10609572/sr-product-manager-ww-mfn-csba) | Bengaluru, Karnataka, IND |  | 2026-11-26 |
-| 77 | Mastercard | [Senior Specialist Product Manager](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Senior-Specialist-Product-Manager_R-290092) | Pune, India |  | 2026-10-08 |
-| 77 | Visa | [Sr Product Manager](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Sr-Product-Manager_REF090037W-1) | IN - Bengaluru, India |  | 2026-11-18 |
-| 77 | Zendesk | [Senior Product Manager](https://zendesk.wd1.myworkdayjobs.com/en-US/zendesk/job/Pune-India/Senior-Product-Manager_R34220) | Pune, India |  | 2026-09-29 |
-| 77 | eBay | [Sr. Product Manager - Case Management](https://ebay.wd5.myworkdayjobs.com/en-US/apply/job/Bengaluru-India/Sr-Product-Manager---Case-Management_R0076320) | Bengaluru, India |  | 2026-08-31 |
-| 77 | eBay | [Senior Product Manager - Core Risk](https://ebay.wd5.myworkdayjobs.com/en-US/apply/job/Bengaluru-India/Senior-Product-Manager---Core-Risk_R0077062) | Bengaluru, India |  | 2026-10-15 |
-| 77 | eBay | [Senior Product Manager](https://ebay.wd5.myworkdayjobs.com/en-US/apply/job/Bengaluru-India/Senior-Product-Manager_R0077080) | Bengaluru, India |  | 2026-10-26 |
 
-_…and 48 more in data/jobs.json_
+_…and 57 more in data/jobs.json_
 
 <details><summary>Source health</summary>
 
 | Source | Status | Jobs scanned | Matches |
 |---|---|---:|---:|
-| 1Password | ok | 67 | 2 |
+| 1Password | ok | 65 | 2 |
 | Adobe | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
-| Adyen | ok | 234 | 10 |
-| Affirm | ok | 220 | 7 |
-| Agoda | ok | 308 | 8 |
-| Airbnb | ok | 179 | 0 |
-| Airwallex | ok | 526 | 6 |
-| Amazon | ok | 193 | 93 |
-| Anthropic | ok | 705 | 0 |
+| Adyen | ok | 240 | 10 |
+| Affirm | ok | 219 | 7 |
+| Agoda | ok | 313 | 8 |
+| Airbnb | ok | 178 | 0 |
+| Airwallex | ok | 528 | 6 |
+| Amazon | ok | 193 | 95 |
+| Anthropic | ok | 711 | 0 |
 | Apple | ok |  |  |
-| Asana | ok | 113 | 8 |
-| Atlassian | ok | 211 | 3 |
-| Bitpanda | ok | 23 | 4 |
+| Asana | ok | 116 | 8 |
+| Atlassian | ok | 202 | 2 |
+| Bitpanda | ok | 26 | 5 |
 | Booking.com | ⚠️ RuntimeError: no jobs returned (LinkedIn fallback queued) |  |  |
-| Brex | ok | 278 | 0 |
-| Canva | ok | 37 | 0 |
-| Celonis | ok | 245 | 1 |
-| Cloudflare | ok | 545 | 2 |
-| Cohere | ok | 110 | 2 |
+| Brex | ok | 285 | 0 |
+| Canva | ok | 39 | 0 |
+| Celonis | ok | 249 | 1 |
+| Cloudflare | ok | 551 | 2 |
+| Cohere | ok | 114 | 2 |
 | Cresta | ok | 63 | 1 |
-| Datadog | ok | 384 | 3 |
-| Decagon | ok | 89 | 0 |
-| Deliveroo | ok | 184 | 8 |
-| Delivery Hero | ok | 600 | 5 |
+| Datadog | ok | 404 | 3 |
+| Decagon | ok | 88 | 0 |
+| Deliveroo | ok | 185 | 8 |
+| Delivery Hero | ok | 600 | 6 |
 | Deputy | ok | 1 | 0 |
 | Doctolib | ⚠️ HTTPError: HTTP Error 404: Not Found |  |  |
-| Ebury | ok | 180 | 4 |
-| Elastic | ok | 338 | 16 |
+| Ebury | ok | 176 | 4 |
+| Elastic | ok | 344 | 16 |
 | ElevenLabs | ok | 85 | 0 |
-| Expedia Group | ok | 66 | 9 |
-| Fivetran | ok | 177 | 1 |
+| Expedia Group | ok | 71 | 11 |
+| Fivetran | ok | 175 | 1 |
 | Genesys | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
-| Geotab | ok | 47 | 8 |
+| Geotab | ok | 49 | 9 |
 | GetYourGuide | ⚠️ HTTPError: HTTP Error 404: Not Found |  |  |
-| GitLab | ok | 234 | 1 |
-| GoCardless | ok | 23 | 0 |
-| Google | ok | 55 | 15 |
-| Grab | ok | 417 | 8 |
-| Grafana Labs | ok | 126 | 6 |
-| Intercom | ok | 135 | 9 |
+| GitLab | ok | 228 | 1 |
+| GoCardless | ok | 28 | 0 |
+| Google | ok | 57 | 15 |
+| Grab | ok | 415 | 8 |
+| Grafana Labs | ok | 124 | 6 |
+| Intercom | ok | 140 | 9 |
 | JetBrains | ok | 5 | 0 |
 | Klarna | ok |  |  |
 | LINE MAN Wongnai | ok |  |  |
-| LinkedIn | ok | 223 | 0 |
+| LinkedIn | ok | 217 | 0 |
 | LinkedIn (all companies) | ok | 0 |  |
-| Lovable | ok | 80 | 4 |
+| Lovable | ok | 79 | 4 |
 | Mastercard | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Meesho | ok | 62 | 5 |
 | Mentimeter | ok | 17 | 0 |
 | Meta | ok |  |  |
-| Microsoft | ok | 84 | 8 |
+| Microsoft | ok | 83 | 9 |
 | Moneybox | ok | 14 | 1 |
-| MongoDB | ok | 440 | 8 |
-| Monzo | ok | 69 | 1 |
+| MongoDB | ok | 451 | 9 |
+| Monzo | ok | 66 | 1 |
 | N26 | ok | 27 | 0 |
-| Netflix | ok | 178 | 1 |
-| New Relic | ok | 37 | 0 |
+| Netflix | ok | 179 | 1 |
+| New Relic | ok | 40 | 0 |
 | Nium | ok | 37 | 4 |
-| Okta | ok | 343 | 5 |
-| OpenAI | ok | 902 | 0 |
+| Okta | ok | 343 | 4 |
+| OpenAI | ok | 904 | 0 |
 | Oyster | ok | 16 | 1 |
 | Paddle | ok | 12 | 0 |
-| Parloa | ok | 38 | 1 |
+| Parloa | ok | 37 | 1 |
 | PayPal | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
-| Payoneer | ok | 95 | 0 |
-| Pennylane | ok | 203 | 2 |
-| Qonto | ok | 63 | 2 |
-| Razorpay | ok | 23 | 5 |
+| Payoneer | ok | 94 | 0 |
+| Pennylane | ok | 206 | 2 |
+| Qonto | ok | 60 | 2 |
+| Razorpay | ok | 20 | 5 |
 | Revolut | ok |  |  |
-| Rubrik | ok | 235 | 1 |
+| Rubrik | ok | 230 | 1 |
 | Salesforce | ok | 400 | 3 |
-| Scale AI | ok | 161 | 4 |
+| Scale AI | ok | 162 | 4 |
 | ServiceNow | ok | 2 | 0 |
 | Shopee | ok |  |  |
-| Sierra | ok | 198 | 6 |
-| Snyk | ok | 37 | 1 |
+| Sierra | ok | 199 | 6 |
+| Snyk | ok | 36 | 1 |
 | Spotify | ok | 0 | 0 |
-| Stripe | ok | 726 | 17 |
-| SumUp | ok | 345 | 2 |
+| Stripe | ok | 730 | 17 |
+| SumUp | ok | 340 | 2 |
 | Synthesia | ok | 19 | 1 |
-| Tide | ok | 89 | 5 |
-| Toast | ok | 278 | 3 |
-| Trustpilot | ok | 47 | 0 |
-| Twilio | ok | 107 | 0 |
+| Tide | ok | 88 | 5 |
+| Toast | ok | 269 | 4 |
+| Trustpilot | ok | 53 | 3 |
+| Twilio | ok | 109 | 0 |
 | Uber | ok |  |  |
 | Visa | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
-| Wealthsimple | ok | 23 | 1 |
-| Wise | ok | 359 | 18 |
-| Wolt | ok | 208 | 2 |
-| Xendit | ok | 18 | 4 |
+| Wealthsimple | ok | 22 | 1 |
+| Wise | ok | 353 | 17 |
+| Wolt | ok | 199 | 2 |
+| Xendit | ok | 17 | 4 |
 | Zalando | ok |  |  |
 | Zego | ok | 9 | 2 |
 | Zendesk | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
-| Zip | ok | 109 | 3 |
-| Zscaler | ok | 354 | 1 |
+| Zip | ok | 111 | 3 |
+| Zscaler | ok | 351 | 1 |
 | eBay | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
-| loveholidays | ok | 17 | 3 |
+| loveholidays | ok | 16 | 3 |
 | n8n | ok | 84 | 6 |
 
 </details>
