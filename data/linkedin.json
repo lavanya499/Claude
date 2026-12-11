@@ -1,13 +1,13 @@
 {
-"blocked_until": "2026-12-10T20:14Z",
+"blocked_until": "2026-12-11T10:31Z",
 "health": {
-"calls": 2,
-"cards": 10,
+"calls": 4,
+"cards": 30,
 "errors": 1,
 "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-"new": 10,
+"new": 27,
 "rate_limited": true,
-"requests": 2,
+"requests": 4,
 "window_min": 1440
 },
 "jobs": {
@@ -45,6 +45,24 @@
 "tier": 3,
 "title": "Staff Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4297751040/",
+"visa": ""
+},
+"4361755528": {
+"company": "Fever",
+"dup": false,
+"first_seen_at": "2026-12-11T09:51Z",
+"id": "4361755528",
+"level": "senior",
+"location": "Barcelona, Catalonia, Spain",
+"posted": "2026-12-10",
+"posted_ts": "2026-12-10T15:51Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4361755528/",
 "visa": ""
 },
 "4386653961": {
@@ -754,6 +772,24 @@
 "url": "https://www.linkedin.com/jobs/view/4482864429/",
 "visa": ""
 },
+"4483478388": {
+"company": "Homeclub",
+"dup": false,
+"first_seen_at": "2026-12-11T09:51Z",
+"id": "4483478388",
+"level": "unlevelled",
+"location": "Madrid, Community of Madrid, Spain",
+"posted": "2026-12-10",
+"posted_ts": "2026-12-10T10:51Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4483478388/",
+"visa": ""
+},
 "4484047895": {
 "company": "Rockwell Automation",
 "dup": false,
@@ -770,6 +806,24 @@
 "tier": 3,
 "title": "Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4484047895/",
+"visa": ""
+},
+"4484067016": {
+"company": "Ebury",
+"dup": true,
+"first_seen_at": "2026-12-11T09:51Z",
+"id": "4484067016",
+"level": "senior",
+"location": "Madrid, Community of Madrid, Spain",
+"posted": "2026-12-10",
+"posted_ts": "2026-12-10T12:51Z",
+"regions": [
+"Europe"
+],
+"score": 83,
+"tier": 2,
+"title": "Senior FX Product Manager - Hedging Conversion",
+"url": "https://www.linkedin.com/jobs/view/4484067016/",
 "visa": ""
 },
 "4484731281": {
@@ -1043,6 +1097,42 @@
 "url": "https://www.linkedin.com/jobs/view/4491150315/",
 "visa": ""
 },
+"4491864177": {
+"company": "Civitatis",
+"dup": false,
+"first_seen_at": "2026-12-11T09:51Z",
+"id": "4491864177",
+"level": "mid",
+"location": "Madrid, Community of Madrid, Spain",
+"posted": "2026-12-10",
+"posted_ts": "2026-12-10T13:51Z",
+"regions": [
+"Europe"
+],
+"score": 58,
+"tier": 3,
+"title": "Product Manager II - B2C",
+"url": "https://www.linkedin.com/jobs/view/4491864177/",
+"visa": ""
+},
+"4491877037": {
+"company": "Manychat",
+"dup": false,
+"first_seen_at": "2026-12-11T09:51Z",
+"id": "4491877037",
+"level": "reach",
+"location": "Barcelona, Catalonia, Spain",
+"posted": "2026-12-10",
+"posted_ts": "2026-12-10T15:51Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Staff Platform Product Manager, Core",
+"url": "https://www.linkedin.com/jobs/view/4491877037/",
+"visa": ""
+},
 "4492001911": {
 "company": "Arup",
 "dup": false,
@@ -1077,6 +1167,42 @@
 "tier": 3,
 "title": "Product Manager (Fuse)",
 "url": "https://www.linkedin.com/jobs/view/4492002916/",
+"visa": ""
+},
+"4492422380": {
+"company": "Codeway",
+"dup": false,
+"first_seen_at": "2026-12-11T09:51Z",
+"id": "4492422380",
+"level": "unlevelled",
+"location": "Barcelona, Catalonia, Spain",
+"posted": "2026-12-10",
+"posted_ts": "2026-12-10T14:51Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4492422380/",
+"visa": ""
+},
+"4492804828": {
+"company": "Dougs Compta",
+"dup": false,
+"first_seen_at": "2026-12-11T09:51Z",
+"id": "4492804828",
+"level": "unlevelled",
+"location": "Bron, Auvergne-Rhône-Alpes, France",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T08:51Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager - Plateforme Agrée H/F",
+"url": "https://www.linkedin.com/jobs/view/4492804828/",
 "visa": ""
 },
 "4492921780": {
@@ -1861,6 +1987,94 @@
 "url": "https://www.linkedin.com/jobs/view/4498682261/",
 "visa": ""
 },
+"4498707595": {
+"company": "Cegedim",
+"dup": false,
+"first_seen_at": "2026-12-11T09:51Z",
+"id": "4498707595",
+"level": "unlevelled",
+"location": "Nantes, Pays de la Loire, France",
+"posted": "2026-12-10",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product manager intéropérabilité H/F",
+"url": "https://www.linkedin.com/jobs/view/4498707595/",
+"visa": ""
+},
+"4498718073": {
+"company": "Cegedim",
+"dup": false,
+"first_seen_at": "2026-12-11T09:51Z",
+"id": "4498718073",
+"level": "unlevelled",
+"location": "Nantes, Pays de la Loire, France",
+"posted": "2026-12-10",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product manager H/F",
+"url": "https://www.linkedin.com/jobs/view/4498718073/",
+"visa": ""
+},
+"4498721295": {
+"company": "MaxIT Consulting - Max Corporate Group",
+"dup": false,
+"first_seen_at": "2026-12-11T09:51Z",
+"id": "4498721295",
+"level": "reach",
+"location": "Barcelona, Catalonia, Spain",
+"posted": "2026-12-10",
+"posted_ts": "2026-12-10T10:51Z",
+"regions": [
+"Europe"
+],
+"score": 58,
+"tier": 3,
+"title": "Product Manager, Marketplace – AI-Driven Healthcare Staffing",
+"url": "https://www.linkedin.com/jobs/view/4498721295/",
+"visa": ""
+},
+"4498721653": {
+"company": "Atlas Copco Group",
+"dup": false,
+"first_seen_at": "2026-12-11T09:51Z",
+"id": "4498721653",
+"level": "unlevelled",
+"location": "Stockholm, Stockholm County, Sweden",
+"posted": "2026-12-10",
+"posted_ts": "2026-12-10T11:51Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Global Product Manager - Total Workstation",
+"url": "https://www.linkedin.com/jobs/view/4498721653/",
+"visa": ""
+},
+"4498746798": {
+"company": "LexisNexis Risk Solutions",
+"dup": false,
+"first_seen_at": "2026-12-11T09:51Z",
+"id": "4498746798",
+"level": "senior",
+"location": "Paris, Île-de-France, France",
+"posted": "2026-12-10",
+"posted_ts": "2026-12-10T15:51Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4498746798/",
+"visa": ""
+},
 "4498830834": {
 "company": "Cover Genius",
 "dup": false,
@@ -2046,6 +2260,60 @@
 "url": "https://www.linkedin.com/jobs/view/4499435066/",
 "visa": ""
 },
+"4499694711": {
+"company": "Jobgether",
+"dup": false,
+"first_seen_at": "2026-12-11T09:51Z",
+"id": "4499694711",
+"level": "senior",
+"location": "France",
+"posted": "2026-12-10",
+"posted_ts": "2026-12-10T15:51Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager - Social Trading",
+"url": "https://www.linkedin.com/jobs/view/4499694711/",
+"visa": ""
+},
+"4499695683": {
+"company": "Jobgether",
+"dup": false,
+"first_seen_at": "2026-12-11T09:51Z",
+"id": "4499695683",
+"level": "senior",
+"location": "Sweden",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T02:51Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager - Social Trading",
+"url": "https://www.linkedin.com/jobs/view/4499695683/",
+"visa": ""
+},
+"4499702493": {
+"company": "Jobgether",
+"dup": false,
+"first_seen_at": "2026-12-11T09:51Z",
+"id": "4499702493",
+"level": "senior",
+"location": "Spain",
+"posted": "2026-12-10",
+"posted_ts": "2026-12-10T15:51Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager - Social Trading",
+"url": "https://www.linkedin.com/jobs/view/4499702493/",
+"visa": ""
+},
 "4499820754": {
 "company": "Nas Company",
 "dup": false,
@@ -2098,6 +2366,24 @@
 "tier": 3,
 "title": "Sr./Product Manager, Payment",
 "url": "https://www.linkedin.com/jobs/view/4499861649/",
+"visa": ""
+},
+"4500101391": {
+"company": "Atlas Copco",
+"dup": false,
+"first_seen_at": "2026-12-11T09:51Z",
+"id": "4500101391",
+"level": "unlevelled",
+"location": "Stockholm, Stockholm County, Sweden",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T05:51Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Owner - Payment (Trax)",
+"url": "https://www.linkedin.com/jobs/view/4500101391/",
 "visa": ""
 },
 "4500216704": {
@@ -2155,6 +2441,113 @@
 "url": "https://www.linkedin.com/jobs/view/4500676614/",
 "visa": ""
 },
+"4500685647": {
+"company": "Schneider Electric",
+"dup": false,
+"first_seen_at": "2026-12-11T09:51Z",
+"id": "4500685647",
+"level": "senior",
+"location": "Lund, Skåne County, Sweden",
+"posted": "2026-12-10",
+"posted_ts": "2026-12-10T10:51Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Global Product Manager - Fire and Security Systems",
+"url": "https://www.linkedin.com/jobs/view/4500685647/",
+"visa": ""
+},
+"4500688193": {
+"company": "Unit4",
+"dup": false,
+"first_seen_at": "2026-12-11T09:51Z",
+"id": "4500688193",
+"level": "unlevelled",
+"location": "Paris, Île-de-France, France",
+"posted": "2026-12-10",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Local Product Manager for France and Benelux",
+"url": "https://www.linkedin.com/jobs/view/4500688193/",
+"visa": ""
+},
+"4500688909": {
+"company": "Solar Sverige AB",
+"dup": false,
+"first_seen_at": "2026-12-11T09:51Z",
+"id": "4500688909",
+"level": "unlevelled",
+"location": "Gothenburg, Västra Götaland County, Sweden",
+"posted": "2026-12-10",
+"posted_ts": "2026-12-10T10:51Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager - VVS",
+"url": "https://www.linkedin.com/jobs/view/4500688909/",
+"visa": ""
+},
+"4500696736": {
+"company": "Eversports",
+"dup": false,
+"first_seen_at": "2026-12-11T09:51Z",
+"id": "4500696736",
+"level": "senior",
+"location": "Gothenburg, Västra Götaland County, Sweden",
+"posted": "2026-12-10",
+"posted_ts": "2026-12-10T11:51Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager - Gothenburg (f/m/x)",
+"url": "https://www.linkedin.com/jobs/view/4500696736/",
+"visa": ""
+},
+"4500699732": {
+"company": "Cegedim Santé",
+"dup": false,
+"first_seen_at": "2026-12-11T09:51Z",
+"id": "4500699732",
+"level": "unlevelled",
+"location": "Nantes, Pays de la Loire, France",
+"posted": "2026-12-10",
+"posted_ts": "2026-12-10T12:51Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product manager intéropérabilité H/F",
+"url": "https://www.linkedin.com/jobs/view/4500699732/",
+"visa": ""
+},
+"4500809880": {
+"company": "Cegid",
+"dup": false,
+"first_seen_at": "2026-12-11T09:51Z",
+"id": "4500809880",
+"level": "unlevelled",
+"location": "Boulogne-Billancourt, Île-de-France, France",
+"posted": "2026-12-10",
+"posted_ts": "2026-12-10T12:51Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager - F/H/NB",
+"url": "https://www.linkedin.com/jobs/view/4500809880/",
+"visa": ""
+},
 "4500813114": {
 "alerted": true,
 "company": "PayPal",
@@ -2174,6 +2567,42 @@
 "url": "https://www.linkedin.com/jobs/view/4500813114/",
 "visa": ""
 },
+"4500816672": {
+"company": "Cegid",
+"dup": false,
+"first_seen_at": "2026-12-11T09:51Z",
+"id": "4500816672",
+"level": "unlevelled",
+"location": "Lyon, Auvergne-Rhône-Alpes, France",
+"posted": "2026-12-10",
+"posted_ts": "2026-12-10T12:51Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager - ERP - F/H/NB",
+"url": "https://www.linkedin.com/jobs/view/4500816672/",
+"visa": ""
+},
+"4500852681": {
+"company": "Eversports",
+"dup": false,
+"first_seen_at": "2026-12-11T09:51Z",
+"id": "4500852681",
+"level": "senior",
+"location": "Greater Gothenburg Metropolitan Area",
+"posted": "2026-12-10",
+"posted_ts": "2026-12-10T17:51Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager - Gothenburg (f/m/x)",
+"url": "https://www.linkedin.com/jobs/view/4500852681/",
+"visa": ""
+},
 "4500876728": {
 "company": "Seccl",
 "dup": false,
@@ -2191,10 +2620,64 @@
 "title": "Senior product manager",
 "url": "https://www.linkedin.com/jobs/view/4500876728/",
 "visa": ""
+},
+"4501090006": {
+"company": "GamblingCareers.com",
+"dup": false,
+"first_seen_at": "2026-12-11T09:51Z",
+"id": "4501090006",
+"level": "unlevelled",
+"location": "Barcelona, Catalonia, Spain",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T00:51Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4501090006/",
+"visa": ""
+},
+"4501310637": {
+"company": "Hager",
+"dup": false,
+"first_seen_at": "2026-12-11T09:51Z",
+"id": "4501310637",
+"level": "unlevelled",
+"location": "Saverne, Grand Est, France",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T06:51Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Digital Product Manager H/F/X",
+"url": "https://www.linkedin.com/jobs/view/4501310637/",
+"visa": ""
+},
+"4501336089": {
+"company": "Electrolux Professional Group",
+"dup": false,
+"first_seen_at": "2026-12-11T09:51Z",
+"id": "4501336089",
+"level": "senior",
+"location": "Stockholm, Stockholm County, Sweden",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T09:26Z",
+"regions": [
+"Europe"
+],
+"score": 74,
+"tier": 3,
+"title": "Digital Product Lead - CRM & AI powered Back office",
+"url": "https://www.linkedin.com/jobs/view/4501336089/",
+"visa": ""
 }
 },
-"last_block_ping": "2026-12-10T19:34Z",
-"last_rollup": "2026-12-10T04:05Z",
+"last_block_ping": "2026-12-11T09:51Z",
+"last_rollup": "2026-12-11T09:51Z",
 "last_scan": "2026-11-17T22:05Z",
-"updated": "2026-12-10T19:34Z"
+"updated": "2026-12-11T09:51Z"
 }
