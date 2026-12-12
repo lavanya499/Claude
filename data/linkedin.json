@@ -1,13 +1,13 @@
 {
-"blocked_until": "2026-12-11T10:31Z",
+"blocked_until": "2026-12-12T03:38Z",
 "health": {
-"calls": 4,
-"cards": 30,
+"calls": 9,
+"cards": 80,
 "errors": 1,
 "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-"new": 27,
+"new": 63,
 "rate_limited": true,
-"requests": 4,
+"requests": 9,
 "window_min": 1440
 },
 "jobs": {
@@ -427,22 +427,40 @@
 "url": "https://www.linkedin.com/jobs/view/4458748515/",
 "visa": ""
 },
-"4463595506": {
-"company": "Pandora",
+"4467039769": {
+"company": "ERGO",
 "dup": false,
-"first_seen_at": "2026-12-04T18:34Z",
-"id": "4463595506",
-"level": "stretch",
-"location": "Bangkok, Bangkok City, Thailand",
-"posted": "2026-12-04",
-"posted_ts": "2026-12-04T11:34Z",
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4467039769",
+"level": "unlevelled",
+"location": "Warsaw, Mazowieckie, Poland",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T07:59Z",
 "regions": [
-"Thailand"
+"Europe"
 ],
-"score": 48,
+"score": 54,
 "tier": 3,
-"title": "Director, Product Management",
-"url": "https://www.linkedin.com/jobs/view/4463595506/",
+"title": "SuccessFactors Product Manager (Talent Management) | f/m/d",
+"url": "https://www.linkedin.com/jobs/view/4467039769/",
+"visa": ""
+},
+"4468255690": {
+"company": "SIXT",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4468255690",
+"level": "unlevelled",
+"location": "Munich, Bavaria, Germany",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T11:58Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager (m/f/d) - Digital Rent",
+"url": "https://www.linkedin.com/jobs/view/4468255690/",
 "visa": ""
 },
 "4471745123": {
@@ -591,6 +609,24 @@
 "url": "https://www.linkedin.com/jobs/view/4476176932/",
 "visa": ""
 },
+"4476335450": {
+"company": "Flower",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4476335450",
+"level": "senior",
+"location": "Stockholm, Stockholm County, Sweden",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T14:58Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4476335450/",
+"visa": ""
+},
 "4476548257": {
 "company": "Netwealth - See Wealth Differently (ASX:NWL)",
 "dup": false,
@@ -627,6 +663,24 @@
 "url": "https://www.linkedin.com/jobs/view/4479040044/",
 "visa": ""
 },
+"4479933660": {
+"company": "Buena",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4479933660",
+"level": "unlevelled",
+"location": "Berlin, Berlin, Germany",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T18:58Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager (m/f/d)",
+"url": "https://www.linkedin.com/jobs/view/4479933660/",
+"visa": ""
+},
 "4480076398": {
 "company": "Robinhood",
 "dup": false,
@@ -643,42 +697,6 @@
 "tier": 3,
 "title": "Staff Product Manager, Canada Expansion",
 "url": "https://www.linkedin.com/jobs/view/4480076398/",
-"visa": ""
-},
-"4480753608": {
-"company": "Agoda",
-"dup": true,
-"first_seen_at": "2026-12-04T18:34Z",
-"id": "4480753608",
-"level": "senior",
-"location": "Bangkok, Bangkok City, Thailand",
-"posted": "2026-12-03",
-"posted_ts": "2026-12-03T19:34Z",
-"regions": [
-"Thailand"
-],
-"score": 83,
-"tier": 2,
-"title": "Senior Product Manager (Japanese Speaking, Tokyo or Bangkok based)",
-"url": "https://www.linkedin.com/jobs/view/4480753608/",
-"visa": ""
-},
-"4480765202": {
-"company": "Agoda",
-"dup": true,
-"first_seen_at": "2026-12-04T18:34Z",
-"id": "4480765202",
-"level": "senior",
-"location": "Bangkok, Bangkok City, Thailand",
-"posted": "2026-12-04",
-"posted_ts": "2026-12-04T18:29Z",
-"regions": [
-"Thailand"
-],
-"score": 83,
-"tier": 2,
-"title": "Senior Product Manager (Bangkok-based)",
-"url": "https://www.linkedin.com/jobs/view/4480765202/",
 "visa": ""
 },
 "4481679235": {
@@ -826,6 +844,42 @@
 "url": "https://www.linkedin.com/jobs/view/4484067016/",
 "visa": ""
 },
+"4484117230": {
+"company": "Philips",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4484117230",
+"level": "senior",
+"location": "Best, North Brabant, Netherlands",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T11:58Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Sr. Clinical Product Manager – Neurology",
+"url": "https://www.linkedin.com/jobs/view/4484117230/",
+"visa": ""
+},
+"4484534322": {
+"company": "Wolters Kluwer",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4484534322",
+"level": "senior",
+"location": "Alphen aan den Rijn, South Holland, Netherlands",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T16:58Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager, Data Platform",
+"url": "https://www.linkedin.com/jobs/view/4484534322/",
+"visa": ""
+},
 "4484731281": {
 "company": "NBCUniversal",
 "dup": false,
@@ -844,6 +898,24 @@
 "url": "https://www.linkedin.com/jobs/view/4484731281/",
 "visa": ""
 },
+"4485334134": {
+"company": "Fundraise Up",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4485334134",
+"level": "senior",
+"location": "Spain",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T16:58Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager, API & Billing",
+"url": "https://www.linkedin.com/jobs/view/4485334134/",
+"visa": ""
+},
 "4485802638": {
 "company": "Doxis",
 "dup": false,
@@ -860,6 +932,24 @@
 "tier": 3,
 "title": "Senior Product Manager - CCM",
 "url": "https://www.linkedin.com/jobs/view/4485802638/",
+"visa": ""
+},
+"4486852549": {
+"company": "Box",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4486852549",
+"level": "senior",
+"location": "Warsaw, Mazowieckie, Poland",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T18:59Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager, UX Foundations",
+"url": "https://www.linkedin.com/jobs/view/4486852549/",
 "visa": ""
 },
 "4488536545": {
@@ -950,6 +1040,24 @@
 "tier": 3,
 "title": "(Senior) Product Manager Consumer Touchpoints (m/f/d)",
 "url": "https://www.linkedin.com/jobs/view/4489445841/",
+"visa": ""
+},
+"4489484807": {
+"company": "Winparts",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4489484807",
+"level": "unlevelled",
+"location": "Ede, Gelderland, Netherlands",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T11:58Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Owner P360",
+"url": "https://www.linkedin.com/jobs/view/4489484807/",
 "visa": ""
 },
 "4489514027": {
@@ -1079,6 +1187,24 @@
 "url": "https://www.linkedin.com/jobs/view/4491011969/",
 "visa": ""
 },
+"4491109630": {
+"company": "ELSA, Corp",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4491109630",
+"level": "reach",
+"location": "Poland",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T13:59Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Principal Product Manager, B2C",
+"url": "https://www.linkedin.com/jobs/view/4491109630/",
+"visa": ""
+},
 "4491150315": {
 "company": "Stripe",
 "dup": true,
@@ -1095,6 +1221,24 @@
 "tier": 1,
 "title": "Product Manager, Card Networks",
 "url": "https://www.linkedin.com/jobs/view/4491150315/",
+"visa": ""
+},
+"4491634621": {
+"company": "Kidde Global Solutions",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4491634621",
+"level": "unlevelled",
+"location": "Gdańsk, Pomorskie, Poland",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T11:59Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager - Access Control",
+"url": "https://www.linkedin.com/jobs/view/4491634621/",
 "visa": ""
 },
 "4491864177": {
@@ -1169,6 +1313,24 @@
 "url": "https://www.linkedin.com/jobs/view/4492002916/",
 "visa": ""
 },
+"4492132619": {
+"company": "Smartness",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4492132619",
+"level": "unlevelled",
+"location": "Spain",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T14:58Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4492132619/",
+"visa": ""
+},
 "4492422380": {
 "company": "Codeway",
 "dup": false,
@@ -1185,6 +1347,24 @@
 "tier": 3,
 "title": "Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4492422380/",
+"visa": ""
+},
+"4492569202": {
+"company": "Google",
+"dup": true,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4492569202",
+"level": "reach",
+"location": "Zurich, Zurich, Switzerland",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T12:58Z",
+"regions": [
+"Europe"
+],
+"score": 74,
+"tier": 1,
+"title": "Group Product Manager, Commerce, Shopping Core Quality Lead",
+"url": "https://www.linkedin.com/jobs/view/4492569202/",
 "visa": ""
 },
 "4492804828": {
@@ -1205,6 +1385,24 @@
 "url": "https://www.linkedin.com/jobs/view/4492804828/",
 "visa": ""
 },
+"4492806074": {
+"company": "Kranus Health",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4492806074",
+"level": "senior",
+"location": "Munich, Bavaria, Germany",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T17:58Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager (all gender)",
+"url": "https://www.linkedin.com/jobs/view/4492806074/",
+"visa": ""
+},
 "4492921780": {
 "company": "Amazon",
 "dup": true,
@@ -1221,6 +1419,24 @@
 "tier": 1,
 "title": "Sr Product Manager, Technical, AWS Forward Deployed Engineering (FDE)",
 "url": "https://www.linkedin.com/jobs/view/4492921780/",
+"visa": ""
+},
+"4493440603": {
+"company": "ING Nederland",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4493440603",
+"level": "senior",
+"location": "Amsterdam, North Holland, Netherlands",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T12:58Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager ING Wonen",
+"url": "https://www.linkedin.com/jobs/view/4493440603/",
 "visa": ""
 },
 "4493493210": {
@@ -1241,6 +1457,24 @@
 "url": "https://www.linkedin.com/jobs/view/4493493210/",
 "visa": ""
 },
+"4493846115": {
+"company": "ING Nederland",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4493846115",
+"level": "unlevelled",
+"location": "Amsterdam, North Holland, Netherlands",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T12:58Z",
+"regions": [
+"Europe"
+],
+"score": 58,
+"tier": 3,
+"title": "Product Manager – Physical Workplace & Physical Security Services",
+"url": "https://www.linkedin.com/jobs/view/4493846115/",
+"visa": ""
+},
 "4494860970": {
 "company": "Nobia",
 "dup": false,
@@ -1259,22 +1493,40 @@
 "url": "https://www.linkedin.com/jobs/view/4494860970/",
 "visa": ""
 },
-"4495771983": {
-"company": "IBM Digital Talent for Business (IBMDT)",
+"4495307585": {
+"company": "Georg Fischer",
 "dup": false,
-"first_seen_at": "2026-12-04T18:34Z",
-"id": "4495771983",
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4495307585",
 "level": "unlevelled",
-"location": "Bangkok City, Thailand",
-"posted": "2026-12-04",
-"posted_ts": "2026-12-04T07:34Z",
+"location": "Schaffhausen, Schaffhausen, Switzerland",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T13:58Z",
 "regions": [
-"Thailand"
+"Europe"
 ],
 "score": 54,
 "tier": 3,
-"title": "Product Owner",
-"url": "https://www.linkedin.com/jobs/view/4495771983/",
+"title": "Product Manager Tooling Portfolio (m/f/d)",
+"url": "https://www.linkedin.com/jobs/view/4495307585/",
+"visa": ""
+},
+"4495316104": {
+"company": "Georg Fischer",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4495316104",
+"level": "unlevelled",
+"location": "Schaffhausen, Schaffhausen, Switzerland",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T13:58Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager Plumbing Systems (m/f/d)",
+"url": "https://www.linkedin.com/jobs/view/4495316104/",
 "visa": ""
 },
 "4496136895": {
@@ -1385,97 +1637,6 @@
 "tier": 3,
 "title": "Product Manager - OEM",
 "url": "https://www.linkedin.com/jobs/view/4497298156/",
-"visa": ""
-},
-"4497368839": {
-"company": "KFC South Pacific (Yum! Brands Subsidiary)",
-"dup": false,
-"first_seen_at": "2026-12-04T09:51Z",
-"id": "4497368839",
-"level": "unlevelled",
-"location": "Frenchs Forest, New South Wales, Australia",
-"posted": "2026-12-04",
-"posted_ts": "2026-12-04T02:51Z",
-"regions": [
-"UK",
-"Australia"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager – Planning Systems",
-"url": "https://www.linkedin.com/jobs/view/4497368839/",
-"visa": ""
-},
-"4497380653": {
-"company": "Fortescue",
-"dup": false,
-"first_seen_at": "2026-12-04T09:51Z",
-"id": "4497380653",
-"level": "senior",
-"location": "Perth, Western Australia, Australia",
-"posted": "2026-12-04",
-"posted_ts": "2026-12-04T04:51Z",
-"regions": [
-"Australia"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Digital Product Owner",
-"url": "https://www.linkedin.com/jobs/view/4497380653/",
-"visa": ""
-},
-"4497386916": {
-"company": "social.plus",
-"dup": false,
-"first_seen_at": "2026-12-04T18:34Z",
-"id": "4497386916",
-"level": "senior",
-"location": "Bangkok City, Thailand",
-"posted": "2026-12-04",
-"posted_ts": "2026-12-04T06:34Z",
-"regions": [
-"Thailand"
-],
-"score": 70,
-"tier": 3,
-"title": "Product Manager Lead",
-"url": "https://www.linkedin.com/jobs/view/4497386916/",
-"visa": ""
-},
-"4497389143": {
-"company": "iterate",
-"dup": false,
-"first_seen_at": "2026-12-04T09:51Z",
-"id": "4497389143",
-"level": "senior",
-"location": "Melbourne, Victoria, Australia",
-"posted": "2026-12-04",
-"posted_ts": "2026-12-04T04:51Z",
-"regions": [
-"Australia"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4497389143/",
-"visa": ""
-},
-"4497389240": {
-"company": "Cricket Australia",
-"dup": false,
-"first_seen_at": "2026-12-04T09:51Z",
-"id": "4497389240",
-"level": "senior",
-"location": "Melbourne, Victoria, Australia",
-"posted": "2026-12-04",
-"posted_ts": "2026-12-04T04:51Z",
-"regions": [
-"Australia"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4497389240/",
 "visa": ""
 },
 "4497502788": {
@@ -1695,6 +1856,24 @@
 "url": "https://www.linkedin.com/jobs/view/4497799197/",
 "visa": ""
 },
+"4498031000": {
+"company": "Dedale",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4498031000",
+"level": "unlevelled",
+"location": "Paris, Île-de-France, France",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T09:59Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4498031000/",
+"visa": ""
+},
 "4498099832": {
 "company": "Intel",
 "dup": false,
@@ -1711,43 +1890,6 @@
 "tier": 3,
 "title": "Edge Agentic AI and Models Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4498099832/",
-"visa": ""
-},
-"4498269855": {
-"company": "Australia Post",
-"dup": false,
-"first_seen_at": "2026-12-04T09:51Z",
-"id": "4498269855",
-"level": "unlevelled",
-"location": "Cremorne, Victoria, Australia",
-"posted": "2026-12-04",
-"posted_ts": "2026-12-04T02:51Z",
-"regions": [
-"Australia"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Owner - Integration",
-"url": "https://www.linkedin.com/jobs/view/4498269855/",
-"visa": ""
-},
-"4498279456": {
-"company": "Westpac Institutional and Business",
-"dup": false,
-"first_seen_at": "2026-12-04T09:51Z",
-"id": "4498279456",
-"level": "unlevelled",
-"location": "Sydney, New South Wales, Australia",
-"posted": "2026-12-04",
-"posted_ts": "2026-12-04T04:51Z",
-"regions": [
-"UK",
-"Australia"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Owner – Commodities, Electricity & Trade Financing",
-"url": "https://www.linkedin.com/jobs/view/4498279456/",
 "visa": ""
 },
 "4498449916": {
@@ -1786,25 +1928,6 @@
 "url": "https://www.linkedin.com/jobs/view/4498455678/",
 "visa": ""
 },
-"4498501551": {
-"company": "Commonwealth Bank",
-"dup": false,
-"first_seen_at": "2026-12-04T09:51Z",
-"id": "4498501551",
-"level": "senior",
-"location": "Sydney, New South Wales, Australia",
-"posted": "2026-12-04",
-"posted_ts": "2026-12-04T06:51Z",
-"regions": [
-"UK",
-"Australia"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4498501551/",
-"visa": ""
-},
 "4498502532": {
 "company": "Commonwealth Bank",
 "dup": false,
@@ -1841,24 +1964,6 @@
 "tier": 3,
 "title": "Principal Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4498505603/",
-"visa": ""
-},
-"4498507092": {
-"company": "Melbourne Airport",
-"dup": false,
-"first_seen_at": "2026-12-04T09:51Z",
-"id": "4498507092",
-"level": "unlevelled",
-"location": "Melbourne, Victoria, Australia",
-"posted": "2026-12-04",
-"posted_ts": "2026-12-04T06:51Z",
-"regions": [
-"Australia"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager, Aviation Technology",
-"url": "https://www.linkedin.com/jobs/view/4498507092/",
 "visa": ""
 },
 "4498508993": {
@@ -2166,6 +2271,78 @@
 "url": "https://www.linkedin.com/jobs/view/4498972288/",
 "visa": ""
 },
+"4499133414": {
+"company": "Mirakl",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4499133414",
+"level": "senior",
+"location": "Paris, Île-de-France, France",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T08:59Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager Integration",
+"url": "https://www.linkedin.com/jobs/view/4499133414/",
+"visa": ""
+},
+"4499135559": {
+"company": "Helin",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4499135559",
+"level": "senior",
+"location": "Rijswijk, South Holland, Netherlands",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T09:58Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4499135559/",
+"visa": ""
+},
+"4499166415": {
+"company": "Universal-Investment",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4499166415",
+"level": "unlevelled",
+"location": "Cracow, Małopolskie, Poland",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T14:59Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Owner, AI and Data",
+"url": "https://www.linkedin.com/jobs/view/4499166415/",
+"visa": ""
+},
+"4499182848": {
+"company": "FAYAT Group",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4499182848",
+"level": "unlevelled",
+"location": "Karlskrona, Blekinge County, Sweden",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T18:58Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Global Product Manager Soil Rollers",
+"url": "https://www.linkedin.com/jobs/view/4499182848/",
+"visa": ""
+},
 "4499216521": {
 "company": "Westpac Institutional and Business",
 "dup": false,
@@ -2258,6 +2435,60 @@
 "tier": 3,
 "title": "Cybersecurity Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4499435066/",
+"visa": ""
+},
+"4499506763": {
+"company": "TD SYNNEX Netherlands",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4499506763",
+"level": "unlevelled",
+"location": "Bodegraven, South Holland, Netherlands",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T23:58Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager- Platforms and Enablement",
+"url": "https://www.linkedin.com/jobs/view/4499506763/",
+"visa": ""
+},
+"4499509926": {
+"company": "4POS AG",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4499509926",
+"level": "unlevelled",
+"location": "Baar, Zug, Switzerland",
+"posted": "2026-12-12",
+"posted_ts": "2026-12-12T02:30Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Technischer Product Manager/in Kassensysteme",
+"url": "https://www.linkedin.com/jobs/view/4499509926/",
+"visa": ""
+},
+"4499523240": {
+"company": "Dynapac France SAS",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4499523240",
+"level": "unlevelled",
+"location": "Karlskrona, Blekinge County, Sweden",
+"posted": "2026-12-12",
+"posted_ts": "2026-12-12T00:58Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "GLOBAL PRODUCT MANAGER SOIL ROLLERS",
+"url": "https://www.linkedin.com/jobs/view/4499523240/",
 "visa": ""
 },
 "4499694711": {
@@ -2386,6 +2617,330 @@
 "url": "https://www.linkedin.com/jobs/view/4500101391/",
 "visa": ""
 },
+"4500107971": {
+"company": "Haystack",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4500107971",
+"level": "senior",
+"location": "North Rhine-Westphalia, Germany",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T08:58Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4500107971/",
+"visa": ""
+},
+"4500112525": {
+"company": "Deutsche Telekom",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4500112525",
+"level": "unlevelled",
+"location": "Bonn, North Rhine-Westphalia, Germany",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T07:58Z",
+"regions": [
+"Europe"
+],
+"score": 58,
+"tier": 3,
+"title": "Technical Product Manager VI - Platform Services, Identity & Commerce (m/w/d/x)",
+"url": "https://www.linkedin.com/jobs/view/4500112525/",
+"visa": ""
+},
+"4500118153": {
+"company": "Deutsche Telekom",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4500118153",
+"level": "unlevelled",
+"location": "Bonn, North Rhine-Westphalia, Germany",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T07:58Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Technical Product Manager VI - Content, Metadata, Discovery(m/w/d/x)",
+"url": "https://www.linkedin.com/jobs/view/4500118153/",
+"visa": ""
+},
+"4500126733": {
+"company": "Atlas Copco",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4500126733",
+"level": "unlevelled",
+"location": "Stockholm, Stockholm County, Sweden",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T11:58Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Owner - Payment (Trax)",
+"url": "https://www.linkedin.com/jobs/view/4500126733/",
+"visa": ""
+},
+"4500132916": {
+"company": "Sulzer",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4500132916",
+"level": "unlevelled",
+"location": "Madrid, Community of Madrid, Spain",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T12:58Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager Filtration – Media filter",
+"url": "https://www.linkedin.com/jobs/view/4500132916/",
+"visa": ""
+},
+"4500139672": {
+"company": "EY",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4500139672",
+"level": "unlevelled",
+"location": "Berlin, Berlin, Germany",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T13:58Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager - Mobile Access",
+"url": "https://www.linkedin.com/jobs/view/4500139672/",
+"visa": ""
+},
+"4500143206": {
+"company": "Sulzer",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4500143206",
+"level": "unlevelled",
+"location": "Barcelona, Catalonia, Spain",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T12:58Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager Filtration – Media filter",
+"url": "https://www.linkedin.com/jobs/view/4500143206/",
+"visa": ""
+},
+"4500152080": {
+"company": "EY",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4500152080",
+"level": "unlevelled",
+"location": "Paris, Île-de-France, France",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T13:59Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager - Mobile Access",
+"url": "https://www.linkedin.com/jobs/view/4500152080/",
+"visa": ""
+},
+"4500153084": {
+"company": "EY",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4500153084",
+"level": "unlevelled",
+"location": "Madrid, Community of Madrid, Spain",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T13:58Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager - Mobile Access",
+"url": "https://www.linkedin.com/jobs/view/4500153084/",
+"visa": ""
+},
+"4500157004": {
+"company": "EY",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4500157004",
+"level": "unlevelled",
+"location": "Bern, Berne, Switzerland",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T13:58Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager - Mobile Access",
+"url": "https://www.linkedin.com/jobs/view/4500157004/",
+"visa": ""
+},
+"4500157007": {
+"company": "EY",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4500157007",
+"level": "unlevelled",
+"location": "Amsterdam, North Holland, Netherlands",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T13:58Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager - Mobile Access",
+"url": "https://www.linkedin.com/jobs/view/4500157007/",
+"visa": ""
+},
+"4500157452": {
+"company": "TWINT",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4500157452",
+"level": "unlevelled",
+"location": "Zurich, Zurich, Switzerland",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T14:58Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager BNPL 80-100%",
+"url": "https://www.linkedin.com/jobs/view/4500157452/",
+"visa": ""
+},
+"4500158786": {
+"company": "Wolters Kluwer",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4500158786",
+"level": "senior",
+"location": "Alphen aan den Rijn, South Holland, Netherlands",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T16:58Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Lead Technology Product Manager for BowTieXP",
+"url": "https://www.linkedin.com/jobs/view/4500158786/",
+"visa": ""
+},
+"4500161070": {
+"company": "WSA – Wonderful Sound for All",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4500161070",
+"level": "unlevelled",
+"location": "Poznań, Wielkopolskie, Poland",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T14:59Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager, Intelligent Selling",
+"url": "https://www.linkedin.com/jobs/view/4500161070/",
+"visa": ""
+},
+"4500161525": {
+"company": "Scalable Capital",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4500161525",
+"level": "senior",
+"location": "Berlin, Berlin, Germany",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T15:58Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "(Senior) Technical Product Manager - Core developer platform (m/f/x)",
+"url": "https://www.linkedin.com/jobs/view/4500161525/",
+"visa": ""
+},
+"4500171663": {
+"company": "Sewan Groupe",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4500171663",
+"level": "unlevelled",
+"location": "Paris, Île-de-France, France",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T17:59Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager Cloud (F/H)",
+"url": "https://www.linkedin.com/jobs/view/4500171663/",
+"visa": ""
+},
+"4500173506": {
+"company": "UBS",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4500173506",
+"level": "senior",
+"location": "Zurich, Zurich, Switzerland",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T17:58Z",
+"regions": [
+"Europe"
+],
+"score": 74,
+"tier": 3,
+"title": "Initiative Lead & Product Owner, Agentic Smart Client Outreach (SCO)",
+"url": "https://www.linkedin.com/jobs/view/4500173506/",
+"visa": ""
+},
+"4500190735": {
+"company": "Impactiva",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4500190735",
+"level": "unlevelled",
+"location": "Courbevoie, Île-de-France, France",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T18:59Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "LIMS Digital Product Manager - Metals & Minerals (F-M-D)",
+"url": "https://www.linkedin.com/jobs/view/4500190735/",
+"visa": ""
+},
 "4500216704": {
 "company": "ShiftCare",
 "dup": false,
@@ -2403,6 +2958,78 @@
 "tier": 3,
 "title": "Technical Product Lead",
 "url": "https://www.linkedin.com/jobs/view/4500216704/",
+"visa": ""
+},
+"4500507906": {
+"company": "ClickHouse",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4500507906",
+"level": "unlevelled",
+"location": "Stockholm, Stockholm County, Sweden",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T22:58Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager, Growth",
+"url": "https://www.linkedin.com/jobs/view/4500507906/",
+"visa": ""
+},
+"4500510795": {
+"company": "ClickHouse",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4500510795",
+"level": "unlevelled",
+"location": "Berlin, Berlin, Germany",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T22:58Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager, Growth",
+"url": "https://www.linkedin.com/jobs/view/4500510795/",
+"visa": ""
+},
+"4500519145": {
+"company": "Modjo",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4500519145",
+"level": "unlevelled",
+"location": "Paris, Île-de-France, France",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T22:59Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Technical Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4500519145/",
+"visa": ""
+},
+"4500527052": {
+"company": "ClickHouse",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4500527052",
+"level": "unlevelled",
+"location": "Madrid, Community of Madrid, Spain",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T22:58Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager, Growth",
+"url": "https://www.linkedin.com/jobs/view/4500527052/",
 "visa": ""
 },
 "4500625017": {
@@ -2674,10 +3301,280 @@
 "title": "Digital Product Lead - CRM & AI powered Back office",
 "url": "https://www.linkedin.com/jobs/view/4501336089/",
 "visa": ""
+},
+"4501341642": {
+"company": "Volvo Penta",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4501341642",
+"level": "unlevelled",
+"location": "Gothenburg, Västra Götaland County, Sweden",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T11:58Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Digital Product Manager - Marketing, Communications, Competence Development & Public Channels",
+"url": "https://www.linkedin.com/jobs/view/4501341642/",
+"visa": ""
+},
+"4501343736": {
+"company": "Bambuser",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4501343736",
+"level": "senior",
+"location": "Stockholm, Stockholm County, Sweden",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T12:58Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4501343736/",
+"visa": ""
+},
+"4501352284": {
+"company": "APM Terminals",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4501352284",
+"level": "unlevelled",
+"location": "The Hague, South Holland, Netherlands",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T11:58Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "IFS - Inventory Product Owner",
+"url": "https://www.linkedin.com/jobs/view/4501352284/",
+"visa": ""
+},
+"4501385844": {
+"company": "Rockwell Automation",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4501385844",
+"level": "unlevelled",
+"location": "Barcelona, Catalonia, Spain",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T18:58Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4501385844/",
+"visa": ""
+},
+"4501386286": {
+"company": "IQM Quantum Computers",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4501386286",
+"level": "senior",
+"location": "Munich, Bavaria, Germany",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T16:58Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager, Hardware",
+"url": "https://www.linkedin.com/jobs/view/4501386286/",
+"visa": ""
+},
+"4501388212": {
+"company": "ABB",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4501388212",
+"level": "unlevelled",
+"location": "Savoie, Auvergne-Rhône-Alpes, France",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T16:59Z",
+"regions": [
+"Europe"
+],
+"score": 58,
+"tier": 3,
+"title": "Global Product Manager- Advisory Services",
+"url": "https://www.linkedin.com/jobs/view/4501388212/",
+"visa": ""
+},
+"4501389172": {
+"company": "ABB",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4501389172",
+"level": "unlevelled",
+"location": "Poland",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T16:59Z",
+"regions": [
+"Europe"
+],
+"score": 58,
+"tier": 3,
+"title": "Global Product Manager- Advisory Services",
+"url": "https://www.linkedin.com/jobs/view/4501389172/",
+"visa": ""
+},
+"4501396976": {
+"company": "ANYbotics",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4501396976",
+"level": "unlevelled",
+"location": "Barcelona, Catalonia, Spain",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T18:58Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Technical Product Manager – Industrial AI",
+"url": "https://www.linkedin.com/jobs/view/4501396976/",
+"visa": ""
+},
+"4501397246": {
+"company": "Anchor Conzult",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4501397246",
+"level": "senior",
+"location": "Stockholm, Stockholm County, Sweden",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T17:58Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4501397246/",
+"visa": ""
+},
+"4501500866": {
+"company": "ANYbotics",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4501500866",
+"level": "unlevelled",
+"location": "Zurich, Zurich, Switzerland",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T18:58Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Technical Product Manager – Industrial AI",
+"url": "https://www.linkedin.com/jobs/view/4501500866/",
+"visa": ""
+},
+"4501502758": {
+"company": "Viseven",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4501502758",
+"level": "unlevelled",
+"location": "Poznań, Wielkopolskie, Poland",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T18:59Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager (with pharma/life sciences background)",
+"url": "https://www.linkedin.com/jobs/view/4501502758/",
+"visa": ""
+},
+"4501503411": {
+"company": "Rockwell Automation",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4501503411",
+"level": "unlevelled",
+"location": "Madrid, Community of Madrid, Spain",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T18:58Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4501503411/",
+"visa": ""
+},
+"4501506507": {
+"company": "Acronis",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4501506507",
+"level": "senior",
+"location": "Poland",
+"posted": "2026-12-12",
+"posted_ts": "2026-12-12T00:59Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Lead Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4501506507/",
+"visa": ""
+},
+"4501512250": {
+"company": "ANYbotics",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4501512250",
+"level": "unlevelled",
+"location": "Zurich, Zurich, Switzerland",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T18:58Z",
+"regions": [
+"Europe"
+],
+"score": 58,
+"tier": 3,
+"title": "Technical Product Manager - Workflow Integration",
+"url": "https://www.linkedin.com/jobs/view/4501512250/",
+"visa": ""
+},
+"4501516046": {
+"company": "ANYbotics",
+"dup": false,
+"first_seen_at": "2026-12-12T02:58Z",
+"id": "4501516046",
+"level": "unlevelled",
+"location": "Barcelona, Catalonia, Spain",
+"posted": "2026-12-11",
+"posted_ts": "2026-12-11T18:58Z",
+"regions": [
+"Europe"
+],
+"score": 58,
+"tier": 3,
+"title": "Technical Product Manager - Workflow Integration",
+"url": "https://www.linkedin.com/jobs/view/4501516046/",
+"visa": ""
 }
 },
-"last_block_ping": "2026-12-11T09:51Z",
-"last_rollup": "2026-12-11T09:51Z",
+"last_block_ping": "2026-12-12T02:58Z",
+"last_rollup": "2026-12-12T02:58Z",
 "last_scan": "2026-11-17T22:05Z",
-"updated": "2026-12-11T09:51Z"
+"updated": "2026-12-12T02:58Z"
 }
