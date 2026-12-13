@@ -25,7 +25,7 @@
  "Agoda": {
   "matched": 8,
   "ok": true,
-  "total": 313,
+  "total": 312,
   "via": "greenhouse"
  },
  "Airbnb": {
@@ -102,13 +102,13 @@
  "Cloudflare": {
   "matched": 2,
   "ok": true,
-  "total": 553,
+  "total": 551,
   "via": "greenhouse"
  },
  "Cohere": {
   "matched": 2,
   "ok": true,
-  "total": 114,
+  "total": 117,
   "via": "ashby"
  },
  "Cresta": {
@@ -132,7 +132,7 @@
  "Deliveroo": {
   "matched": 8,
   "ok": true,
-  "total": 185,
+  "total": 186,
   "via": "greenhouse"
  },
  "Delivery Hero": {
@@ -173,7 +173,7 @@
  "Expedia Group": {
   "matched": 9,
   "ok": true,
-  "total": 67,
+  "total": 69,
   "via": "workday"
  },
  "Fivetran": {
@@ -225,7 +225,7 @@
  "Grafana Labs": {
   "matched": 6,
   "ok": true,
-  "total": 123,
+  "total": 118,
   "via": "greenhouse"
  },
  "Intercom": {
@@ -253,7 +253,7 @@
  "LinkedIn": {
   "matched": 0,
   "ok": true,
-  "total": 217,
+  "total": 216,
   "via": "smartrecruiters"
  },
  "LinkedIn (all companies)": {
@@ -291,9 +291,9 @@
   "via": "linkedin_company"
  },
  "Microsoft": {
-  "matched": 8,
+  "matched": 9,
   "ok": true,
-  "total": 82,
+  "total": 79,
   "via": "microsoft"
  },
  "Moneybox": {
@@ -311,7 +311,7 @@
  "Monzo": {
   "matched": 1,
   "ok": true,
-  "total": 66,
+  "total": 65,
   "via": "greenhouse"
  },
  "N26": {
@@ -341,13 +341,13 @@
  "Okta": {
   "matched": 4,
   "ok": true,
-  "total": 344,
+  "total": 343,
   "via": "greenhouse"
  },
  "OpenAI": {
   "matched": 0,
   "ok": true,
-  "total": 905,
+  "total": 904,
   "via": "ashby"
  },
  "Oyster": {
@@ -376,7 +376,7 @@
  "Payoneer": {
   "matched": 0,
   "ok": true,
-  "total": 94,
+  "total": 93,
   "via": "greenhouse"
  },
  "Pennylane": {
@@ -452,13 +452,13 @@
  "Stripe": {
   "matched": 17,
   "ok": true,
-  "total": 734,
+  "total": 732,
   "via": "greenhouse"
  },
  "SumUp": {
   "matched": 2,
   "ok": true,
-  "total": 340,
+  "total": 341,
   "via": "greenhouse"
  },
  "Synthesia": {
@@ -488,7 +488,7 @@
  "Twilio": {
   "matched": 0,
   "ok": true,
-  "total": 109,
+  "total": 111,
   "via": "greenhouse"
  },
  "Uber": {
@@ -510,7 +510,7 @@
  "Wise": {
   "matched": 17,
   "ok": true,
-  "total": 353,
+  "total": 354,
   "via": "smartrecruiters"
  },
  "Wolt": {
@@ -550,7 +550,7 @@
  "Zscaler": {
   "matched": 1,
   "ok": true,
-  "total": 347,
+  "total": 348,
   "via": "greenhouse"
  },
  "eBay": {
