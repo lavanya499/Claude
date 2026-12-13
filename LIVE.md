@@ -1,13 +1,13 @@
 # Live LinkedIn roles (last 48 hours, newest first)
 
-Updated 13 Dec 12:43 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
+Updated 14 Dec 04:20 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
 
 ## Target companies (0)
 
 | Posted (IST) | Company | Role | Where | Level | Score |
 |---|---|---|---|---|---|
 
-## Everyone else, every level except junior (88)
+## Everyone else, every level except junior (62)
 
 | Posted (IST) | Company | Role | Where | Level | Score |
 |---|---|---|---|---|---|
@@ -68,34 +68,8 @@ Updated 13 Dec 12:43 IST. Scanned every 15 minutes across 21 countries. A leadin
 | 11 Dec 17:28 | APM Terminals | [IFS - Inventory Product Owner](https://www.linkedin.com/jobs/view/4501352284/) | The Hague, South Holland, Netherlands | unlevelled | 54 |
 | 11 Dec 15:29 | Dedale | [Product Manager](https://www.linkedin.com/jobs/view/4498031000/) | Paris, Île-de-France, France | unlevelled | 54 |
 | 11 Dec 15:28 | Helin | [Senior Product Manager](https://www.linkedin.com/jobs/view/4499135559/) | Rijswijk, South Holland, Netherlands | senior | 70 |
-| ~11 Dec 15:21 | Cegedim | [Product manager intéropérabilité H/F](https://www.linkedin.com/jobs/view/4498707595/) | Nantes, Pays de la Loire, France | unlevelled | 54 |
-| ~11 Dec 15:21 | Cegedim | [Product manager H/F](https://www.linkedin.com/jobs/view/4498718073/) | Nantes, Pays de la Loire, France | unlevelled | 54 |
-| ~11 Dec 15:21 | Unit4 | [Local Product Manager for France and Benelux](https://www.linkedin.com/jobs/view/4500688193/) | Paris, Île-de-France, France | unlevelled | 54 |
-| 11 Dec 14:56 | Electrolux Professional Group | [Digital Product Lead - CRM & AI powered Back office](https://www.linkedin.com/jobs/view/4501336089/) | Stockholm, Stockholm County, Sweden | senior | 74 |
 | 11 Dec 14:29 | Mirakl | [Senior Product Manager Integration](https://www.linkedin.com/jobs/view/4499133414/) | Paris, Île-de-France, France | senior | 70 |
 | 11 Dec 14:28 | Haystack | [Senior Product Manager](https://www.linkedin.com/jobs/view/4500107971/) | North Rhine-Westphalia, Germany | senior | 70 |
-| 11 Dec 14:21 | Dougs Compta | [Product Manager - Plateforme Agrée H/F](https://www.linkedin.com/jobs/view/4492804828/) | Bron, Auvergne-Rhône-Alpes, France | unlevelled | 54 |
 | 11 Dec 13:29 | ERGO | [SuccessFactors Product Manager (Talent Management) / f/m/d](https://www.linkedin.com/jobs/view/4467039769/) | Warsaw, Mazowieckie, Poland | unlevelled | 54 |
 | 11 Dec 13:28 | Deutsche Telekom | [Technical Product Manager VI - Platform Services, Identity & Commerce (m/w/d/x)](https://www.linkedin.com/jobs/view/4500112525/) | Bonn, North Rhine-Westphalia, Germany | unlevelled | 58 |
 | 11 Dec 13:28 | Deutsche Telekom | [Technical Product Manager VI - Content, Metadata, Discovery(m/w/d/x)](https://www.linkedin.com/jobs/view/4500118153/) | Bonn, North Rhine-Westphalia, Germany | unlevelled | 54 |
-| 11 Dec 12:21 | Hager | [Digital Product Manager H/F/X](https://www.linkedin.com/jobs/view/4501310637/) | Saverne, Grand Est, France | unlevelled | 54 |
-| 11 Dec 11:21 | Atlas Copco | [Product Owner - Payment (Trax)](https://www.linkedin.com/jobs/view/4500101391/) | Stockholm, Stockholm County, Sweden | unlevelled | 54 |
-| 11 Dec 08:21 | Jobgether | [Senior Product Manager - Social Trading](https://www.linkedin.com/jobs/view/4499695683/) | Sweden | senior | 70 |
-| 11 Dec 06:21 | GamblingCareers.com | [Product Manager](https://www.linkedin.com/jobs/view/4501090006/) | Barcelona, Catalonia, Spain | unlevelled | 54 |
-| 10 Dec 23:21 | Eversports | [Senior Product Manager - Gothenburg (f/m/x)](https://www.linkedin.com/jobs/view/4500852681/) | Greater Gothenburg Metropolitan Area | senior | 70 |
-| 10 Dec 21:21 | Fever | [Senior Product Manager](https://www.linkedin.com/jobs/view/4361755528/) | Barcelona, Catalonia, Spain | senior | 70 |
-| 10 Dec 21:21 | Manychat | [Staff Platform Product Manager, Core](https://www.linkedin.com/jobs/view/4491877037/) | Barcelona, Catalonia, Spain | reach | 54 |
-| 10 Dec 21:21 | LexisNexis Risk Solutions | [Senior Product Manager](https://www.linkedin.com/jobs/view/4498746798/) | Paris, Île-de-France, France | senior | 70 |
-| 10 Dec 21:21 | Jobgether | [Senior Product Manager - Social Trading](https://www.linkedin.com/jobs/view/4499694711/) | France | senior | 70 |
-| 10 Dec 21:21 | Jobgether | [Senior Product Manager - Social Trading](https://www.linkedin.com/jobs/view/4499702493/) | Spain | senior | 70 |
-| 10 Dec 20:21 | Codeway | [Product Manager](https://www.linkedin.com/jobs/view/4492422380/) | Barcelona, Catalonia, Spain | unlevelled | 54 |
-| 10 Dec 19:21 | Civitatis | [Product Manager II - B2C](https://www.linkedin.com/jobs/view/4491864177/) | Madrid, Community of Madrid, Spain | mid | 58 |
-| 10 Dec 18:21 | Cegedim Santé | [Product manager intéropérabilité H/F](https://www.linkedin.com/jobs/view/4500699732/) | Nantes, Pays de la Loire, France | unlevelled | 54 |
-| 10 Dec 18:21 | Cegid | [Product Manager - F/H/NB](https://www.linkedin.com/jobs/view/4500809880/) | Boulogne-Billancourt, Île-de-France, France | unlevelled | 54 |
-| 10 Dec 18:21 | Cegid | [Product Manager - ERP - F/H/NB](https://www.linkedin.com/jobs/view/4500816672/) | Lyon, Auvergne-Rhône-Alpes, France | unlevelled | 54 |
-| 10 Dec 17:21 | Atlas Copco Group | [Global Product Manager - Total Workstation](https://www.linkedin.com/jobs/view/4498721653/) | Stockholm, Stockholm County, Sweden | unlevelled | 54 |
-| 10 Dec 17:21 | Eversports | [Senior Product Manager - Gothenburg (f/m/x)](https://www.linkedin.com/jobs/view/4500696736/) | Gothenburg, Västra Götaland County, Sweden | senior | 70 |
-| 10 Dec 16:21 | Homeclub | [Product Manager](https://www.linkedin.com/jobs/view/4483478388/) | Madrid, Community of Madrid, Spain | unlevelled | 54 |
-| 10 Dec 16:21 | MaxIT Consulting - Max Corporate Group | [Product Manager, Marketplace – AI-Driven Healthcare Staffing](https://www.linkedin.com/jobs/view/4498721295/) | Barcelona, Catalonia, Spain | reach | 58 |
-| 10 Dec 16:21 | Schneider Electric | [Senior Global Product Manager - Fire and Security Systems](https://www.linkedin.com/jobs/view/4500685647/) | Lund, Skåne County, Sweden | senior | 70 |
-| 10 Dec 16:21 | Solar Sverige AB | [Product Manager - VVS](https://www.linkedin.com/jobs/view/4500688909/) | Gothenburg, Västra Götaland County, Sweden | unlevelled | 54 |
