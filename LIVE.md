@@ -1,14 +1,13 @@
 # Live LinkedIn roles (last 48 hours, newest first)
 
-Updated 12 Dec 23:16 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
+Updated 13 Dec 12:43 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
 
-## Target companies (1)
+## Target companies (0)
 
 | Posted (IST) | Company | Role | Where | Level | Score |
 |---|---|---|---|---|---|
-| 10 Dec 17:04 | PayPal | [Principal Product Manager, Digital Identity](https://www.linkedin.com/jobs/view/4500813114/) | London, England, United Kingdom | reach | 67 |
 
-## Everyone else, every level except junior (97)
+## Everyone else, every level except junior (88)
 
 | Posted (IST) | Company | Role | Where | Level | Score |
 |---|---|---|---|---|---|
@@ -83,9 +82,6 @@ Updated 12 Dec 23:16 IST. Scanned every 15 minutes across 21 countries. A leadin
 | 11 Dec 11:21 | Atlas Copco | [Product Owner - Payment (Trax)](https://www.linkedin.com/jobs/view/4500101391/) | Stockholm, Stockholm County, Sweden | unlevelled | 54 |
 | 11 Dec 08:21 | Jobgether | [Senior Product Manager - Social Trading](https://www.linkedin.com/jobs/view/4499695683/) | Sweden | senior | 70 |
 | 11 Dec 06:21 | GamblingCareers.com | [Product Manager](https://www.linkedin.com/jobs/view/4501090006/) | Barcelona, Catalonia, Spain | unlevelled | 54 |
-| 11 Dec 00:36 | Bloomberg | [Product Manager - Funds & Index Analytics](https://www.linkedin.com/jobs/view/4408148988/) | London, England, United Kingdom | unlevelled | 54 |
-| 11 Dec 00:14 | Seccl | [Senior product manager](https://www.linkedin.com/jobs/view/4500876728/) | Edinburgh, Scotland, United Kingdom | senior | 70 |
-| 11 Dec 00:04 | Bloomberg | [Product Manager- Equity Screening](https://www.linkedin.com/jobs/view/4422210733/) | London, England, United Kingdom | unlevelled | 54 |
 | 10 Dec 23:21 | Eversports | [Senior Product Manager - Gothenburg (f/m/x)](https://www.linkedin.com/jobs/view/4500852681/) | Greater Gothenburg Metropolitan Area | senior | 70 |
 | 10 Dec 21:21 | Fever | [Senior Product Manager](https://www.linkedin.com/jobs/view/4361755528/) | Barcelona, Catalonia, Spain | senior | 70 |
 | 10 Dec 21:21 | Manychat | [Staff Platform Product Manager, Core](https://www.linkedin.com/jobs/view/4491877037/) | Barcelona, Catalonia, Spain | reach | 54 |
@@ -99,13 +95,7 @@ Updated 12 Dec 23:16 IST. Scanned every 15 minutes across 21 countries. A leadin
 | 10 Dec 18:21 | Cegid | [Product Manager - ERP - F/H/NB](https://www.linkedin.com/jobs/view/4500816672/) | Lyon, Auvergne-Rhône-Alpes, France | unlevelled | 54 |
 | 10 Dec 17:21 | Atlas Copco Group | [Global Product Manager - Total Workstation](https://www.linkedin.com/jobs/view/4498721653/) | Stockholm, Stockholm County, Sweden | unlevelled | 54 |
 | 10 Dec 17:21 | Eversports | [Senior Product Manager - Gothenburg (f/m/x)](https://www.linkedin.com/jobs/view/4500696736/) | Gothenburg, Västra Götaland County, Sweden | senior | 70 |
-| 10 Dec 17:04 | Diligent | [Senior Product Manager](https://www.linkedin.com/jobs/view/4481893610/) | London, England, United Kingdom | senior | 70 |
-| 10 Dec 17:04 | Diligent | [Product Manager](https://www.linkedin.com/jobs/view/4481897533/) | London, England, United Kingdom | unlevelled | 54 |
 | 10 Dec 16:21 | Homeclub | [Product Manager](https://www.linkedin.com/jobs/view/4483478388/) | Madrid, Community of Madrid, Spain | unlevelled | 54 |
 | 10 Dec 16:21 | MaxIT Consulting - Max Corporate Group | [Product Manager, Marketplace – AI-Driven Healthcare Staffing](https://www.linkedin.com/jobs/view/4498721295/) | Barcelona, Catalonia, Spain | reach | 58 |
 | 10 Dec 16:21 | Schneider Electric | [Senior Global Product Manager - Fire and Security Systems](https://www.linkedin.com/jobs/view/4500685647/) | Lund, Skåne County, Sweden | senior | 70 |
 | 10 Dec 16:21 | Solar Sverige AB | [Product Manager - VVS](https://www.linkedin.com/jobs/view/4500688909/) | Gothenburg, Västra Götaland County, Sweden | unlevelled | 54 |
-| 10 Dec 16:04 | NBCUniversal | [Product Manager, Experience Tooling (Global Streaming)](https://www.linkedin.com/jobs/view/4484731281/) | Brentford, England, United Kingdom | unlevelled | 54 |
-| 10 Dec 16:04 | Arup | [Product Manager (Fuse)](https://www.linkedin.com/jobs/view/4492001911/) | Edinburgh, Scotland, United Kingdom | unlevelled | 54 |
-| 10 Dec 16:04 | Arup | [Product Manager (Fuse)](https://www.linkedin.com/jobs/view/4492002916/) | Glasgow, Scotland, United Kingdom | unlevelled | 54 |
-| 10 Dec 16:04 | BlackRock | [VP, Trading Product Manager](https://www.linkedin.com/jobs/view/4500676614/) | London, England, United Kingdom | stretch | 48 |
