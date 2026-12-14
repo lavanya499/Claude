@@ -1,13 +1,13 @@
 {
-"blocked_until": "2026-12-13T23:30Z",
+"blocked_until": "2026-12-14T11:01Z",
 "health": {
-"calls": 1,
-"cards": 0,
+"calls": 2,
+"cards": 10,
 "errors": 1,
 "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-"new": 0,
+"new": 9,
 "rate_limited": true,
-"requests": 1,
+"requests": 2,
 "window_min": 1440
 },
 "jobs": {
@@ -119,6 +119,24 @@
 "url": "https://www.linkedin.com/jobs/view/4423509173/",
 "visa": ""
 },
+"4424001120": {
+"company": "Eltropy",
+"dup": false,
+"first_seen_at": "2026-12-14T10:21Z",
+"id": "4424001120",
+"level": "senior",
+"location": "Hyderabad, Telangana, India",
+"posted": "2026-12-13",
+"posted_ts": "2026-12-13T15:21Z",
+"regions": [
+"India"
+],
+"score": 63,
+"tier": 3,
+"title": "Senior Product Manager (Integrations)",
+"url": "https://www.linkedin.com/jobs/view/4424001120/",
+"visa": ""
+},
 "4427758260": {
 "company": "Wolters Kluwer",
 "dup": false,
@@ -171,6 +189,24 @@
 "tier": 3,
 "title": "Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4454644378/",
+"visa": ""
+},
+"4466055907": {
+"company": "Johnson & Johnson MedTech",
+"dup": false,
+"first_seen_at": "2026-12-14T10:21Z",
+"id": "4466055907",
+"level": "senior",
+"location": "Mumbai Metropolitan Region",
+"posted": "2026-12-13",
+"posted_ts": "2026-12-13T15:21Z",
+"regions": [
+"India"
+],
+"score": 63,
+"tier": 3,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4466055907/",
 "visa": ""
 },
 "4467039769": {
@@ -316,6 +352,24 @@
 "tier": 3,
 "title": "Senior Product Manager, Fraud",
 "url": "https://www.linkedin.com/jobs/view/4476548257/",
+"visa": ""
+},
+"4477860106": {
+"company": "GE HealthCare",
+"dup": false,
+"first_seen_at": "2026-12-14T10:21Z",
+"id": "4477860106",
+"level": "reach",
+"location": "Bengaluru, Karnataka, India",
+"posted": "2026-12-13",
+"posted_ts": "2026-12-13T14:21Z",
+"regions": [
+"India"
+],
+"score": 47,
+"tier": 3,
+"title": "Senior Staff Technical Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4477860106/",
 "visa": ""
 },
 "4479040044": {
@@ -1547,6 +1601,24 @@
 "url": "https://www.linkedin.com/jobs/view/4499861649/",
 "visa": ""
 },
+"4499931929": {
+"company": "Delhivery",
+"dup": false,
+"first_seen_at": "2026-12-14T10:21Z",
+"id": "4499931929",
+"level": "senior",
+"location": "Gurugram, Haryana, India",
+"posted": "2026-12-14",
+"posted_ts": "2026-12-14T07:21Z",
+"regions": [
+"India"
+],
+"score": 63,
+"tier": 3,
+"title": "Senior Technical Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4499931929/",
+"visa": ""
+},
 "4500101391": {
 "company": "Atlas Copco",
 "dup": false,
@@ -2196,6 +2268,24 @@
 "url": "https://www.linkedin.com/jobs/view/4500876728/",
 "visa": ""
 },
+"4500962042": {
+"company": "MAI Labs",
+"dup": false,
+"first_seen_at": "2026-12-14T10:21Z",
+"id": "4500962042",
+"level": "senior",
+"location": "Noida, Uttar Pradesh, India",
+"posted": "2026-12-14",
+"posted_ts": "2026-12-14T05:21Z",
+"regions": [
+"India"
+],
+"score": 63,
+"tier": 3,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4500962042/",
+"visa": ""
+},
 "4501090006": {
 "company": "GamblingCareers.com",
 "dup": false,
@@ -2519,10 +2609,82 @@
 "title": "Technical Product Manager - Workflow Integration",
 "url": "https://www.linkedin.com/jobs/view/4501516046/",
 "visa": ""
+},
+"4501715325": {
+"company": "Angara Ecommerce Pvt. Ltd.",
+"dup": false,
+"first_seen_at": "2026-12-14T10:21Z",
+"id": "4501715325",
+"level": "senior",
+"location": "Jaipur, Rajasthan, India",
+"posted": "2026-12-14",
+"posted_ts": "2026-12-14T05:21Z",
+"regions": [
+"India"
+],
+"score": 63,
+"tier": 3,
+"title": "Senior Product Manager - AI",
+"url": "https://www.linkedin.com/jobs/view/4501715325/",
+"visa": ""
+},
+"4501927238": {
+"company": "365squared",
+"dup": false,
+"first_seen_at": "2026-12-14T10:21Z",
+"id": "4501927238",
+"level": "senior",
+"location": "Bengaluru, Karnataka, India",
+"posted": "2026-12-14",
+"posted_ts": "2026-12-14T06:21Z",
+"regions": [
+"India"
+],
+"score": 63,
+"tier": 3,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4501927238/",
+"visa": ""
+},
+"4501930457": {
+"company": "Postman",
+"dup": false,
+"first_seen_at": "2026-12-14T10:21Z",
+"id": "4501930457",
+"level": "senior",
+"location": "Bengaluru East, Karnataka, India",
+"posted": "2026-12-14",
+"posted_ts": "2026-12-14T08:21Z",
+"regions": [
+"India"
+],
+"score": 63,
+"tier": 3,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4501930457/",
+"visa": ""
+},
+"4501934512": {
+"company": "Bright Money",
+"dup": false,
+"first_seen_at": "2026-12-14T10:21Z",
+"id": "4501934512",
+"level": "senior",
+"location": "Bengaluru, Karnataka, India",
+"posted": "2026-12-14",
+"posted_ts": "2026-12-14T09:21Z",
+"regions": [
+"India"
+],
+"score": 63,
+"tier": 3,
+"title": "Senior Product Manager [ Frontend ]",
+"url": "https://www.linkedin.com/jobs/view/4501934512/",
+"visa": ""
 }
 },
-"last_block_ping": "2026-12-13T22:50Z",
-"last_rollup": "2026-12-13T07:13Z",
+"last_block_ping": "2026-12-14T10:21Z",
+"last_rollup": "2026-12-14T10:21Z",
 "last_scan": "2026-11-17T22:05Z",
-"updated": "2026-12-13T22:50Z"
+"updated": "2026-12-14T10:21Z"
 }
