@@ -1,13 +1,13 @@
 {
-"blocked_until": "2026-12-16T04:00Z",
+"blocked_until": "2026-12-16T15:20Z",
 "health": {
-"calls": 6,
-"cards": 50,
+"calls": 2,
+"cards": 10,
 "errors": 1,
 "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-"new": 42,
+"new": 6,
 "rate_limited": true,
-"requests": 6,
+"requests": 2,
 "window_min": 1440
 },
 "jobs": {
@@ -840,6 +840,24 @@
 "url": "https://www.linkedin.com/jobs/view/4492663434/",
 "visa": ""
 },
+"4492666362": {
+"company": "Deel",
+"dup": false,
+"first_seen_at": "2026-12-16T14:40Z",
+"id": "4492666362",
+"level": "reach",
+"location": "United Arab Emirates",
+"posted": "2026-12-15",
+"posted_ts": "2026-12-15T15:40Z",
+"regions": [
+"Gulf"
+],
+"score": 58,
+"tier": 3,
+"title": "Staff Product Manager, FinTech",
+"url": "https://www.linkedin.com/jobs/view/4492666362/",
+"visa": ""
+},
 "4492804828": {
 "company": "Dougs Compta",
 "dup": false,
@@ -982,6 +1000,24 @@
 "tier": 3,
 "title": "Product Manager for Digital Lending, Payments & AI – Openbank Pay",
 "url": "https://www.linkedin.com/jobs/view/4493902507/",
+"visa": ""
+},
+"4493989859": {
+"company": "Fanatics Momentum",
+"dup": false,
+"first_seen_at": "2026-12-16T14:40Z",
+"id": "4493989859",
+"level": "reach",
+"location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+"posted": "2026-12-15",
+"posted_ts": "2026-12-15T17:40Z",
+"regions": [
+"Gulf"
+],
+"score": 54,
+"tier": 3,
+"title": "Principal Product Manager - Lottery",
+"url": "https://www.linkedin.com/jobs/view/4493989859/",
 "visa": ""
 },
 "4494041297": {
@@ -2154,6 +2190,24 @@
 "url": "https://www.linkedin.com/jobs/view/4501100266/",
 "visa": ""
 },
+"4501153181": {
+"company": "Abu Dhabi Commercial Bank",
+"dup": false,
+"first_seen_at": "2026-12-16T14:40Z",
+"id": "4501153181",
+"level": "unlevelled",
+"location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+"posted": "2026-12-16",
+"posted_ts": "2026-12-16T09:40Z",
+"regions": [
+"Gulf"
+],
+"score": 54,
+"tier": 3,
+"title": "Digital Global Product Owner",
+"url": "https://www.linkedin.com/jobs/view/4501153181/",
+"visa": ""
+},
 "4501231755": {
 "company": "Choco",
 "dup": false,
@@ -2730,6 +2784,24 @@
 "url": "https://www.linkedin.com/jobs/view/4501839053/",
 "visa": ""
 },
+"4501895330": {
+"company": "Vrinda Global",
+"dup": false,
+"first_seen_at": "2026-12-16T14:40Z",
+"id": "4501895330",
+"level": "unlevelled",
+"location": "Dubai, United Arab Emirates",
+"posted": "2026-12-16",
+"posted_ts": "2026-12-16T07:40Z",
+"regions": [
+"Gulf"
+],
+"score": 54,
+"tier": 3,
+"title": "AI Product Manager Real-Estate Development & Development Finance",
+"url": "https://www.linkedin.com/jobs/view/4501895330/",
+"visa": ""
+},
 "4501927238": {
 "company": "365squared",
 "dup": false,
@@ -3089,10 +3161,46 @@
 "title": "(Senior) Product Manager Consumer Touchpoints (m/f/d)",
 "url": "https://www.linkedin.com/jobs/view/4502777866/",
 "visa": ""
+},
+"4503068449": {
+"company": "Strike IT Recruitment Services",
+"dup": false,
+"first_seen_at": "2026-12-16T14:40Z",
+"id": "4503068449",
+"level": "unlevelled",
+"location": "United Arab Emirates",
+"posted": "2026-12-16",
+"posted_ts": "2026-12-16T10:40Z",
+"regions": [
+"Gulf"
+],
+"score": 54,
+"tier": 3,
+"title": "Banking SME / Product Owner – SME & Commercial Banking",
+"url": "https://www.linkedin.com/jobs/view/4503068449/",
+"visa": ""
+},
+"4503074123": {
+"company": "Sokin",
+"dup": false,
+"first_seen_at": "2026-12-16T14:40Z",
+"id": "4503074123",
+"level": "senior",
+"location": "Dubai, Dubai, United Arab Emirates",
+"posted": "2026-12-16",
+"posted_ts": "2026-12-16T10:40Z",
+"regions": [
+"Gulf"
+],
+"score": 74,
+"tier": 3,
+"title": "Senior Product Manager - Internal Operations Experience",
+"url": "https://www.linkedin.com/jobs/view/4503074123/",
+"visa": ""
 }
 },
-"last_block_ping": "2026-12-16T03:20Z",
-"last_rollup": "2026-12-16T03:20Z",
+"last_block_ping": "2026-12-16T14:40Z",
+"last_rollup": "2026-12-16T14:40Z",
 "last_scan": "2026-11-17T22:05Z",
-"updated": "2026-12-16T03:20Z"
+"updated": "2026-12-16T14:40Z"
 }
