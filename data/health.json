@@ -11,40 +11,45 @@
   "via": "workday"
  },
  "Adyen": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 6,
+  "ok": true,
+  "total": 230,
   "via": "greenhouse"
  },
  "Affirm": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 7,
+  "ok": true,
+  "total": 220,
   "via": "greenhouse"
  },
  "Agoda": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 8,
+  "ok": true,
+  "total": 310,
   "via": "greenhouse"
  },
  "Airbnb": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 0,
+  "ok": true,
+  "total": 172,
   "via": "greenhouse"
  },
  "Airwallex": {
   "matched": 6,
   "ok": true,
-  "total": 529,
+  "total": 530,
   "via": "ashby"
  },
  "Amazon": {
-  "matched": 94,
+  "matched": 100,
   "ok": true,
-  "total": 191,
+  "total": 197,
   "via": "amazon"
  },
  "Anthropic": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 0,
+  "ok": true,
+  "total": 721,
   "via": "greenhouse"
  },
  "Apple": {
@@ -53,19 +58,21 @@
   "via": "linkedin_company"
  },
  "Asana": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 8,
+  "ok": true,
+  "total": 120,
   "via": "greenhouse"
  },
  "Atlassian": {
   "matched": 2,
   "ok": true,
-  "total": 213,
+  "total": 212,
   "via": "atlassian"
  },
  "Bitpanda": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 5,
+  "ok": true,
+  "total": 26,
   "via": "greenhouse"
  },
  "Booking.com": {
@@ -75,8 +82,9 @@
   "via": "linkedin_company"
  },
  "Brex": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 0,
+  "ok": true,
+  "total": 277,
   "via": "greenhouse"
  },
  "Canva": {
@@ -86,29 +94,33 @@
   "via": "smartrecruiters"
  },
  "Celonis": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 1,
+  "ok": true,
+  "total": 247,
   "via": "greenhouse"
  },
  "Cloudflare": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 2,
+  "ok": true,
+  "total": 554,
   "via": "greenhouse"
  },
  "Cohere": {
   "matched": 2,
   "ok": true,
-  "total": 114,
+  "total": 125,
   "via": "ashby"
  },
  "Cresta": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 1,
+  "ok": true,
+  "total": 62,
   "via": "greenhouse"
  },
  "Datadog": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 3,
+  "ok": true,
+  "total": 403,
   "via": "greenhouse"
  },
  "Decagon": {
@@ -118,14 +130,15 @@
   "via": "ashby"
  },
  "Deliveroo": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 9,
+  "ok": true,
+  "total": 187,
   "via": "greenhouse"
  },
  "Delivery Hero": {
   "matched": 7,
   "ok": true,
-  "total": 600,
+  "total": 599,
   "via": "smartrecruiters"
  },
  "Deputy": {
@@ -135,35 +148,38 @@
   "via": "lever"
  },
  "Doctolib": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
+  "error": "HTTPError: HTTP Error 404: Not Found",
   "ok": false,
   "via": "greenhouse"
  },
  "Ebury": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 4,
+  "ok": true,
+  "total": 182,
   "via": "greenhouse"
  },
  "Elastic": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 10,
+  "ok": true,
+  "total": 302,
   "via": "greenhouse"
  },
  "ElevenLabs": {
   "matched": 0,
   "ok": true,
-  "total": 89,
+  "total": 92,
   "via": "ashby"
  },
  "Expedia Group": {
   "matched": 8,
   "ok": true,
-  "total": 65,
+  "total": 72,
   "via": "workday"
  },
  "Fivetran": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 1,
+  "ok": true,
+  "total": 168,
   "via": "greenhouse"
  },
  "Genesys": {
@@ -172,27 +188,30 @@
   "via": "workday"
  },
  "Geotab": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 9,
+  "ok": true,
+  "total": 55,
   "via": "greenhouse"
  },
  "GetYourGuide": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
+  "error": "HTTPError: HTTP Error 404: Not Found",
   "ok": false,
   "via": "greenhouse"
  },
  "GitLab": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 2,
+  "ok": true,
+  "total": 236,
   "via": "greenhouse"
  },
  "GoCardless": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 0,
+  "ok": true,
+  "total": 27,
   "via": "greenhouse"
  },
  "Google": {
-  "matched": 15,
+  "matched": 14,
   "ok": true,
   "total": 60,
   "via": "google"
@@ -200,22 +219,25 @@
  "Grab": {
   "matched": 8,
   "ok": true,
-  "total": 416,
+  "total": 413,
   "via": "smartrecruiters"
  },
  "Grafana Labs": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 6,
+  "ok": true,
+  "total": 120,
   "via": "greenhouse"
  },
  "Intercom": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 9,
+  "ok": true,
+  "total": 151,
   "via": "greenhouse"
  },
  "JetBrains": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 0,
+  "ok": true,
+  "total": 7,
   "via": "greenhouse"
  },
  "Klarna": {
@@ -231,7 +253,7 @@
  "LinkedIn": {
   "matched": 0,
   "ok": true,
-  "total": 208,
+  "total": 203,
   "via": "smartrecruiters"
  },
  "LinkedIn (all companies)": {
@@ -252,14 +274,15 @@
   "via": "workday"
  },
  "Meesho": {
-  "matched": 5,
+  "matched": 4,
   "ok": true,
   "total": 63,
   "via": "lever"
  },
  "Mentimeter": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 0,
+  "ok": true,
+  "total": 18,
   "via": "greenhouse"
  },
  "Meta": {
@@ -270,7 +293,7 @@
  "Microsoft": {
   "matched": 9,
   "ok": true,
-  "total": 80,
+  "total": 79,
   "via": "microsoft"
  },
  "Moneybox": {
@@ -280,29 +303,33 @@
   "via": "ashby"
  },
  "MongoDB": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 9,
+  "ok": true,
+  "total": 450,
   "via": "greenhouse"
  },
  "Monzo": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 1,
+  "ok": true,
+  "total": 60,
   "via": "greenhouse"
  },
  "N26": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 0,
+  "ok": true,
+  "total": 26,
   "via": "greenhouse"
  },
  "Netflix": {
   "matched": 1,
   "ok": true,
-  "total": 173,
+  "total": 169,
   "via": "eightfold"
  },
  "New Relic": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 0,
+  "ok": true,
+  "total": 43,
   "via": "greenhouse"
  },
  "Nium": {
@@ -312,14 +339,15 @@
   "via": "lever"
  },
  "Okta": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 3,
+  "ok": true,
+  "total": 340,
   "via": "greenhouse"
  },
  "OpenAI": {
   "matched": 0,
   "ok": true,
-  "total": 905,
+  "total": 902,
   "via": "ashby"
  },
  "Oyster": {
@@ -331,13 +359,13 @@
  "Paddle": {
   "matched": 0,
   "ok": true,
-  "total": 12,
+  "total": 10,
   "via": "ashby"
  },
  "Parloa": {
   "matched": 1,
   "ok": true,
-  "total": 37,
+  "total": 36,
   "via": "ashby"
  },
  "PayPal": {
@@ -346,8 +374,9 @@
   "via": "workday"
  },
  "Payoneer": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 0,
+  "ok": true,
+  "total": 93,
   "via": "greenhouse"
  },
  "Pennylane": {
@@ -363,8 +392,9 @@
   "via": "ashby"
  },
  "Razorpay": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 6,
+  "ok": true,
+  "total": 25,
   "via": "greenhouse"
  },
  "Revolut": {
@@ -373,19 +403,21 @@
   "via": "linkedin_company"
  },
  "Rubrik": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 1,
+  "ok": true,
+  "total": 231,
   "via": "greenhouse"
  },
  "Salesforce": {
   "matched": 2,
   "ok": true,
-  "total": 394,
+  "total": 396,
   "via": "workday"
  },
  "Scale AI": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 4,
+  "ok": true,
+  "total": 165,
   "via": "greenhouse"
  },
  "ServiceNow": {
@@ -402,13 +434,13 @@
  "Sierra": {
   "matched": 6,
   "ok": true,
-  "total": 198,
+  "total": 199,
   "via": "ashby"
  },
  "Snyk": {
   "matched": 1,
   "ok": true,
-  "total": 36,
+  "total": 34,
   "via": "ashby"
  },
  "Spotify": {
@@ -418,39 +450,45 @@
   "via": "lever"
  },
  "Stripe": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 17,
+  "ok": true,
+  "total": 735,
   "via": "greenhouse"
  },
  "SumUp": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 2,
+  "ok": true,
+  "total": 334,
   "via": "greenhouse"
  },
  "Synthesia": {
   "matched": 1,
   "ok": true,
-  "total": 18,
+  "total": 17,
   "via": "ashby"
  },
  "Tide": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 5,
+  "ok": true,
+  "total": 88,
   "via": "greenhouse"
  },
  "Toast": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 5,
+  "ok": true,
+  "total": 306,
   "via": "greenhouse"
  },
  "Trustpilot": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 3,
+  "ok": true,
+  "total": 52,
   "via": "greenhouse"
  },
  "Twilio": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 0,
+  "ok": true,
+  "total": 102,
   "via": "greenhouse"
  },
  "Uber": {
@@ -466,23 +504,25 @@
  "Wealthsimple": {
   "matched": 1,
   "ok": true,
-  "total": 22,
+  "total": 21,
   "via": "ashby"
  },
  "Wise": {
-  "matched": 17,
+  "matched": 15,
   "ok": true,
-  "total": 331,
+  "total": 319,
   "via": "smartrecruiters"
  },
  "Wolt": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 2,
+  "ok": true,
+  "total": 201,
   "via": "greenhouse"
  },
  "Xendit": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 4,
+  "ok": true,
+  "total": 18,
   "via": "greenhouse"
  },
  "Zalando": {
@@ -504,12 +544,13 @@
  "Zip": {
   "matched": 3,
   "ok": true,
-  "total": 111,
+  "total": 110,
   "via": "ashby"
  },
  "Zscaler": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "ok": false,
+  "matched": 1,
+  "ok": true,
+  "total": 352,
   "via": "greenhouse"
  },
  "eBay": {
@@ -520,13 +561,13 @@
  "loveholidays": {
   "matched": 3,
   "ok": true,
-  "total": 17,
+  "total": 16,
   "via": "ashby"
  },
  "n8n": {
   "matched": 6,
   "ok": true,
-  "total": 80,
+  "total": 78,
   "via": "ashby"
  }
 }
