@@ -1,6 +1,6 @@
 # Live LinkedIn roles (last 48 hours, newest first)
 
-Updated 16 Dec 20:10 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
+Updated 17 Dec 03:51 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
 
 ## Target companies (0)
 
@@ -11,8 +11,8 @@ Updated 16 Dec 20:10 IST. Scanned every 15 minutes across 21 countries. A leadin
 
 | Posted (IST) | Company | Role | Where | Level | Score |
 |---|---|---|---|---|---|
-| 16 Dec 16:10 | Sokin | [Senior Product Manager - Internal Operations Experience](https://www.linkedin.com/jobs/view/4503074123/) | Dubai, Dubai, United Arab Emirates | senior | 74 |
 | 16 Dec 16:10 | Strike IT Recruitment Services | [Banking SME / Product Owner – SME & Commercial Banking](https://www.linkedin.com/jobs/view/4503068449/) | United Arab Emirates | unlevelled | 54 |
+| 16 Dec 16:10 | Sokin | [Senior Product Manager - Internal Operations Experience](https://www.linkedin.com/jobs/view/4503074123/) | Dubai, Dubai, United Arab Emirates | senior | 74 |
 | 16 Dec 15:10 | Abu Dhabi Commercial Bank | [Digital Global Product Owner](https://www.linkedin.com/jobs/view/4501153181/) | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | unlevelled | 54 |
 | 16 Dec 13:10 | Vrinda Global | [AI Product Manager Real-Estate Development & Development Finance](https://www.linkedin.com/jobs/view/4501895330/) | Dubai, United Arab Emirates | unlevelled | 54 |
 | 16 Dec 05:50 | TD SYNNEX Spain | [Google Cloud Product Manager - Distribution & API Integrations](https://www.linkedin.com/jobs/view/4499929473/) | Barcelona, Catalonia, Spain | unlevelled | 54 |
