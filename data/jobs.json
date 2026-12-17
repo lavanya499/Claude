@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:39+00:00",
+ "updated": "2026-12-17T21:17+00:00",
  "baselined": [
   "1Password",
   "Adobe",
@@ -4496,6 +4496,28 @@
    "score": 89,
    "notified": true
   },
+  "amazon:10632104": {
+   "first_seen": "2026-12-17",
+   "key": "amazon:10632104",
+   "first_seen_at": "2026-12-17T21:17Z",
+   "company": "Amazon",
+   "tier": 1,
+   "title": "Sr. Product Manager, Amazon Customer Service, Customer Experience Improvements",
+   "location": "Madrid, Community of Madrid, ESP",
+   "url": "https://www.amazon.jobs/en/jobs/10632104/sr-product-manager-amazon-customer-service-customer-experience-improvements",
+   "source": "amazon",
+   "posted": "2026-12-17",
+   "level": "senior",
+   "regions": [
+    "Europe"
+   ],
+   "last_seen": "2026-12-17",
+   "active": true,
+   "desc": "Amazon Customer Service (CS) is a large and global organization, obsessed with taking care of our customers and delivering reliably fast, convenient, and helpful support when they need it. Whether customers interact with our self-serve solutions or CS Associates, we work hard to make sure they have a delightful experience with us, each and every time.\nWe are looking for a customer-obsessed Senior Product Manager to own and evolve the product strategy for the returns and refunds experience on Amazon's Worldwide Merchant Fulfilled Network (MFN), orders from third-party sellers. Today, customers returning an MFN item take more steps to start a return, wait longer for their refund and see less about where their return stands than customers returning an item shipped by Amazon, driving millions of defects annually. You will own the complete end-to-end product strategy for the MFN returns and refunds journey, from starting a return to receiving the refund and resolving any charge afterwards.\nThe role requires someone who can operate with significant autonomy, using deep expertise and high judgment to distill diverse inputs from large customer segments and stakeholders into a clear vision and the right long-term solutions. You will spend your time analyzing customer friction data to identify the biggest opportunities and building compelling cases for improvements. This means working on multi-dimensional problems where defects create friction across multiple parts of the customer journey.\nYou will map the complete returns and refunds journey to surface systemic gaps, define product vision and multi-year roadmap, and write PRFAQs and detailed product requirements that drive alignment. You will partner with product and tech owners both within and outside CS, including Worldwide Returns & Recommerce, External Fulfillment and Selling Partner Services, to influence their roadmaps and drive measurable contact reduction and resolution quality improvements.\nYou will work across multiple organizations and leadership levels, including Director and VP-level stakeholders, to influence and achieve consensus on priorities. You will partner on product and technology solutions to drive high-impact innovation that strengthens our technical foundation through AI and automation (including LLM-powered resolution and self-service capabilities), so customers can resolve return and refund issues without contacting us. You will create mechanisms, such as seller refund timelines and policy standards, that make defect elimination sustainable. You will regularly work at both tactical and strategic levels to deliver results.\nKey job responsibilities\n-You navigate complex, cross-organizational problems and proactively identify risks (both visible and emerging) across the end-to-end returns and refunds journey.\n-You excel at translating technical and policy problems into clear narratives that drive consensus among stakeholders across CS and outside CS, and diverse Product teams.\n-You work strategically to determine where resources are best applied while actively removing bottlenecks in product development and delivery.\n-You create scalable mechanisms and best practices while effectively influencing and force-multiplying across organizations without direct authority.\n-You have deep customer obsession and translate that into measurable improvements in customer experience, backed by data and delivered at scale.\nA day in the life\n-Own product strategy for Amazon's MFN returns and refunds customer experience, from starting a return to the refund and any follow-up after it.\n-Map the complete returns and refunds journey to surface systemic gaps against the Amazon-fulfilled experience, and define product vision and multi-year roadmap.\n-Define requirements to refund customers faster, including refunds at the first carrier scan of the return, and the seller reimbursement and policy changes needed to scale this globally.\n-Bring return tracking and proactive notifications to seller-fulfilled returns, so customers know when their item was received and when their refund will be issued.\n-Remove friction when customers start a return, such as repeated questions, unpaid or invalid return labels and waiting for a seller to provide a label.\n-Write PRFAQs and detailed product requirements that drive alignment and decision-making across diverse stakeholders.\n-Influence senior leaders to prioritize and address systemic customer experience issues through high-quality analytics and communication.\n-Partner with engineering teams to define technical requirements and architecture, making build-versus-buy decisions for complex technical capabilities.\n-Design self-service and associate tools so customers and associates resolve return and refund issues efficiently.\n-Deliver measurable outcomes aligned with organizational goals, including contact reduction targets and customer satisfaction improvements.\n- Experience in product or program management, product marketing, busines",
+   "visa": "",
+   "score": 100,
+   "notified": true
+  },
   "asana:7586966": {
    "first_seen": "2026-11-10",
    "key": "asana:7586966",
@@ -8018,12 +8040,12 @@
    "first_seen_at": "2026-12-16T01:18Z",
    "company": "GitLab",
    "tier": 1,
-   "title": "Staff Product Manager, Authentication",
+   "title": "Senior Product Manager, Authentication",
    "location": "Remote, United Kingdom",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8987324002",
    "source": "greenhouse",
    "posted": "2026-12-15",
-   "level": "reach",
+   "level": "senior",
    "regions": [
     "UK"
    ],
@@ -8031,7 +8053,7 @@
    "active": true,
    "desc": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software.\n * Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. \n An overview of this role \n As Staff Product Manager, Authentication, you'll define how people, services, and AI agents authenticate across GitLab.com, GitLab Self-Managed, and GitLab Dedicated. You'll own the roadmap for the systems customers rely on today and set the direction for what comes next as more agents connect to GitLab and enterprises need more control over agent access.\n What you’ll do \n Set the product vision and roadmap for authentication across GitLab, balancing improvements to existing systems with investment in new capabilities.\n Define how authentication should scale as more agents use GitLab.\n Partner with engineering and the authorization team to clarify how agents establish their identity and what controls enterprise customers need over agent access.\n Work with enterprise customers to understand how they use external identity providers, then prioritize the integrations and service-to-service authentication capabilities they need.\n Translate the strategy into shared frameworks and application programming interfaces that other GitLab teams can use as they build new features and integrations.\n What you’ll bring \n Practical experience working on authentication products or capabilities, with a grounding in established standards such as SAML 2.0, OpenID Connect, and OAuth 2.0. You can explain the trade-offs behind the approaches you've used.\n Experience working on a shared platform where multiple engineering teams depend on the capabilities you own.\n Ability to set a clear product direction and explain your decisions when teams have competing needs.\n Experience building products for enterprise customers and translating their identity, sign-in, and access requirements into product decisions.\n A point of view on how AI agents should authenticate and what controls customers should have. You don't need to have shipped an AI agent product.\n Experience building third-party integrations or working with an ecosystem of technology partners is a plus, not a requirement.\n If you're excited about this role but don't meet every qualification, we encourage you to apply.\n About the team \n You'll partner with two engineering teams: one supports the sign-in and identity systems customers rely on today, and the other is building GitLab's next generation of authentication. The teams share a challenge: supporting more services and agents without losing sight of how enterprises already manage identity. Authentication will have its own roadmap, but you'll work closely with the team responsible for authorization so that how people, services, and agents prove who they are fits with what they're allowed to do. Many of your engineering partners are based in the European Union, giving you overlapping working hours.\n How GitLab Supports Full-Time Employees \n Benefits to support your health, finances, and well-being \n Flexible Paid Time Off  \n Team Member Resource Groups \n Equity Compensation & Employee Stock Purchase Plan \n Growth and Development Fund \n Parental Leave  \n Please note that we welcome interest from candidates with varying levels of experience; many successful candidates do not meet every single requirement. Additionally, studies have shown that people from underrepresented groups are less likely to apply to a job unless they meet every single qualification. If you're excited about this role, please apply and allow our recruiters to assess your application.\n Country Hiring Guidelines: GitLab hires new team members in countries around the world. All of our roles are remote, however some roles may carry specific location-based eligibility requirements. Our Talent Acquisitio",
    "visa": "",
-   "score": 80,
+   "score": 96,
    "notified": true
   },
   "google:103757254397698758": {
@@ -13181,7 +13203,7 @@
    "first_seen_at": "2026-12-02T13:56Z",
    "company": "Tide",
    "tier": 2,
-   "title": "Lead Product Manager",
+   "title": "Lead Product Manager - Business Management Software",
    "location": "United Kingdom",
    "url": "https://job-boards.greenhouse.io/tide/jobs/8217821003",
    "source": "greenhouse",
