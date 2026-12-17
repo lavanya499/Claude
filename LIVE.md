@@ -1,6 +1,6 @@
 # Live LinkedIn roles (last 48 hours, newest first)
 
-Updated 17 Dec 21:00 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
+Updated 18 Dec 01:27 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
 
 ## Target companies (2)
 
@@ -22,8 +22,8 @@ Updated 17 Dec 21:00 IST. Scanned every 15 minutes across 21 countries. A leadin
 | 17 Dec 04:22 | Haystack | [Senior Product Manager](https://www.linkedin.com/jobs/view/4502301216/) | Canada | senior | 67 |
 | 17 Dec 00:07 | Aspen Technology | [Sr Product Manager EDR](https://www.linkedin.com/jobs/view/4466995290/) | Pune Division, Maharashtra, India | senior | 63 |
 | 16 Dec 23:22 | Purolator Inc. | [Product Manager, Technology](https://www.linkedin.com/jobs/view/4494729723/) | Mississauga, Ontario, Canada | unlevelled | 51 |
-| 16 Dec 23:00 | Cook Medical | [Global Product Manager - Endoscopy Medical Devices](https://www.linkedin.com/jobs/view/4501188659/) | Limerick, County Limerick, Ireland | unlevelled | 54 |
 | 16 Dec 23:00 | ABB | [Global Product Manager- Advisory Services](https://www.linkedin.com/jobs/view/4498565356/) | Ireland | unlevelled | 58 |
+| 16 Dec 23:00 | Cook Medical | [Global Product Manager - Endoscopy Medical Devices](https://www.linkedin.com/jobs/view/4501188659/) | Limerick, County Limerick, Ireland | unlevelled | 54 |
 | 16 Dec 22:22 | CIRA | [Senior Product Manager (Human Security and Security Awareness)](https://www.linkedin.com/jobs/view/4502143724/) | Ottawa, Ontario, Canada | senior | 67 |
 | 16 Dec 22:00 | Workday | [Product Manager (Expense Management)](https://www.linkedin.com/jobs/view/4501198067/) | Dublin, County Dublin, Ireland | unlevelled | 54 |
 | 16 Dec 21:07 | Blackhawk Network India | [Sr. Product Manager](https://www.linkedin.com/jobs/view/4494619513/) | Bengaluru, Karnataka, India | senior | 63 |

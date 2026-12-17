@@ -1,13 +1,13 @@
 {
-"blocked_until": "2026-12-17T16:10Z",
+"blocked_until": "2026-12-17T20:37Z",
 "health": {
-"calls": 2,
-"cards": 10,
+"calls": 1,
+"cards": 0,
 "errors": 1,
 "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-"new": 10,
+"new": 0,
 "rate_limited": true,
-"requests": 2,
+"requests": 1,
 "window_min": 1440
 },
 "jobs": {
@@ -81,42 +81,6 @@
 "tier": 3,
 "title": "Senior Product Manager - Enterprise Performance Solutions",
 "url": "https://www.linkedin.com/jobs/view/4396466244/",
-"visa": ""
-},
-"4408148988": {
-"company": "Bloomberg",
-"dup": false,
-"first_seen_at": "2026-12-10T19:34Z",
-"id": "4408148988",
-"level": "unlevelled",
-"location": "London, England, United Kingdom",
-"posted": "2026-12-10",
-"posted_ts": "2026-12-10T19:06Z",
-"regions": [
-"UK"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager - Funds & Index Analytics",
-"url": "https://www.linkedin.com/jobs/view/4408148988/",
-"visa": ""
-},
-"4422210733": {
-"company": "Bloomberg",
-"dup": false,
-"first_seen_at": "2026-12-10T19:34Z",
-"id": "4422210733",
-"level": "unlevelled",
-"location": "London, England, United Kingdom",
-"posted": "2026-12-10",
-"posted_ts": "2026-12-10T18:34Z",
-"regions": [
-"UK"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager- Equity Screening",
-"url": "https://www.linkedin.com/jobs/view/4422210733/",
 "visa": ""
 },
 "4424001120": {
@@ -407,42 +371,6 @@
 "url": "https://www.linkedin.com/jobs/view/4479933660/",
 "visa": ""
 },
-"4481893610": {
-"company": "Diligent",
-"dup": false,
-"first_seen_at": "2026-12-10T19:34Z",
-"id": "4481893610",
-"level": "senior",
-"location": "London, England, United Kingdom",
-"posted": "2026-12-10",
-"posted_ts": "2026-12-10T11:34Z",
-"regions": [
-"UK"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4481893610/",
-"visa": ""
-},
-"4481897533": {
-"company": "Diligent",
-"dup": false,
-"first_seen_at": "2026-12-10T19:34Z",
-"id": "4481897533",
-"level": "unlevelled",
-"location": "London, England, United Kingdom",
-"posted": "2026-12-10",
-"posted_ts": "2026-12-10T11:34Z",
-"regions": [
-"UK"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4481897533/",
-"visa": ""
-},
 "4483478388": {
 "company": "Homeclub",
 "dup": false,
@@ -531,24 +459,6 @@
 "tier": 3,
 "title": "Senior Product Manager, Data Platform",
 "url": "https://www.linkedin.com/jobs/view/4484534322/",
-"visa": ""
-},
-"4484731281": {
-"company": "NBCUniversal",
-"dup": false,
-"first_seen_at": "2026-12-10T19:34Z",
-"id": "4484731281",
-"level": "unlevelled",
-"location": "Brentford, England, United Kingdom",
-"posted": "2026-12-10",
-"posted_ts": "2026-12-10T10:34Z",
-"regions": [
-"UK"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager, Experience Tooling (Global Streaming)",
-"url": "https://www.linkedin.com/jobs/view/4484731281/",
 "visa": ""
 },
 "4485334134": {
@@ -747,42 +657,6 @@
 "tier": 3,
 "title": "Staff Platform Product Manager, Core",
 "url": "https://www.linkedin.com/jobs/view/4491877037/",
-"visa": ""
-},
-"4492001911": {
-"company": "Arup",
-"dup": false,
-"first_seen_at": "2026-12-10T19:34Z",
-"id": "4492001911",
-"level": "unlevelled",
-"location": "Edinburgh, Scotland, United Kingdom",
-"posted": "2026-12-10",
-"posted_ts": "2026-12-10T10:34Z",
-"regions": [
-"UK"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager (Fuse)",
-"url": "https://www.linkedin.com/jobs/view/4492001911/",
-"visa": ""
-},
-"4492002916": {
-"company": "Arup",
-"dup": false,
-"first_seen_at": "2026-12-10T19:34Z",
-"id": "4492002916",
-"level": "unlevelled",
-"location": "Glasgow, Scotland, United Kingdom",
-"posted": "2026-12-10",
-"posted_ts": "2026-12-10T10:34Z",
-"regions": [
-"UK"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager (Fuse)",
-"url": "https://www.linkedin.com/jobs/view/4492002916/",
 "visa": ""
 },
 "4492132619": {
@@ -1990,24 +1864,6 @@
 "url": "https://www.linkedin.com/jobs/view/4500527052/",
 "visa": ""
 },
-"4500676614": {
-"company": "BlackRock",
-"dup": false,
-"first_seen_at": "2026-12-10T19:34Z",
-"id": "4500676614",
-"level": "stretch",
-"location": "London, England, United Kingdom",
-"posted": "2026-12-10",
-"posted_ts": "2026-12-10T10:34Z",
-"regions": [
-"UK"
-],
-"score": 48,
-"tier": 3,
-"title": "VP, Trading Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4500676614/",
-"visa": ""
-},
 "4500685647": {
 "company": "Schneider Electric",
 "dup": false,
@@ -2169,25 +2025,6 @@
 "url": "https://www.linkedin.com/jobs/view/4500809880/",
 "visa": ""
 },
-"4500813114": {
-"alerted": true,
-"company": "PayPal",
-"dup": false,
-"first_seen_at": "2026-12-10T19:34Z",
-"id": "4500813114",
-"level": "reach",
-"location": "London, England, United Kingdom",
-"posted": "2026-12-10",
-"posted_ts": "2026-12-10T11:34Z",
-"regions": [
-"UK"
-],
-"score": 67,
-"tier": 2,
-"title": "Principal Product Manager, Digital Identity",
-"url": "https://www.linkedin.com/jobs/view/4500813114/",
-"visa": ""
-},
 "4500816672": {
 "company": "Cegid",
 "dup": false,
@@ -2222,24 +2059,6 @@
 "tier": 3,
 "title": "Senior Product Manager - Gothenburg (f/m/x)",
 "url": "https://www.linkedin.com/jobs/view/4500852681/",
-"visa": ""
-},
-"4500876728": {
-"company": "Seccl",
-"dup": false,
-"first_seen_at": "2026-12-10T19:34Z",
-"id": "4500876728",
-"level": "senior",
-"location": "Edinburgh, Scotland, United Kingdom",
-"posted": "2026-12-10",
-"posted_ts": "2026-12-10T18:44Z",
-"regions": [
-"UK"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior product manager",
-"url": "https://www.linkedin.com/jobs/view/4500876728/",
 "visa": ""
 },
 "4500962042": {
@@ -3543,5 +3362,5 @@
 "last_block_ping": "2026-12-17T15:30Z",
 "last_rollup": "2026-12-17T15:30Z",
 "last_scan": "2026-11-17T22:05Z",
-"updated": "2026-12-17T15:30Z"
+"updated": "2026-12-17T19:57Z"
 }
