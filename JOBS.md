@@ -1,6 +1,6 @@
 # SPM Job Radar
 
-_Updated 2026-12-17 09:59 UTC · 409 open matches · 15 new in the last 24h · 88/98 sources healthy_
+_Updated 2026-12-17 16:39 UTC · 415 open matches · 20 new in the last 24h · 87/98 sources healthy_
 
 Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa/relocation signal (±10) + freshness (10) + required experience (±) + domain fit with your background (up to 12). ⭐ = Tier-1 big tech. Full data: [`data/jobs.json`](data/jobs.json). How to use it: [PLAYBOOK.md](PLAYBOOK.md).
 
@@ -10,19 +10,24 @@ Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa
 |---:|---|---|---|---|---|
 | 100 | ⭐ Amazon | [Sr Product Manager, EU Customer Experience Improvement](https://www.amazon.jobs/en/jobs/10630398/sr-product-manager-eu-customer-experience-improvement) | London, England, GBR |  | 2026-12-15 |
 | 98 | ⭐ Amazon | [Sr Product Manager - Technical, SageMaker AI](https://www.amazon.jobs/en/jobs/10630172/sr-product-manager-technical-sagemaker-ai) | Vancouver, British Columbia, CAN |  | 2026-12-15 |
+| 98 | Toast | [Senior Product Manager, Fintech Reporting](https://careers.toasttab.com/jobs?gh_jid=8485314) | Dublin |  | 2026-12-17 |
+| 96 | ⭐ Amazon | [Sr. Product Manager - Tech, Global Payroll Product](https://www.amazon.jobs/en/jobs/10626857/sr-product-manager-tech-global-payroll-product) | Barcelona, Catalonia, ESP |  | 2026-12-17 |
 | 94 | Toast | [Senior Product Manager - Card Readers](https://careers.toasttab.com/jobs?gh_jid=8485126) | Dublin, Ireland |  | 2026-12-15 |
 | 90 | ⭐ Google | [Regional Product Lead, Media Effectiveness](https://www.google.com/about/careers/applications/jobs/results/89613364451254982-regional-product-lead-media-effectiveness) | Gurugram, Haryana, India |  | 2026-12-17 |
+| 89 | ⭐ Amazon | [Sr. Product Manager - Tech, Global Payroll Product](https://www.amazon.jobs/en/jobs/10630714/sr-product-manager-tech-global-payroll-product) | Hyderabad, Telangana, IND |  | 2026-12-17 |
 | 89 | Deliveroo | [Senior Product Owner, Core Workday HCM](https://job-boards.greenhouse.io/deliveroo/jobs/8494148) | London, United Kingdom |  | 2026-12-16 |
 | 89 | Deliveroo | [Senior Product Owner, Workforce Management, Absence & Payroll](https://job-boards.greenhouse.io/deliveroo/jobs/8494175) | London, United Kingdom |  | 2026-12-16 |
+| 85 | Delivery Hero | [Sr. Product Manager ](https://jobs.smartrecruiters.com/DeliveryHero/744000167657930) | Dubai, Dubai, United Arab Emirates |  | 2026-12-17 |
 | 85 | ⭐ Google | [Product Manager II, Growth and App, Google Health](https://www.google.com/about/careers/applications/jobs/results/97770503778771654-product-manager-ii-growth-and-app-google-health) | London, UK |  | 2026-12-16 |
 | 84 | Adyen | [Senior Product Manager - Risk Capabilities Engine](https://job-boards.greenhouse.io/adyen/jobs/8476636) | Amsterdam |  | 2026-12-14 |
 | 84 | ⭐ Amazon | [Principal Product Manager, EU Customer Experience Improvement](https://www.amazon.jobs/en/jobs/10630403/principal-product-manager-eu-customer-experience-improvement) | London, England, GBR |  | 2026-12-15 |
 | 83 | ⭐ Microsoft | [Senior Product Manager](https://apply.careers.microsoft.com/careers/job/1970393557138472) | India, Telangana, Hyderabad |  | 2026-12-16 |
 | 80 | ⭐ GitLab | [Staff Product Manager, Authentication](https://job-boards.greenhouse.io/gitlab/jobs/8987324002) | Remote, United Kingdom |  | 2026-12-15 |
+| 76 | Delivery Hero | [Product Manager](https://jobs.smartrecruiters.com/DeliveryHero/744000167664609) | Dubai, Dubai, United Arab Emirates |  | 2026-12-17 |
 | 75 | Razorpay | [Product Manager II ](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759465005) | Bengaluru |  | 2026-12-16 |
 | 73 | Delivery Hero | [Principal Product Manager - Network & Supply Chain](https://jobs.smartrecruiters.com/DeliveryHero/744000167601773) | Berlin, , Germany |  | 2026-12-17 |
 | 63 | Meesho | [Product Manager II](https://jobs.lever.co/meesho/e184b67a-5aad-4a55-b27d-9d9c1ee4f83b) | Bangalore, Karnataka |  | 2026-12-14 |
-| 61 | Deliveroo | [Senior Product Manager, New Ventures](https://job-boards.greenhouse.io/deliveroo/jobs/8485059) | Hyderabad, India |  | 2026-12-14 |
+| 45 | Deliveroo | [Principal Product Manager](https://job-boards.greenhouse.io/deliveroo/jobs/8485059) | Hyderabad, India |  | 2026-12-14 |
 
 ## UK — 90 open
 
@@ -91,10 +96,12 @@ Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa
 
 _…and 30 more in data/jobs.json_
 
-## Europe — 111 open
+## Europe — 114 open
 
 | Score | Company | Role | Location | Visa | Posted |
 |---:|---|---|---|---|---|
+| 98 | Toast | [Senior Product Manager, Fintech Reporting](https://careers.toasttab.com/jobs?gh_jid=8485314) | Dublin |  | 2026-12-17 |
+| 96 | ⭐ Amazon | [Sr. Product Manager - Tech, Global Payroll Product](https://www.amazon.jobs/en/jobs/10626857/sr-product-manager-tech-global-payroll-product) | Barcelona, Catalonia, ESP |  | 2026-12-17 |
 | 95 | ⭐ Elastic | [Senior Product Manager - Self service cloud](https://jobs.elastic.co/jobs?gh_jid=8028261&gh_jid=8028261) | Spain |  | 2026-07-01 |
 | 95 | ⭐ Elastic | [Senior Product Manager - Self service cloud](https://jobs.elastic.co/jobs?gh_jid=8041202&gh_jid=8041202) | Greece |  | 2026-07-01 |
 | 95 | ⭐ Elastic | [Senior Product Manager - Self service cloud](https://jobs.elastic.co/jobs?gh_jid=8041203&gh_jid=8041203) | Ireland |  | 2026-07-01 |
@@ -102,6 +109,7 @@ _…and 30 more in data/jobs.json_
 | 95 | ⭐ Elastic | [Senior Product Manager - Self service cloud](https://jobs.elastic.co/jobs?gh_jid=8041209&gh_jid=8041209) | Hungary |  | 2026-07-01 |
 | 95 | ⭐ Elastic | [Senior Product Manager - Self service cloud](https://jobs.elastic.co/jobs?gh_jid=8203528&gh_jid=8203528) | Poland |  | 2026-12-08 |
 | 94 | Toast | [Senior Product Manager - Card Readers](https://careers.toasttab.com/jobs?gh_jid=8485126) | Dublin, Ireland |  | 2026-12-15 |
+| 92 | Expedia Group | [Technical Product Manager III](https://expedia.wd108.myworkdayjobs.com/en-US/search/job/Spain---Madrid/Technical-Product-Manager-III_R-111281) | Spain - Madrid |  | 2026-12-17 |
 | 91 | ⭐ Datadog | [Senior Product Manager - Application Performance Monitoring](https://careers.datadoghq.com/detail/8028422/?gh_jid=8028422) | Paris, France |  | 2026-06-25 |
 | 91 | ⭐ Google | [Regional Product Lead, Measurement, Video Solutions, PSA EMEA (Multiple Languages)](https://www.google.com/about/careers/applications/jobs/results/144008588384182982-regional-product-lead-measurement-video-solutions-psa-emea-multiple-languages) | Dublin, Ireland |  | 2026-12-03 |
 | 91 | ⭐ MongoDB | [Senior Product Manager](https://www.mongodb.com/careers/job/?gh_jid=8233734) | Dublin, Ireland |  | 2026-11-04 |
@@ -136,7 +144,7 @@ _…and 30 more in data/jobs.json_
 | 82 | Bitpanda | [Senior Product Manager, Securities & Commodities](https://job-boards.eu.greenhouse.io/bitpanda/jobs/5059998101) | Vienna, Vienna, Austria |  | 2026-12-07 |
 | 81 | ⭐ Amazon | [test-do-not-apply FMA 04.23.26, Product Manager, Alexa](https://www.amazon.jobs/en/jobs/10401527/test-do-not-apply-fma-04-23-26-product-manager-alexa) | Hamburg, Hamburg, DEU |  | 2026-04-23 |
 | 81 | ⭐ Amazon | [test-do-not-apply MHA FR 04.23.26, Product Manager, Alexa](https://www.amazon.jobs/en/jobs/10401864/test-do-not-apply-mha-fr-04-23-26-product-manager-alexa) | Paris, Ile-de-France, FRA |  | 2026-04-23 |
-| 81 | ⭐ Asana | [Product Manager](https://www.asana.com/jobs/apply/8318702?gh_jid=8318702) | Warsaw |  | 2026-11-18 |
+| 81 | ⭐ Asana | [Product Manager, Reporting](https://www.asana.com/jobs/apply/8318702?gh_jid=8318702) | Warsaw |  | 2026-11-18 |
 | 80 | Bitpanda | [Lead Product Manager, DeFi](https://job-boards.eu.greenhouse.io/bitpanda/jobs/5009824101) | Vienna, Vienna, Austria |  | 2026-10-22 |
 | 80 | Bitpanda | [Lead Product Manager, DeFi](https://job-boards.eu.greenhouse.io/bitpanda/jobs/5027198101) | Barcelona, Spain |  | 2026-11-04 |
 | 80 | Bitpanda | [Lead Product Manager, DeFi](https://job-boards.eu.greenhouse.io/bitpanda/jobs/5027200101) | Berlin, Berlin, Germany |  | 2026-11-04 |
@@ -152,11 +160,8 @@ _…and 30 more in data/jobs.json_
 | 79 | Zego | [Senior AI Product Manager – Growth, Portugal](https://jobs.ashbyhq.com/zego/5394057d-041e-4403-a785-dad8a6b9f036) | Portugal; Portugal; Remote |  | 2026-09-23 |
 | 79 | eBay | [Senior Product Manager - Tise](https://ebay.wd5.myworkdayjobs.com/en-US/apply/job/Oslo/Senior-Product-Manager-at-Tise_R0075309) | Oslo |  | 2026-10-13 |
 | 79 | n8n | [Senior Product Manager (Enterprise)](https://jobs.ashbyhq.com/n8n/bcf96878-d41a-479d-b506-7753356077c4) | Germany; Bosnia; Romania; Norway; Estonia; Latvia; Slovenia; |  | 2026-10-22 |
-| 79 | n8n | [Senior Product Manager - Core Platform (Engine, Scale & Reliability)](https://jobs.ashbyhq.com/n8n/d418f8fb-b2f2-405e-8f22-db73dcf4e8b4) | Germany; Bosnia; Romania; Norway; Estonia; Latvia; Slovenia; |  | 2026-10-22 |
-| 78 | ⭐ Asana | [Product Manager, Coordinate](https://www.asana.com/jobs/apply/8282574?gh_jid=8282574) | Warsaw |  | 2026-10-19 |
-| 77 | ⭐ Datadog | [Product Manager II - Real User Monitoring](https://careers.datadoghq.com/detail/8437666/?gh_jid=8437666) | Paris, France |  | 2026-12-02 |
 
-_…and 51 more in data/jobs.json_
+_…and 54 more in data/jobs.json_
 
 ## Australia — 2 open
 
@@ -213,11 +218,12 @@ _…and 51 more in data/jobs.json_
 | 48 | Wise | [Director, Product Analytics (APAC)](https://jobs.smartrecruiters.com/Wise/744000154396550) | Singapore, , Singapore |  | 2026-10-08 |
 | 42 | Visa | [Director, Product Manager AI and Innovation, Asia Pacific](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/SG---Singapore/Director--Innovation--Asia-Pacific_REF087222W-1) | SG - Singapore |  | 2026-11-27 |
 
-## India — 121 open
+## India — 122 open
 
 | Score | Company | Role | Location | Visa | Posted |
 |---:|---|---|---|---|---|
 | 90 | ⭐ Google | [Regional Product Lead, Media Effectiveness](https://www.google.com/about/careers/applications/jobs/results/89613364451254982-regional-product-lead-media-effectiveness) | Gurugram, Haryana, India |  | 2026-12-17 |
+| 89 | ⭐ Amazon | [Sr. Product Manager - Tech, Global Payroll Product](https://www.amazon.jobs/en/jobs/10630714/sr-product-manager-tech-global-payroll-product) | Hyderabad, Telangana, IND |  | 2026-12-17 |
 | 88 | ⭐ Amazon | [Senior Product Manager - Technical, World Wide Operations Security Tech(WWOS Tech)](https://www.amazon.jobs/en/jobs/10626714/senior-product-manager-technical-world-wide-operations-security-tech-wwos-tech) | Bengaluru, Karnataka, IND |  | 2026-12-11 |
 | 88 | Xendit | [Senior Product Manager - Payments Acceptance (Merchant of Record)](https://job-boards.greenhouse.io/xendit/jobs/8204621003) | Bangalore, India ; Jakarta, Indonesia; Kuala Lumpur, Malaysi |  | 2026-11-16 |
 | 84 | ⭐ Amazon | [Senior Product Manager, Alexa Automotive, Scaling Initiatives, Amazon Smart Vehicles](https://www.amazon.jobs/en/jobs/10469361/senior-product-manager-alexa-automotive-scaling-initiatives-amazon-smart-vehicles) | Bengaluru, Karnataka, IND |  | 2026-07-08 |
@@ -276,109 +282,108 @@ _…and 51 more in data/jobs.json_
 | 77 | ⭐ Amazon | [Sr. Product Manager, WW MFN CSBA](https://www.amazon.jobs/en/jobs/10609572/sr-product-manager-ww-mfn-csba) | Bengaluru, Karnataka, IND |  | 2026-11-26 |
 | 77 | ⭐ Amazon | [Senior Product Manager, ROW SHARP (Rest of World Supply Chain Analytics, Research & Product)](https://www.amazon.jobs/en/jobs/10619794/senior-product-manager-row-sharp-rest-of-world-supply-chain-analytics-research-product) | Bengaluru, Karnataka, IND |  | 2026-12-08 |
 | 77 | ⭐ Amazon | [Sr. Product Manager, Seller Performance, External Fulfillment](https://www.amazon.jobs/en/jobs/10619801/sr-product-manager-seller-performance-external-fulfillment) | Bengaluru, Karnataka, IND |  | 2026-12-04 |
-| 77 | ⭐ Amazon | [Senior Product Manager, ROW (Rest Of World- APAC, LATAM, MENA) First Mile Product](https://www.amazon.jobs/en/jobs/10621736/senior-product-manager-row-rest-of-world-apac-latam-mena-first-mile-product) | Bengaluru, Karnataka, IND |  | 2026-12-07 |
 
-_…and 61 more in data/jobs.json_
+_…and 62 more in data/jobs.json_
 
 <details><summary>Source health</summary>
 
 | Source | Status | Jobs scanned | Matches |
 |---|---|---:|---:|
-| 1Password | ok | 60 | 2 |
+| 1Password | ok | 61 | 2 |
 | Adobe | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
-| Adyen | ok | 227 | 8 |
-| Affirm | ok | 218 | 7 |
-| Agoda | ok | 307 | 8 |
-| Airbnb | ok | 176 | 0 |
-| Airwallex | ok | 529 | 6 |
-| Amazon | ok | 189 | 95 |
-| Anthropic | ok | 719 | 0 |
+| Adyen | ok | 220 | 7 |
+| Affirm | ok | 217 | 6 |
+| Agoda | ok | 306 | 8 |
+| Airbnb | ok | 179 | 0 |
+| Airwallex | ok | 530 | 6 |
+| Amazon | ok | 190 | 96 |
+| Anthropic | ok | 720 | 0 |
 | Apple | ok |  |  |
-| Asana | ok | 119 | 8 |
-| Atlassian | ok | 201 | 2 |
+| Asana | ok | 117 | 7 |
+| Atlassian | ok | 0 | 0 |
 | Bitpanda | ok | 26 | 5 |
-| Booking.com | ⚠️ RuntimeError: no jobs returned (LinkedIn fallback queued) |  |  |
+| Booking.com | ⚠️ URLError: <urlopen error timed out> (LinkedIn fallback queued) |  |  |
 | Brex | ok | 274 | 0 |
 | Canva | ok | 40 | 0 |
-| Celonis | ok | 251 | 1 |
-| Cloudflare | ok | 554 | 2 |
-| Cohere | ok | 127 | 2 |
+| Celonis | ok | 252 | 1 |
+| Cloudflare | ok | 555 | 2 |
+| Cohere | ok | 128 | 2 |
 | Cresta | ok | 58 | 1 |
-| Datadog | ok | 402 | 3 |
+| Datadog | ok | 403 | 2 |
 | Decagon | ok | 90 | 0 |
-| Deliveroo | ok | 187 | 11 |
-| Delivery Hero | ok | 595 | 7 |
+| Deliveroo | ok | 192 | 11 |
+| Delivery Hero | ok | 592 | 8 |
 | Deputy | ok | 1 | 0 |
 | Doctolib | ⚠️ HTTPError: HTTP Error 404: Not Found |  |  |
-| Ebury | ok | 188 | 4 |
-| Elastic | ok | 310 | 10 |
+| Ebury | ok | 186 | 4 |
+| Elastic | ok | 309 | 10 |
 | ElevenLabs | ok | 90 | 0 |
-| Expedia Group | ok | 73 | 8 |
-| Fivetran | ok | 173 | 1 |
+| Expedia Group | ok | 73 | 9 |
+| Fivetran | ok | 174 | 1 |
 | Genesys | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Geotab | ok | 56 | 8 |
 | GetYourGuide | ⚠️ HTTPError: HTTP Error 404: Not Found |  |  |
-| GitLab | ok | 239 | 2 |
+| GitLab | ok | 237 | 2 |
 | GoCardless | ok | 26 | 0 |
 | Google | ok | 59 | 15 |
-| Grab | ok | 407 | 8 |
-| Grafana Labs | ok | 119 | 6 |
-| Intercom | ok | 151 | 9 |
+| Grab | ok | 406 | 8 |
+| Grafana Labs | ok | 120 | 6 |
+| Intercom | ok | 152 | 9 |
 | JetBrains | ok | 7 | 0 |
 | Klarna | ok |  |  |
 | LINE MAN Wongnai | ok |  |  |
-| LinkedIn | ok | 197 | 0 |
+| LinkedIn | ok | 193 | 0 |
 | LinkedIn (all companies) | ok | 0 |  |
-| Lovable | ok | 79 | 4 |
+| Lovable | ok | 78 | 4 |
 | Mastercard | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Meesho | ok | 63 | 3 |
 | Mentimeter | ok | 17 | 0 |
 | Meta | ok |  |  |
-| Microsoft | ok | 79 | 10 |
+| Microsoft | ok | 78 | 9 |
 | Moneybox | ok | 14 | 1 |
-| MongoDB | ok | 449 | 8 |
-| Monzo | ok | 63 | 1 |
+| MongoDB | ok | 451 | 8 |
+| Monzo | ok | 62 | 1 |
 | N26 | ok | 24 | 0 |
-| Netflix | ok | 170 | 1 |
-| New Relic | ok | 40 | 0 |
+| Netflix | ⚠️ HTTPError: HTTP Error 429: TOO MANY REQUESTS |  |  |
+| New Relic | ok | 42 | 0 |
 | Nium | ok | 40 | 4 |
-| Okta | ok | 337 | 3 |
-| OpenAI | ok | 898 | 0 |
+| Okta | ok | 335 | 3 |
+| OpenAI | ok | 894 | 0 |
 | Oyster | ok | 16 | 1 |
 | Paddle | ok | 10 | 0 |
 | Parloa | ok | 35 | 1 |
 | PayPal | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
-| Payoneer | ok | 94 | 0 |
-| Pennylane | ok | 211 | 2 |
-| Qonto | ok | 56 | 2 |
-| Razorpay | ok | 24 | 7 |
+| Payoneer | ok | 97 | 0 |
+| Pennylane | ok | 212 | 2 |
+| Qonto | ok | 57 | 2 |
+| Razorpay | ok | 25 | 7 |
 | Revolut | ok |  |  |
-| Rubrik | ok | 234 | 1 |
-| Salesforce | ok | 383 | 2 |
-| Scale AI | ok | 162 | 4 |
+| Rubrik | ok | 236 | 1 |
+| Salesforce | ok | 379 | 2 |
+| Scale AI | ok | 161 | 4 |
 | ServiceNow | ok | 1 | 0 |
 | Shopee | ok |  |  |
-| Sierra | ok | 199 | 6 |
+| Sierra | ok | 198 | 6 |
 | Snyk | ok | 35 | 1 |
 | Spotify | ok | 0 | 0 |
 | Stripe | ok | 738 | 17 |
-| SumUp | ok | 326 | 2 |
-| Synthesia | ok | 16 | 0 |
+| SumUp | ok | 325 | 2 |
+| Synthesia | ok | 15 | 0 |
 | Tide | ok | 89 | 5 |
-| Toast | ok | 300 | 5 |
+| Toast | ok | 302 | 6 |
 | Trustpilot | ok | 42 | 0 |
 | Twilio | ok | 105 | 0 |
 | Uber | ok |  |  |
 | Visa | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Wealthsimple | ok | 20 | 1 |
-| Wise | ok | 309 | 14 |
-| Wolt | ok | 202 | 2 |
+| Wise | ok | 301 | 14 |
+| Wolt | ok | 197 | 2 |
 | Xendit | ok | 17 | 4 |
 | Zalando | ok |  |  |
 | Zego | ok | 9 | 2 |
 | Zendesk | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Zip | ok | 110 | 3 |
-| Zscaler | ok | 342 | 1 |
+| Zscaler | ok | 344 | 1 |
 | eBay | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | loveholidays | ok | 16 | 3 |
 | n8n | ok | 76 | 5 |
