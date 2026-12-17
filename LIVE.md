@@ -1,22 +1,31 @@
 # Live LinkedIn roles (last 48 hours, newest first)
 
-Updated 17 Dec 14:22 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
+Updated 17 Dec 21:00 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
 
-## Target companies (0)
-
-| Posted (IST) | Company | Role | Where | Level | Score |
-|---|---|---|---|---|---|
-
-## Everyone else, every level except junior (63)
+## Target companies (2)
 
 | Posted (IST) | Company | Role | Where | Level | Score |
 |---|---|---|---|---|---|
+| 17 Dec 19:00 | Toast | [Senior Product Manager, Fintech Reporting](https://www.linkedin.com/jobs/view/4503493271/) | Dublin, County Dublin, Ireland | senior | 87 |
+| 17 Dec 11:00 | Genesys | [Staff Product Manager - Enterprise Workflows](https://www.linkedin.com/jobs/view/4498499443/) | Galway, County Galway, Ireland | reach | 71 |
+
+## Everyone else, every level except junior (70)
+
+| Posted (IST) | Company | Role | Where | Level | Score |
+|---|---|---|---|---|---|
+| 17 Dec 18:00 | Workday | [Senior Technical Product Manager - Core Data Platform](https://www.linkedin.com/jobs/view/4493465248/) | Dublin, County Dublin, Ireland | senior | 70 |
+| 17 Dec 18:00 | Kraken | [Sr Product Manager - Retention](https://www.linkedin.com/jobs/view/4494975082/) | Ireland | senior | 70 |
+| 17 Dec 17:00 | ICON plc | [Product Manager - Service Now](https://www.linkedin.com/jobs/view/4502355870/) | Dublin, County Dublin, Ireland | unlevelled | 58 |
+| 17 Dec 16:00 | Fin | [Staff AI Product Manager](https://www.linkedin.com/jobs/view/4461205521/) | Dublin, County Dublin, Ireland | reach | 54 |
 | 17 Dec 06:07 | Oracle | [Senior Product Manager](https://www.linkedin.com/jobs/view/4501631301/) | Bengaluru, Karnataka, India | senior | 63 |
 | 17 Dec 04:22 | Scotiabank | [Product Manager, Cloud Security](https://www.linkedin.com/jobs/view/4502184982/) | Toronto, Ontario, Canada | unlevelled | 51 |
 | 17 Dec 04:22 | Haystack | [Senior Product Manager](https://www.linkedin.com/jobs/view/4502301216/) | Canada | senior | 67 |
 | 17 Dec 00:07 | Aspen Technology | [Sr Product Manager EDR](https://www.linkedin.com/jobs/view/4466995290/) | Pune Division, Maharashtra, India | senior | 63 |
 | 16 Dec 23:22 | Purolator Inc. | [Product Manager, Technology](https://www.linkedin.com/jobs/view/4494729723/) | Mississauga, Ontario, Canada | unlevelled | 51 |
+| 16 Dec 23:00 | Cook Medical | [Global Product Manager - Endoscopy Medical Devices](https://www.linkedin.com/jobs/view/4501188659/) | Limerick, County Limerick, Ireland | unlevelled | 54 |
+| 16 Dec 23:00 | ABB | [Global Product Manager- Advisory Services](https://www.linkedin.com/jobs/view/4498565356/) | Ireland | unlevelled | 58 |
 | 16 Dec 22:22 | CIRA | [Senior Product Manager (Human Security and Security Awareness)](https://www.linkedin.com/jobs/view/4502143724/) | Ottawa, Ontario, Canada | senior | 67 |
+| 16 Dec 22:00 | Workday | [Product Manager (Expense Management)](https://www.linkedin.com/jobs/view/4501198067/) | Dublin, County Dublin, Ireland | unlevelled | 54 |
 | 16 Dec 21:07 | Blackhawk Network India | [Sr. Product Manager](https://www.linkedin.com/jobs/view/4494619513/) | Bengaluru, Karnataka, India | senior | 63 |
 | 16 Dec 19:22 | Circle | [Principal Product Manager - Platform](https://www.linkedin.com/jobs/view/4493087542/) | Toronto, Ontario, Canada | reach | 51 |
 | 16 Dec 18:07 | WisdomAI | [Product Manager](https://www.linkedin.com/jobs/view/4395154145/) | Bengaluru, Karnataka, India | unlevelled | 47 |

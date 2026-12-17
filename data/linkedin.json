@@ -1,13 +1,13 @@
 {
-"blocked_until": "2026-12-17T09:32Z",
+"blocked_until": "2026-12-17T16:10Z",
 "health": {
-"calls": 4,
-"cards": 30,
+"calls": 2,
+"cards": 10,
 "errors": 1,
 "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-"new": 9,
+"new": 10,
 "rate_limited": true,
-"requests": 4,
+"requests": 2,
 "window_min": 1440
 },
 "jobs": {
@@ -225,6 +225,24 @@
 "tier": 3,
 "title": "Senior Product Manager, Frontline Solutions",
 "url": "https://www.linkedin.com/jobs/view/4459955290/",
+"visa": ""
+},
+"4461205521": {
+"company": "Fin",
+"dup": false,
+"first_seen_at": "2026-12-17T15:30Z",
+"id": "4461205521",
+"level": "reach",
+"location": "Dublin, County Dublin, Ireland",
+"posted": "2026-12-17",
+"posted_ts": "2026-12-17T10:30Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Staff AI Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4461205521/",
 "visa": ""
 },
 "4466055907": {
@@ -947,6 +965,24 @@
 "url": "https://www.linkedin.com/jobs/view/4493440603/",
 "visa": ""
 },
+"4493465248": {
+"company": "Workday",
+"dup": false,
+"first_seen_at": "2026-12-17T15:30Z",
+"id": "4493465248",
+"level": "senior",
+"location": "Dublin, County Dublin, Ireland",
+"posted": "2026-12-17",
+"posted_ts": "2026-12-17T12:30Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Technical Product Manager - Core Data Platform",
+"url": "https://www.linkedin.com/jobs/view/4493465248/",
+"visa": ""
+},
 "4493846115": {
 "company": "ING Nederland",
 "dup": false,
@@ -1091,6 +1127,42 @@
 "url": "https://www.linkedin.com/jobs/view/4494738777/",
 "visa": ""
 },
+"4494975082": {
+"company": "Kraken",
+"dup": false,
+"first_seen_at": "2026-12-17T15:30Z",
+"id": "4494975082",
+"level": "senior",
+"location": "Ireland",
+"posted": "2026-12-17",
+"posted_ts": "2026-12-17T12:30Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Sr Product Manager - Retention",
+"url": "https://www.linkedin.com/jobs/view/4494975082/",
+"visa": ""
+},
+"4495233460": {
+"company": "Toast",
+"dup": true,
+"first_seen_at": "2026-12-17T15:30Z",
+"id": "4495233460",
+"level": "senior",
+"location": "Dublin, County Dublin, Ireland",
+"posted": "2026-12-17",
+"posted_ts": "2026-12-17T10:30Z",
+"regions": [
+"Europe"
+],
+"score": 83,
+"tier": 2,
+"title": "Senior Product Manager, Team Management",
+"url": "https://www.linkedin.com/jobs/view/4495233460/",
+"visa": ""
+},
 "4495307585": {
 "company": "Georg Fischer",
 "dup": false,
@@ -1143,6 +1215,43 @@
 "tier": 3,
 "title": "Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4498031000/",
+"visa": ""
+},
+"4498499443": {
+"alerted": true,
+"company": "Genesys",
+"dup": false,
+"first_seen_at": "2026-12-17T15:30Z",
+"id": "4498499443",
+"level": "reach",
+"location": "Galway, County Galway, Ireland",
+"posted": "2026-12-17",
+"posted_ts": "2026-12-17T05:30Z",
+"regions": [
+"Europe"
+],
+"score": 71,
+"tier": 2,
+"title": "Staff Product Manager - Enterprise Workflows",
+"url": "https://www.linkedin.com/jobs/view/4498499443/",
+"visa": ""
+},
+"4498565356": {
+"company": "ABB",
+"dup": false,
+"first_seen_at": "2026-12-17T15:30Z",
+"id": "4498565356",
+"level": "unlevelled",
+"location": "Ireland",
+"posted": "2026-12-16",
+"posted_ts": "2026-12-16T17:30Z",
+"regions": [
+"Europe"
+],
+"score": 58,
+"tier": 3,
+"title": "Global Product Manager- Advisory Services",
+"url": "https://www.linkedin.com/jobs/view/4498565356/",
 "visa": ""
 },
 "4498707595": {
@@ -2241,6 +2350,42 @@
 "url": "https://www.linkedin.com/jobs/view/4501153181/",
 "visa": ""
 },
+"4501188659": {
+"company": "Cook Medical",
+"dup": false,
+"first_seen_at": "2026-12-17T15:30Z",
+"id": "4501188659",
+"level": "unlevelled",
+"location": "Limerick, County Limerick, Ireland",
+"posted": "2026-12-16",
+"posted_ts": "2026-12-16T17:30Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Global Product Manager - Endoscopy Medical Devices",
+"url": "https://www.linkedin.com/jobs/view/4501188659/",
+"visa": ""
+},
+"4501198067": {
+"company": "Workday",
+"dup": false,
+"first_seen_at": "2026-12-17T15:30Z",
+"id": "4501198067",
+"level": "unlevelled",
+"location": "Dublin, County Dublin, Ireland",
+"posted": "2026-12-16",
+"posted_ts": "2026-12-16T16:30Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager (Expense Management)",
+"url": "https://www.linkedin.com/jobs/view/4501198067/",
+"visa": ""
+},
 "4501231755": {
 "company": "Choco",
 "dup": false,
@@ -3105,6 +3250,24 @@
 "url": "https://www.linkedin.com/jobs/view/4502301216/",
 "visa": ""
 },
+"4502355870": {
+"company": "ICON plc",
+"dup": false,
+"first_seen_at": "2026-12-17T15:30Z",
+"id": "4502355870",
+"level": "unlevelled",
+"location": "Dublin, County Dublin, Ireland",
+"posted": "2026-12-17",
+"posted_ts": "2026-12-17T11:30Z",
+"regions": [
+"Europe"
+],
+"score": 58,
+"tier": 3,
+"title": "Product Manager - Service Now",
+"url": "https://www.linkedin.com/jobs/view/4502355870/",
+"visa": ""
+},
 "4502617818": {
 "company": "JD.COM",
 "dup": false,
@@ -3356,10 +3519,29 @@
 "title": "Senior Product Manager - Internal Operations Experience",
 "url": "https://www.linkedin.com/jobs/view/4503074123/",
 "visa": ""
+},
+"4503493271": {
+"alerted": true,
+"company": "Toast",
+"dup": false,
+"first_seen_at": "2026-12-17T15:30Z",
+"id": "4503493271",
+"level": "senior",
+"location": "Dublin, County Dublin, Ireland",
+"posted": "2026-12-17",
+"posted_ts": "2026-12-17T13:30Z",
+"regions": [
+"Europe"
+],
+"score": 87,
+"tier": 2,
+"title": "Senior Product Manager, Fintech Reporting",
+"url": "https://www.linkedin.com/jobs/view/4503493271/",
+"visa": ""
 }
 },
-"last_block_ping": "2026-12-17T08:52Z",
-"last_rollup": "2026-12-17T08:52Z",
+"last_block_ping": "2026-12-17T15:30Z",
+"last_rollup": "2026-12-17T15:30Z",
 "last_scan": "2026-11-17T22:05Z",
-"updated": "2026-12-17T08:52Z"
+"updated": "2026-12-17T15:30Z"
 }
