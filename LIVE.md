@@ -1,29 +1,35 @@
 # Live LinkedIn roles (last 48 hours, newest first)
 
-Updated 17 Dec 08:07 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
+Updated 17 Dec 14:22 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
 
 ## Target companies (0)
 
 | Posted (IST) | Company | Role | Where | Level | Score |
 |---|---|---|---|---|---|
 
-## Everyone else, every level except junior (67)
+## Everyone else, every level except junior (63)
 
 | Posted (IST) | Company | Role | Where | Level | Score |
 |---|---|---|---|---|---|
 | 17 Dec 06:07 | Oracle | [Senior Product Manager](https://www.linkedin.com/jobs/view/4501631301/) | Bengaluru, Karnataka, India | senior | 63 |
+| 17 Dec 04:22 | Scotiabank | [Product Manager, Cloud Security](https://www.linkedin.com/jobs/view/4502184982/) | Toronto, Ontario, Canada | unlevelled | 51 |
+| 17 Dec 04:22 | Haystack | [Senior Product Manager](https://www.linkedin.com/jobs/view/4502301216/) | Canada | senior | 67 |
 | 17 Dec 00:07 | Aspen Technology | [Sr Product Manager EDR](https://www.linkedin.com/jobs/view/4466995290/) | Pune Division, Maharashtra, India | senior | 63 |
+| 16 Dec 23:22 | Purolator Inc. | [Product Manager, Technology](https://www.linkedin.com/jobs/view/4494729723/) | Mississauga, Ontario, Canada | unlevelled | 51 |
+| 16 Dec 22:22 | CIRA | [Senior Product Manager (Human Security and Security Awareness)](https://www.linkedin.com/jobs/view/4502143724/) | Ottawa, Ontario, Canada | senior | 67 |
 | 16 Dec 21:07 | Blackhawk Network India | [Sr. Product Manager](https://www.linkedin.com/jobs/view/4494619513/) | Bengaluru, Karnataka, India | senior | 63 |
+| 16 Dec 19:22 | Circle | [Principal Product Manager - Platform](https://www.linkedin.com/jobs/view/4493087542/) | Toronto, Ontario, Canada | reach | 51 |
 | 16 Dec 18:07 | WisdomAI | [Product Manager](https://www.linkedin.com/jobs/view/4395154145/) | Bengaluru, Karnataka, India | unlevelled | 47 |
 | 16 Dec 17:07 | Alliance Recruitment Agency | [Product Manager – Power Systems (SaaS)](https://www.linkedin.com/jobs/view/4503068758/) | Pune District, Maharashtra, India | unlevelled | 47 |
+| 16 Dec 16:22 | Toronto Pearson International Airport | [Product Manager, Data & AI (Commercial, Enterprise)](https://www.linkedin.com/jobs/view/4494738777/) | Toronto, Ontario, Canada | unlevelled | 51 |
 | 16 Dec 16:10 | Strike IT Recruitment Services | [Banking SME / Product Owner – SME & Commercial Banking](https://www.linkedin.com/jobs/view/4503068449/) | United Arab Emirates | unlevelled | 54 |
 | 16 Dec 16:10 | Sokin | [Senior Product Manager - Internal Operations Experience](https://www.linkedin.com/jobs/view/4503074123/) | Dubai, Dubai, United Arab Emirates | senior | 74 |
 | 16 Dec 15:10 | Abu Dhabi Commercial Bank | [Digital Global Product Owner](https://www.linkedin.com/jobs/view/4501153181/) | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | unlevelled | 54 |
 | 16 Dec 15:07 | Procol | [Senior Product Manager](https://www.linkedin.com/jobs/view/4501139740/) | Gurugram, Haryana, India | senior | 63 |
 | 16 Dec 13:10 | Vrinda Global | [AI Product Manager Real-Estate Development & Development Finance](https://www.linkedin.com/jobs/view/4501895330/) | Dubai, United Arab Emirates | unlevelled | 54 |
 | 16 Dec 11:07 | HighRadius | [Product Manager](https://www.linkedin.com/jobs/view/4501107997/) | Hyderabad, Telangana, India | unlevelled | 47 |
-| 16 Dec 11:07 | MantriAI | [Senior Product Manager](https://www.linkedin.com/jobs/view/4503046262/) | Noida, Uttar Pradesh, India | senior | 63 |
 | 16 Dec 11:07 | EdgeVerve | [Senior Product Manager](https://www.linkedin.com/jobs/view/4501865878/) | Bengaluru, Karnataka, India | senior | 63 |
+| 16 Dec 11:07 | MantriAI | [Senior Product Manager](https://www.linkedin.com/jobs/view/4503046262/) | Noida, Uttar Pradesh, India | senior | 63 |
 | 16 Dec 05:50 | TD SYNNEX Spain | [Google Cloud Product Manager - Distribution & API Integrations](https://www.linkedin.com/jobs/view/4499929473/) | Barcelona, Catalonia, Spain | unlevelled | 54 |
 | 16 Dec 05:50 | TTMS Schweiz AG | [Product Manager in Sports Tech](https://www.linkedin.com/jobs/view/4501100266/) | Zurich, Zurich, Switzerland | unlevelled | 54 |
 | 16 Dec 05:50 | Riverty | [(Senior) Product Manager Consumer Touchpoints (m/f/d)](https://www.linkedin.com/jobs/view/4502777866/) | Stockholm, Stockholm County, Sweden | senior | 70 |
@@ -67,14 +73,4 @@ Updated 17 Dec 08:07 IST. Scanned every 15 minutes across 21 countries. A leadin
 | 15 Dec 13:50 | Lanes & Planes | [Senior Product Manager (m/w/d)](https://www.linkedin.com/jobs/view/4493427809/) | Munich, Bavaria, Germany | senior | 70 |
 | 15 Dec 13:50 | Haystack | [Senior Product Manager](https://www.linkedin.com/jobs/view/4501449550/) | North Rhine-Westphalia, Germany | senior | 70 |
 | 15 Dec 13:50 | JD.COM | [Product Manager](https://www.linkedin.com/jobs/view/4502617818/) | Paris, Île-de-France, France | unlevelled | 54 |
-| 15 Dec 13:10 | Lemonade | [Senior Insurance Product Manager, UK Market](https://www.linkedin.com/jobs/view/4501781026/) | United Kingdom | senior | 74 |
 | 15 Dec 09:50 | Kanbios | [Product Manager Senior / Retail e-commerce](https://www.linkedin.com/jobs/view/4501409862/) | Paris, Île-de-France, France | senior | 70 |
-| 14 Dec 22:19 | RAC | [Senior Product Manager](https://www.linkedin.com/jobs/view/4499998701/) | Bristol, England, United Kingdom | senior | 70 |
-| 14 Dec 21:19 | Choco | [Senior Product Manager (E-Commerce)](https://www.linkedin.com/jobs/view/4501231755/) | London, England, United Kingdom | senior | 70 |
-| 14 Dec 21:19 | Sanderson | [Senior Product Manager](https://www.linkedin.com/jobs/view/4501989306/) | Greater Bristol Area, United Kingdom | senior | 70 |
-| 14 Dec 19:19 | Teads | [Senior Product Manager Performance team](https://www.linkedin.com/jobs/view/4458408069/) | London Area, United Kingdom | senior | 70 |
-| 14 Dec 19:19 | HSBC | [Senior Product Manager, Client Connectivity - Global Payment Solutions](https://www.linkedin.com/jobs/view/4501960731/) | London, England, United Kingdom | senior | 70 |
-| 14 Dec 17:19 | Runtime Group Ltd | [Senior Product Manager](https://www.linkedin.com/jobs/view/4501953529/) | London Area, United Kingdom | senior | 70 |
-| 14 Dec 16:19 | MoonPay | [Senior Product Manager, KYB - MoonPay Enterprise](https://www.linkedin.com/jobs/view/4501927945/) | United Kingdom | senior | 70 |
-| 14 Dec 16:19 | MoonPay | [Senior Product Manager, KYB - MoonPay Enterprise](https://www.linkedin.com/jobs/view/4501938607/) | London, England, United Kingdom | senior | 70 |
-| 14 Dec 14:19 | Starling | [Senior Product Manager - Onboarding (KYC/KYB) - Engine by Starling](https://www.linkedin.com/jobs/view/4501945110/) | London, England, United Kingdom | senior | 70 |

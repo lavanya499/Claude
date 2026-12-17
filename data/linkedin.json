@@ -1,13 +1,13 @@
 {
-"blocked_until": "2026-12-17T03:17Z",
+"blocked_until": "2026-12-17T09:32Z",
 "health": {
-"calls": 2,
-"cards": 10,
+"calls": 4,
+"cards": 30,
 "errors": 1,
 "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-"new": 10,
+"new": 9,
 "rate_limited": true,
-"requests": 2,
+"requests": 4,
 "window_min": 1440
 },
 "jobs": {
@@ -173,6 +173,24 @@
 "url": "https://www.linkedin.com/jobs/view/4433889750/",
 "visa": ""
 },
+"4451102594": {
+"company": "Affirm",
+"dup": true,
+"first_seen_at": "2026-12-17T08:52Z",
+"id": "4451102594",
+"level": "senior",
+"location": "Regina, Saskatchewan, Canada",
+"posted": "2026-12-16",
+"posted_ts": "2026-12-16T10:52Z",
+"regions": [
+"Canada"
+],
+"score": 80,
+"tier": 2,
+"title": "Senior Product Manager, 1: Many Merchant Growth",
+"url": "https://www.linkedin.com/jobs/view/4451102594/",
+"visa": ""
+},
 "4458408069": {
 "company": "Teads",
 "dup": false,
@@ -299,61 +317,6 @@
 "url": "https://www.linkedin.com/jobs/view/4471319782/",
 "visa": ""
 },
-"4475867123": {
-"company": "Envato",
-"dup": false,
-"first_seen_at": "2026-12-10T04:05Z",
-"id": "4475867123",
-"level": "senior",
-"location": "Australia",
-"posted": "2026-12-09",
-"posted_ts": "2026-12-09T16:05Z",
-"regions": [
-"Australia"
-],
-"score": 74,
-"tier": 3,
-"title": "Senior Product Manager - GenAI",
-"url": "https://www.linkedin.com/jobs/view/4475867123/",
-"visa": ""
-},
-"4476135030": {
-"company": "ROLLER",
-"dup": false,
-"first_seen_at": "2026-12-10T04:05Z",
-"id": "4476135030",
-"level": "senior",
-"location": "Melbourne, Victoria, Australia",
-"posted": "2026-12-09",
-"posted_ts": "2026-12-09T16:05Z",
-"regions": [
-"Australia"
-],
-"score": 74,
-"tier": 3,
-"title": "Senior Product Manager - Payments & Platform",
-"url": "https://www.linkedin.com/jobs/view/4476135030/",
-"visa": ""
-},
-"4476176932": {
-"company": "Endeavour Group",
-"dup": false,
-"first_seen_at": "2026-12-10T04:05Z",
-"id": "4476176932",
-"level": "senior",
-"location": "Sydney, New South Wales, Australia",
-"posted": "2026-12-09",
-"posted_ts": "2026-12-09T16:05Z",
-"regions": [
-"UK",
-"Australia"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager - D&AI",
-"url": "https://www.linkedin.com/jobs/view/4476176932/",
-"visa": ""
-},
 "4476335450": {
 "company": "Flower",
 "dup": false,
@@ -372,24 +335,6 @@
 "url": "https://www.linkedin.com/jobs/view/4476335450/",
 "visa": ""
 },
-"4476548257": {
-"company": "Netwealth - See Wealth Differently (ASX:NWL)",
-"dup": false,
-"first_seen_at": "2026-12-10T04:05Z",
-"id": "4476548257",
-"level": "senior",
-"location": "Melbourne, Victoria, Australia",
-"posted": "2026-12-09",
-"posted_ts": "2026-12-09T06:05Z",
-"regions": [
-"Australia"
-],
-"score": 74,
-"tier": 3,
-"title": "Senior Product Manager, Fraud",
-"url": "https://www.linkedin.com/jobs/view/4476548257/",
-"visa": ""
-},
 "4477860106": {
 "company": "GE HealthCare",
 "dup": false,
@@ -406,6 +351,24 @@
 "tier": 3,
 "title": "Senior Staff Technical Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4477860106/",
+"visa": ""
+},
+"4478403894": {
+"company": "Affirm",
+"dup": true,
+"first_seen_at": "2026-12-17T08:52Z",
+"id": "4478403894",
+"level": "reach",
+"location": "Winnipeg, Manitoba, Canada",
+"posted": "2026-12-16",
+"posted_ts": "2026-12-16T10:52Z",
+"regions": [
+"Canada"
+],
+"score": 64,
+"tier": 2,
+"title": "Staff Product Manager, Consumer Growth Loyalty",
+"url": "https://www.linkedin.com/jobs/view/4478403894/",
 "visa": ""
 },
 "4479933660": {
@@ -696,24 +659,6 @@
 "url": "https://www.linkedin.com/jobs/view/4489484807/",
 "visa": ""
 },
-"4490180183": {
-"company": "HUB24 Limited",
-"dup": false,
-"first_seen_at": "2026-12-10T04:05Z",
-"id": "4490180183",
-"level": "senior",
-"location": "Melbourne, Victoria, Australia",
-"posted": "2026-12-09",
-"posted_ts": "2026-12-09T12:05Z",
-"regions": [
-"Australia"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager, Enterprise Solutions",
-"url": "https://www.linkedin.com/jobs/view/4490180183/",
-"visa": ""
-},
 "4491109630": {
 "company": "ELSA, Corp",
 "dup": false,
@@ -948,22 +893,22 @@
 "url": "https://www.linkedin.com/jobs/view/4492806074/",
 "visa": ""
 },
-"4492921780": {
-"company": "Amazon",
-"dup": true,
-"first_seen_at": "2026-12-10T04:05Z",
-"id": "4492921780",
-"level": "senior",
-"location": "Melbourne, Victoria, Australia",
-"posted": "2026-12-09",
-"posted_ts": "2026-12-09T17:05Z",
+"4493087542": {
+"company": "Circle",
+"dup": false,
+"first_seen_at": "2026-12-17T08:52Z",
+"id": "4493087542",
+"level": "reach",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-16",
+"posted_ts": "2026-12-16T13:52Z",
 "regions": [
-"Australia"
+"Canada"
 ],
-"score": 90,
-"tier": 1,
-"title": "Sr Product Manager, Technical, AWS Forward Deployed Engineering (FDE)",
-"url": "https://www.linkedin.com/jobs/view/4492921780/",
+"score": 51,
+"tier": 3,
+"title": "Principal Product Manager - Platform",
+"url": "https://www.linkedin.com/jobs/view/4493087542/",
 "visa": ""
 },
 "4493427809": {
@@ -1000,24 +945,6 @@
 "tier": 3,
 "title": "Senior Product Manager ING Wonen",
 "url": "https://www.linkedin.com/jobs/view/4493440603/",
-"visa": ""
-},
-"4493493210": {
-"company": "Synchro",
-"dup": false,
-"first_seen_at": "2026-12-10T04:05Z",
-"id": "4493493210",
-"level": "senior",
-"location": "Greater Melbourne Area",
-"posted": "2026-12-09",
-"posted_ts": "2026-12-09T23:05Z",
-"regions": [
-"Australia"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4493493210/",
 "visa": ""
 },
 "4493846115": {
@@ -1092,6 +1019,24 @@
 "url": "https://www.linkedin.com/jobs/view/4494041297/",
 "visa": ""
 },
+"4494439089": {
+"company": "Stripe",
+"dup": true,
+"first_seen_at": "2026-12-17T08:52Z",
+"id": "4494439089",
+"level": "unlevelled",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-16",
+"posted_ts": "2026-12-16T15:52Z",
+"regions": [
+"Canada"
+],
+"score": 81,
+"tier": 1,
+"title": "Product Manager, Stripe Business Network",
+"url": "https://www.linkedin.com/jobs/view/4494439089/",
+"visa": ""
+},
 "4494619513": {
 "company": "Blackhawk Network India",
 "dup": false,
@@ -1108,6 +1053,42 @@
 "tier": 3,
 "title": "Sr. Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4494619513/",
+"visa": ""
+},
+"4494729723": {
+"company": "Purolator Inc.",
+"dup": false,
+"first_seen_at": "2026-12-17T08:52Z",
+"id": "4494729723",
+"level": "unlevelled",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-16",
+"posted_ts": "2026-12-16T17:52Z",
+"regions": [
+"Canada"
+],
+"score": 51,
+"tier": 3,
+"title": "Product Manager, Technology",
+"url": "https://www.linkedin.com/jobs/view/4494729723/",
+"visa": ""
+},
+"4494738777": {
+"company": "Toronto Pearson International Airport",
+"dup": false,
+"first_seen_at": "2026-12-17T08:52Z",
+"id": "4494738777",
+"level": "unlevelled",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-16",
+"posted_ts": "2026-12-16T10:52Z",
+"regions": [
+"Canada"
+],
+"score": 51,
+"tier": 3,
+"title": "Product Manager, Data & AI (Commercial, Enterprise)",
+"url": "https://www.linkedin.com/jobs/view/4494738777/",
 "visa": ""
 },
 "4495307585": {
@@ -1144,25 +1125,6 @@
 "tier": 3,
 "title": "Product Manager Plumbing Systems (m/f/d)",
 "url": "https://www.linkedin.com/jobs/view/4495316104/",
-"visa": ""
-},
-"4496745062": {
-"company": "Amazon",
-"dup": true,
-"first_seen_at": "2026-12-10T04:05Z",
-"id": "4496745062",
-"level": "senior",
-"location": "Sydney, New South Wales, Australia",
-"posted": "2026-12-09",
-"posted_ts": "2026-12-09T17:05Z",
-"regions": [
-"UK",
-"Australia"
-],
-"score": 94,
-"tier": 1,
-"title": "Senior Product Manager, AU Consumer Business, Marketplace",
-"url": "https://www.linkedin.com/jobs/view/4496745062/",
 "visa": ""
 },
 "4498031000": {
@@ -1847,25 +1809,6 @@
 "url": "https://www.linkedin.com/jobs/view/4500190735/",
 "visa": ""
 },
-"4500216704": {
-"company": "ShiftCare",
-"dup": false,
-"first_seen_at": "2026-12-10T04:05Z",
-"id": "4500216704",
-"level": "senior",
-"location": "Macquarie Park, New South Wales, Australia",
-"posted": "2026-12-09",
-"posted_ts": "2026-12-09T05:05Z",
-"regions": [
-"UK",
-"Australia"
-],
-"score": 70,
-"tier": 3,
-"title": "Technical Product Lead",
-"url": "https://www.linkedin.com/jobs/view/4500216704/",
-"visa": ""
-},
 "4500507906": {
 "company": "ClickHouse",
 "dup": false,
@@ -1936,24 +1879,6 @@
 "tier": 3,
 "title": "Product Manager, Growth",
 "url": "https://www.linkedin.com/jobs/view/4500527052/",
-"visa": ""
-},
-"4500625017": {
-"company": "RMS",
-"dup": false,
-"first_seen_at": "2026-12-10T04:05Z",
-"id": "4500625017",
-"level": "senior",
-"location": "Greater Melbourne Area",
-"posted": "2026-12-10",
-"posted_ts": "2026-12-10T01:05Z",
-"regions": [
-"Australia"
-],
-"score": 70,
-"tier": 3,
-"title": "Lead Product Manager - Integrations",
-"url": "https://www.linkedin.com/jobs/view/4500625017/",
 "visa": ""
 },
 "4500676614": {
@@ -3126,6 +3051,60 @@
 "url": "https://www.linkedin.com/jobs/view/4501989306/",
 "visa": ""
 },
+"4502143724": {
+"company": "CIRA",
+"dup": false,
+"first_seen_at": "2026-12-17T08:52Z",
+"id": "4502143724",
+"level": "senior",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-16",
+"posted_ts": "2026-12-16T16:52Z",
+"regions": [
+"Canada"
+],
+"score": 67,
+"tier": 3,
+"title": "Senior Product Manager (Human Security and Security Awareness)",
+"url": "https://www.linkedin.com/jobs/view/4502143724/",
+"visa": ""
+},
+"4502184982": {
+"company": "Scotiabank",
+"dup": false,
+"first_seen_at": "2026-12-17T08:52Z",
+"id": "4502184982",
+"level": "unlevelled",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-16",
+"posted_ts": "2026-12-16T22:52Z",
+"regions": [
+"Canada"
+],
+"score": 51,
+"tier": 3,
+"title": "Product Manager, Cloud Security",
+"url": "https://www.linkedin.com/jobs/view/4502184982/",
+"visa": ""
+},
+"4502301216": {
+"company": "Haystack",
+"dup": false,
+"first_seen_at": "2026-12-17T08:52Z",
+"id": "4502301216",
+"level": "senior",
+"location": "Canada",
+"posted": "2026-12-16",
+"posted_ts": "2026-12-16T22:52Z",
+"regions": [
+"Canada"
+],
+"score": 67,
+"tier": 3,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4502301216/",
+"visa": ""
+},
 "4502617818": {
 "company": "JD.COM",
 "dup": false,
@@ -3379,8 +3358,8 @@
 "visa": ""
 }
 },
-"last_block_ping": "2026-12-16T22:21Z",
-"last_rollup": "2026-12-17T02:37Z",
+"last_block_ping": "2026-12-17T08:52Z",
+"last_rollup": "2026-12-17T08:52Z",
 "last_scan": "2026-11-17T22:05Z",
-"updated": "2026-12-17T02:37Z"
+"updated": "2026-12-17T08:52Z"
 }
