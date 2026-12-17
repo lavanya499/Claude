@@ -1,20 +1,29 @@
 # Live LinkedIn roles (last 48 hours, newest first)
 
-Updated 17 Dec 03:51 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
+Updated 17 Dec 08:07 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
 
 ## Target companies (0)
 
 | Posted (IST) | Company | Role | Where | Level | Score |
 |---|---|---|---|---|---|
 
-## Everyone else, every level except junior (58)
+## Everyone else, every level except junior (67)
 
 | Posted (IST) | Company | Role | Where | Level | Score |
 |---|---|---|---|---|---|
+| 17 Dec 06:07 | Oracle | [Senior Product Manager](https://www.linkedin.com/jobs/view/4501631301/) | Bengaluru, Karnataka, India | senior | 63 |
+| 17 Dec 00:07 | Aspen Technology | [Sr Product Manager EDR](https://www.linkedin.com/jobs/view/4466995290/) | Pune Division, Maharashtra, India | senior | 63 |
+| 16 Dec 21:07 | Blackhawk Network India | [Sr. Product Manager](https://www.linkedin.com/jobs/view/4494619513/) | Bengaluru, Karnataka, India | senior | 63 |
+| 16 Dec 18:07 | WisdomAI | [Product Manager](https://www.linkedin.com/jobs/view/4395154145/) | Bengaluru, Karnataka, India | unlevelled | 47 |
+| 16 Dec 17:07 | Alliance Recruitment Agency | [Product Manager – Power Systems (SaaS)](https://www.linkedin.com/jobs/view/4503068758/) | Pune District, Maharashtra, India | unlevelled | 47 |
 | 16 Dec 16:10 | Strike IT Recruitment Services | [Banking SME / Product Owner – SME & Commercial Banking](https://www.linkedin.com/jobs/view/4503068449/) | United Arab Emirates | unlevelled | 54 |
 | 16 Dec 16:10 | Sokin | [Senior Product Manager - Internal Operations Experience](https://www.linkedin.com/jobs/view/4503074123/) | Dubai, Dubai, United Arab Emirates | senior | 74 |
 | 16 Dec 15:10 | Abu Dhabi Commercial Bank | [Digital Global Product Owner](https://www.linkedin.com/jobs/view/4501153181/) | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | unlevelled | 54 |
+| 16 Dec 15:07 | Procol | [Senior Product Manager](https://www.linkedin.com/jobs/view/4501139740/) | Gurugram, Haryana, India | senior | 63 |
 | 16 Dec 13:10 | Vrinda Global | [AI Product Manager Real-Estate Development & Development Finance](https://www.linkedin.com/jobs/view/4501895330/) | Dubai, United Arab Emirates | unlevelled | 54 |
+| 16 Dec 11:07 | HighRadius | [Product Manager](https://www.linkedin.com/jobs/view/4501107997/) | Hyderabad, Telangana, India | unlevelled | 47 |
+| 16 Dec 11:07 | MantriAI | [Senior Product Manager](https://www.linkedin.com/jobs/view/4503046262/) | Noida, Uttar Pradesh, India | senior | 63 |
+| 16 Dec 11:07 | EdgeVerve | [Senior Product Manager](https://www.linkedin.com/jobs/view/4501865878/) | Bengaluru, Karnataka, India | senior | 63 |
 | 16 Dec 05:50 | TD SYNNEX Spain | [Google Cloud Product Manager - Distribution & API Integrations](https://www.linkedin.com/jobs/view/4499929473/) | Barcelona, Catalonia, Spain | unlevelled | 54 |
 | 16 Dec 05:50 | TTMS Schweiz AG | [Product Manager in Sports Tech](https://www.linkedin.com/jobs/view/4501100266/) | Zurich, Zurich, Switzerland | unlevelled | 54 |
 | 16 Dec 05:50 | Riverty | [(Senior) Product Manager Consumer Touchpoints (m/f/d)](https://www.linkedin.com/jobs/view/4502777866/) | Stockholm, Stockholm County, Sweden | senior | 70 |
