@@ -1,6 +1,6 @@
 # Live LinkedIn roles (last 48 hours, newest first)
 
-Updated 18 Dec 14:15 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
+Updated 18 Dec 20:59 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
 
 ## Target companies (2)
 
@@ -9,10 +9,18 @@ Updated 18 Dec 14:15 IST. Scanned every 15 minutes across 21 countries. A leadin
 | 17 Dec 19:00 | Toast | [Senior Product Manager, Fintech Reporting](https://www.linkedin.com/jobs/view/4503493271/) | Dublin, County Dublin, Ireland | senior | 87 |
 | 17 Dec 11:00 | Genesys | [Staff Product Manager - Enterprise Workflows](https://www.linkedin.com/jobs/view/4498499443/) | Galway, County Galway, Ireland | reach | 71 |
 
-## Everyone else, every level except junior (46)
+## Everyone else, every level except junior (50)
 
 | Posted (IST) | Company | Role | Where | Level | Score |
 |---|---|---|---|---|---|
+| 18 Dec 20:15 | Unzer | [Senior Product Manager - POS Payments (m/f/d)](https://www.linkedin.com/jobs/view/4479559110/) | Berlin, Berlin, Germany | senior | 74 |
+| 18 Dec 20:07 | Contabo | [Senior Cloud Product Manager (all genders)(EN)](https://www.linkedin.com/jobs/view/4463276820/) | Germany | senior | 70 |
+| 18 Dec 18:59 | ZEAL Network SE | [Senior Product Manager – Back Office (f/m/d)](https://www.linkedin.com/jobs/view/4502934406/) | Hamburg, Hamburg, Germany | senior | 70 |
+| 18 Dec 18:59 | Jobgether | [Senior Product Manager (m/w/d) - AI-First](https://www.linkedin.com/jobs/view/4502934468/) | Germany | senior | 70 |
+| 18 Dec 17:59 | Passion for People GmbH | [Senior Product Manager (m/w/d) / Strategisches Produktmanagement – Mess- & Prüftechnik](https://www.linkedin.com/jobs/view/4502937110/) | Nuremberg, Bavaria, Germany | senior | 70 |
+| 18 Dec 16:59 | Mirantus Health | [Senior Product Manager - Internationalisierung (m/w/d)](https://www.linkedin.com/jobs/view/4502515210/) | Berlin Metropolitan Area | senior | 70 |
+| 18 Dec 14:59 | Arthrex GmbH | [Senior Product Manager Shoulder & Elbow EMEA (w/m/d)](https://www.linkedin.com/jobs/view/4449498496/) | Munich, Bavaria, Germany | senior | 70 |
+| 18 Dec 10:59 | Trust In SODA | [Senior Product Manager](https://www.linkedin.com/jobs/view/4502057771/) | Berlin, Germany | senior | 70 |
 | 18 Dec 07:02 | Rollstack | [Product Manager, Europe](https://www.linkedin.com/jobs/view/4502499977/) | Spain | unlevelled | 54 |
 | 18 Dec 04:02 | Pillar | [Product Manager, Tender](https://www.linkedin.com/jobs/view/4502465992/) | Barcelona, Catalonia, Spain | unlevelled | 54 |
 | 18 Dec 04:02 | Shalion | [Product Manager, Agentic Commerce](https://www.linkedin.com/jobs/view/4502473777/) | Barcelona, Catalonia, Spain | unlevelled | 58 |
@@ -24,6 +32,8 @@ Updated 18 Dec 14:15 IST. Scanned every 15 minutes across 21 countries. A leadin
 | 17 Dec 22:02 | Trading 212 | [Senior Product Manager](https://www.linkedin.com/jobs/view/4493452667/) | Barcelona, Catalonia, Spain | senior | 70 |
 | 17 Dec 22:02 | Pigment | [Senior Product Manager (DataFetch)](https://www.linkedin.com/jobs/view/4494659481/) | France | senior | 70 |
 | 17 Dec 22:02 | Didomi | [Staff Product Manager](https://www.linkedin.com/jobs/view/4503704736/) | Paris, Île-de-France, France | reach | 54 |
+| 17 Dec 21:59 | EGYM Wellpass DE | [Senior Product Manager (m/f/d)](https://www.linkedin.com/jobs/view/4503732013/) | Munich, Bavaria, Germany | senior | 70 |
+| 17 Dec 21:59 | zvoove | [Senior Product Manager (m/w/d) - AI-First](https://www.linkedin.com/jobs/view/4502004586/) | Germany | senior | 70 |
 | 17 Dec 21:02 | Thales | [Product Manager](https://www.linkedin.com/jobs/view/4494697085/) | La Ciotat, Provence-Alpes-Côte d'Azur, France | unlevelled | 54 |
 | 17 Dec 21:02 | WorkFlex | [Product Manager](https://www.linkedin.com/jobs/view/4501934253/) | Spain | unlevelled | 54 |
 | 17 Dec 19:02 | Frontiers | [Senior Product Manager](https://www.linkedin.com/jobs/view/4485081412/) | Madrid, Community of Madrid, Spain | senior | 70 |
@@ -49,13 +59,7 @@ Updated 18 Dec 14:15 IST. Scanned every 15 minutes across 21 countries. A leadin
 | 16 Dec 18:07 | WisdomAI | [Product Manager](https://www.linkedin.com/jobs/view/4395154145/) | Bengaluru, Karnataka, India | unlevelled | 47 |
 | 16 Dec 17:07 | Alliance Recruitment Agency | [Product Manager – Power Systems (SaaS)](https://www.linkedin.com/jobs/view/4503068758/) | Pune District, Maharashtra, India | unlevelled | 47 |
 | 16 Dec 16:22 | Toronto Pearson International Airport | [Product Manager, Data & AI (Commercial, Enterprise)](https://www.linkedin.com/jobs/view/4494738777/) | Toronto, Ontario, Canada | unlevelled | 51 |
-| 16 Dec 16:10 | Strike IT Recruitment Services | [Banking SME / Product Owner – SME & Commercial Banking](https://www.linkedin.com/jobs/view/4503068449/) | United Arab Emirates | unlevelled | 54 |
-| 16 Dec 16:10 | Sokin | [Senior Product Manager - Internal Operations Experience](https://www.linkedin.com/jobs/view/4503074123/) | Dubai, Dubai, United Arab Emirates | senior | 74 |
-| 16 Dec 15:10 | Abu Dhabi Commercial Bank | [Digital Global Product Owner](https://www.linkedin.com/jobs/view/4501153181/) | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | unlevelled | 54 |
 | 16 Dec 15:07 | Procol | [Senior Product Manager](https://www.linkedin.com/jobs/view/4501139740/) | Gurugram, Haryana, India | senior | 63 |
-| 16 Dec 13:10 | Vrinda Global | [AI Product Manager Real-Estate Development & Development Finance](https://www.linkedin.com/jobs/view/4501895330/) | Dubai, United Arab Emirates | unlevelled | 54 |
 | 16 Dec 11:07 | HighRadius | [Product Manager](https://www.linkedin.com/jobs/view/4501107997/) | Hyderabad, Telangana, India | unlevelled | 47 |
 | 16 Dec 11:07 | EdgeVerve | [Senior Product Manager](https://www.linkedin.com/jobs/view/4501865878/) | Bengaluru, Karnataka, India | senior | 63 |
 | 16 Dec 11:07 | MantriAI | [Senior Product Manager](https://www.linkedin.com/jobs/view/4503046262/) | Noida, Uttar Pradesh, India | senior | 63 |
-| 15 Dec 23:10 | Fanatics Momentum | [Principal Product Manager - Lottery](https://www.linkedin.com/jobs/view/4493989859/) | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | reach | 54 |
-| 15 Dec 21:10 | Deel | [Staff Product Manager, FinTech](https://www.linkedin.com/jobs/view/4492666362/) | United Arab Emirates | reach | 58 |
