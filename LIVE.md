@@ -1,6 +1,6 @@
 # Live LinkedIn roles (last 48 hours, newest first)
 
-Updated 18 Dec 04:50 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
+Updated 18 Dec 08:02 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
 
 ## Target companies (2)
 
@@ -9,12 +9,30 @@ Updated 18 Dec 04:50 IST. Scanned every 15 minutes across 21 countries. A leadin
 | 17 Dec 19:00 | Toast | [Senior Product Manager, Fintech Reporting](https://www.linkedin.com/jobs/view/4503493271/) | Dublin, County Dublin, Ireland | senior | 87 |
 | 17 Dec 11:00 | Genesys | [Staff Product Manager - Enterprise Workflows](https://www.linkedin.com/jobs/view/4498499443/) | Galway, County Galway, Ireland | reach | 71 |
 
-## Everyone else, every level except junior (70)
+## Everyone else, every level except junior (88)
 
 | Posted (IST) | Company | Role | Where | Level | Score |
 |---|---|---|---|---|---|
+| 18 Dec 07:02 | Rollstack | [Product Manager, Europe](https://www.linkedin.com/jobs/view/4502499977/) | Spain | unlevelled | 54 |
+| 18 Dec 04:02 | Pillar | [Product Manager, Payroll](https://www.linkedin.com/jobs/view/4502482278/) | Barcelona, Catalonia, Spain | unlevelled | 54 |
+| 18 Dec 04:02 | Pillar | [Product Manager, Tender](https://www.linkedin.com/jobs/view/4502465992/) | Barcelona, Catalonia, Spain | unlevelled | 54 |
+| 18 Dec 04:02 | Shalion | [Product Manager, Agentic Commerce](https://www.linkedin.com/jobs/view/4502473777/) | Barcelona, Catalonia, Spain | unlevelled | 58 |
+| 18 Dec 04:02 | Mavenir | [Principal Product Manager, NeoCloud AI Platform & Agentic Applications](https://www.linkedin.com/jobs/view/4503790230/) | Yvelines, Île-de-France, France | reach | 58 |
+| 18 Dec 00:02 | Louis Vuitton | [Product Manager (F/H)](https://www.linkedin.com/jobs/view/4495233088/) | Paris, Île-de-France, France | unlevelled | 54 |
+| 17 Dec 23:02 | Trading 212 | [Product Manager](https://www.linkedin.com/jobs/view/4493447902/) | Barcelona, Catalonia, Spain | unlevelled | 54 |
+| 17 Dec 23:02 | Eviden | [Product Manager - KMS (H/F)](https://www.linkedin.com/jobs/view/4502009411/) | Puteaux, Île-de-France, France | unlevelled | 54 |
+| 17 Dec 22:02 | Trading 212 | [Senior Product Manager](https://www.linkedin.com/jobs/view/4493452667/) | Barcelona, Catalonia, Spain | senior | 70 |
+| 17 Dec 22:02 | Pigment | [Senior Product Manager (DataFetch)](https://www.linkedin.com/jobs/view/4494659481/) | France | senior | 70 |
+| 17 Dec 22:02 | Didomi | [Staff Product Manager](https://www.linkedin.com/jobs/view/4503704736/) | Paris, Île-de-France, France | reach | 54 |
+| 17 Dec 21:02 | WorkFlex | [Product Manager](https://www.linkedin.com/jobs/view/4501934253/) | Spain | unlevelled | 54 |
+| 17 Dec 21:02 | Thales | [Product Manager](https://www.linkedin.com/jobs/view/4494697085/) | La Ciotat, Provence-Alpes-Côte d'Azur, France | unlevelled | 54 |
+| 17 Dec 19:02 | Frontiers | [Senior Product Manager](https://www.linkedin.com/jobs/view/4485081412/) | Madrid, Community of Madrid, Spain | senior | 70 |
+| 17 Dec 19:02 | Ipsen | [Data/AI & Platforms Product Manager](https://www.linkedin.com/jobs/view/4486375615/) | Paris, Île-de-France, France | unlevelled | 54 |
+| 17 Dec 18:02 | Sage | [Product Manager - E-Invoicing](https://www.linkedin.com/jobs/view/4503489161/) | Barcelona, Catalonia, Spain | unlevelled | 54 |
 | 17 Dec 18:00 | Workday | [Senior Technical Product Manager - Core Data Platform](https://www.linkedin.com/jobs/view/4493465248/) | Dublin, County Dublin, Ireland | senior | 70 |
 | 17 Dec 18:00 | Kraken | [Sr Product Manager - Retention](https://www.linkedin.com/jobs/view/4494975082/) | Ireland | senior | 70 |
+| 17 Dec 17:02 | Sewan Groupe | [Product Manager Cloud (F/H)](https://www.linkedin.com/jobs/view/4502366658/) | Paris, Île-de-France, France | unlevelled | 54 |
+| 17 Dec 17:02 | Aritech | [Sr. Product Manager - Intrusion Detection](https://www.linkedin.com/jobs/view/4503470521/) | Neuilly-Plaisance, Île-de-France, France | senior | 70 |
 | 17 Dec 17:00 | ICON plc | [Product Manager - Service Now](https://www.linkedin.com/jobs/view/4502355870/) | Dublin, County Dublin, Ireland | unlevelled | 58 |
 | 17 Dec 16:00 | Fin | [Staff AI Product Manager](https://www.linkedin.com/jobs/view/4461205521/) | Dublin, County Dublin, Ireland | reach | 54 |
 | 17 Dec 06:07 | Oracle | [Senior Product Manager](https://www.linkedin.com/jobs/view/4501631301/) | Bengaluru, Karnataka, India | senior | 63 |

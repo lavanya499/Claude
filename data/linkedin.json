@@ -1,13 +1,13 @@
 {
-"blocked_until": "2026-12-18T00:00Z",
+"blocked_until": "2026-12-18T03:12Z",
 "health": {
-"calls": 1,
-"cards": 0,
+"calls": 3,
+"cards": 20,
 "errors": 1,
 "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-"new": 0,
+"new": 19,
 "rate_limited": true,
-"requests": 1,
+"requests": 3,
 "window_min": 1440
 },
 "jobs": {
@@ -461,6 +461,24 @@
 "url": "https://www.linkedin.com/jobs/view/4484534322/",
 "visa": ""
 },
+"4485081412": {
+"company": "Frontiers",
+"dup": false,
+"first_seen_at": "2026-12-18T02:32Z",
+"id": "4485081412",
+"level": "senior",
+"location": "Madrid, Community of Madrid, Spain",
+"posted": "2026-12-17",
+"posted_ts": "2026-12-17T13:32Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4485081412/",
+"visa": ""
+},
 "4485334134": {
 "company": "Fundraise Up",
 "dup": false,
@@ -513,6 +531,24 @@
 "tier": 3,
 "title": "Head of Product",
 "url": "https://www.linkedin.com/jobs/view/4486179936/",
+"visa": ""
+},
+"4486375615": {
+"company": "Ipsen",
+"dup": false,
+"first_seen_at": "2026-12-18T02:32Z",
+"id": "4486375615",
+"level": "unlevelled",
+"location": "Paris, Île-de-France, France",
+"posted": "2026-12-17",
+"posted_ts": "2026-12-17T13:32Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Data/AI & Platforms Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4486375615/",
 "visa": ""
 },
 "4486408958": {
@@ -839,6 +875,42 @@
 "url": "https://www.linkedin.com/jobs/view/4493440603/",
 "visa": ""
 },
+"4493447902": {
+"company": "Trading 212",
+"dup": false,
+"first_seen_at": "2026-12-18T02:32Z",
+"id": "4493447902",
+"level": "unlevelled",
+"location": "Barcelona, Catalonia, Spain",
+"posted": "2026-12-17",
+"posted_ts": "2026-12-17T17:32Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4493447902/",
+"visa": ""
+},
+"4493452667": {
+"company": "Trading 212",
+"dup": false,
+"first_seen_at": "2026-12-18T02:32Z",
+"id": "4493452667",
+"level": "senior",
+"location": "Barcelona, Catalonia, Spain",
+"posted": "2026-12-17",
+"posted_ts": "2026-12-17T16:32Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4493452667/",
+"visa": ""
+},
 "4493465248": {
 "company": "Workday",
 "dup": false,
@@ -965,6 +1037,42 @@
 "url": "https://www.linkedin.com/jobs/view/4494619513/",
 "visa": ""
 },
+"4494659481": {
+"company": "Pigment",
+"dup": false,
+"first_seen_at": "2026-12-18T02:32Z",
+"id": "4494659481",
+"level": "senior",
+"location": "France",
+"posted": "2026-12-17",
+"posted_ts": "2026-12-17T16:32Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager (DataFetch)",
+"url": "https://www.linkedin.com/jobs/view/4494659481/",
+"visa": ""
+},
+"4494697085": {
+"company": "Thales",
+"dup": false,
+"first_seen_at": "2026-12-18T02:32Z",
+"id": "4494697085",
+"level": "unlevelled",
+"location": "La Ciotat, Provence-Alpes-Côte d'Azur, France",
+"posted": "2026-12-17",
+"posted_ts": "2026-12-17T15:32Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4494697085/",
+"visa": ""
+},
 "4494729723": {
 "company": "Purolator Inc.",
 "dup": false,
@@ -1017,6 +1125,24 @@
 "tier": 3,
 "title": "Sr Product Manager - Retention",
 "url": "https://www.linkedin.com/jobs/view/4494975082/",
+"visa": ""
+},
+"4495233088": {
+"company": "Louis Vuitton",
+"dup": false,
+"first_seen_at": "2026-12-18T02:32Z",
+"id": "4495233088",
+"level": "unlevelled",
+"location": "Paris, Île-de-France, France",
+"posted": "2026-12-17",
+"posted_ts": "2026-12-17T18:32Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager (F/H)",
+"url": "https://www.linkedin.com/jobs/view/4495233088/",
 "visa": ""
 },
 "4495233460": {
@@ -1080,7 +1206,7 @@
 "id": "4498031000",
 "level": "unlevelled",
 "location": "Paris, Île-de-France, France",
-"posted": "2026-12-11",
+"posted": "2026-12-18",
 "posted_ts": "2026-12-11T09:59Z",
 "regions": [
 "Europe"
@@ -2889,6 +3015,24 @@
 "url": "https://www.linkedin.com/jobs/view/4501930457/",
 "visa": ""
 },
+"4501934253": {
+"company": "WorkFlex",
+"dup": false,
+"first_seen_at": "2026-12-18T02:32Z",
+"id": "4501934253",
+"level": "unlevelled",
+"location": "Spain",
+"posted": "2026-12-17",
+"posted_ts": "2026-12-17T15:32Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4501934253/",
+"visa": ""
+},
 "4501934512": {
 "company": "Bright Money",
 "dup": false,
@@ -3015,6 +3159,24 @@
 "url": "https://www.linkedin.com/jobs/view/4501989306/",
 "visa": ""
 },
+"4502009411": {
+"company": "Eviden",
+"dup": false,
+"first_seen_at": "2026-12-18T02:32Z",
+"id": "4502009411",
+"level": "unlevelled",
+"location": "Puteaux, Île-de-France, France",
+"posted": "2026-12-17",
+"posted_ts": "2026-12-17T17:32Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager - KMS (H/F)",
+"url": "https://www.linkedin.com/jobs/view/4502009411/",
+"visa": ""
+},
 "4502143724": {
 "company": "CIRA",
 "dup": false,
@@ -3085,6 +3247,96 @@
 "tier": 3,
 "title": "Product Manager - Service Now",
 "url": "https://www.linkedin.com/jobs/view/4502355870/",
+"visa": ""
+},
+"4502366658": {
+"company": "Sewan Groupe",
+"dup": false,
+"first_seen_at": "2026-12-18T02:32Z",
+"id": "4502366658",
+"level": "unlevelled",
+"location": "Paris, Île-de-France, France",
+"posted": "2026-12-17",
+"posted_ts": "2026-12-17T11:32Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager Cloud (F/H)",
+"url": "https://www.linkedin.com/jobs/view/4502366658/",
+"visa": ""
+},
+"4502465992": {
+"company": "Pillar",
+"dup": false,
+"first_seen_at": "2026-12-18T02:32Z",
+"id": "4502465992",
+"level": "unlevelled",
+"location": "Barcelona, Catalonia, Spain",
+"posted": "2026-12-17",
+"posted_ts": "2026-12-17T22:32Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager, Tender",
+"url": "https://www.linkedin.com/jobs/view/4502465992/",
+"visa": ""
+},
+"4502473777": {
+"company": "Shalion",
+"dup": false,
+"first_seen_at": "2026-12-18T02:32Z",
+"id": "4502473777",
+"level": "unlevelled",
+"location": "Barcelona, Catalonia, Spain",
+"posted": "2026-12-17",
+"posted_ts": "2026-12-17T22:32Z",
+"regions": [
+"Europe"
+],
+"score": 58,
+"tier": 3,
+"title": "Product Manager, Agentic Commerce",
+"url": "https://www.linkedin.com/jobs/view/4502473777/",
+"visa": ""
+},
+"4502482278": {
+"company": "Pillar",
+"dup": false,
+"first_seen_at": "2026-12-18T02:32Z",
+"id": "4502482278",
+"level": "unlevelled",
+"location": "Barcelona, Catalonia, Spain",
+"posted": "2026-12-17",
+"posted_ts": "2026-12-17T22:32Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager, Payroll",
+"url": "https://www.linkedin.com/jobs/view/4502482278/",
+"visa": ""
+},
+"4502499977": {
+"company": "Rollstack",
+"dup": false,
+"first_seen_at": "2026-12-18T02:32Z",
+"id": "4502499977",
+"level": "unlevelled",
+"location": "Spain",
+"posted": "2026-12-18",
+"posted_ts": "2026-12-18T01:32Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager, Europe",
+"url": "https://www.linkedin.com/jobs/view/4502499977/",
 "visa": ""
 },
 "4502617818": {
@@ -3339,6 +3591,42 @@
 "url": "https://www.linkedin.com/jobs/view/4503074123/",
 "visa": ""
 },
+"4503470521": {
+"company": "Aritech",
+"dup": false,
+"first_seen_at": "2026-12-18T02:32Z",
+"id": "4503470521",
+"level": "senior",
+"location": "Neuilly-Plaisance, Île-de-France, France",
+"posted": "2026-12-17",
+"posted_ts": "2026-12-17T11:32Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Sr. Product Manager - Intrusion Detection",
+"url": "https://www.linkedin.com/jobs/view/4503470521/",
+"visa": ""
+},
+"4503489161": {
+"company": "Sage",
+"dup": false,
+"first_seen_at": "2026-12-18T02:32Z",
+"id": "4503489161",
+"level": "unlevelled",
+"location": "Barcelona, Catalonia, Spain",
+"posted": "2026-12-17",
+"posted_ts": "2026-12-17T12:32Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager - E-Invoicing",
+"url": "https://www.linkedin.com/jobs/view/4503489161/",
+"visa": ""
+},
 "4503493271": {
 "alerted": true,
 "company": "Toast",
@@ -3357,10 +3645,64 @@
 "title": "Senior Product Manager, Fintech Reporting",
 "url": "https://www.linkedin.com/jobs/view/4503493271/",
 "visa": ""
+},
+"4503704736": {
+"company": "Didomi",
+"dup": false,
+"first_seen_at": "2026-12-18T02:32Z",
+"id": "4503704736",
+"level": "reach",
+"location": "Paris, Île-de-France, France",
+"posted": "2026-12-17",
+"posted_ts": "2026-12-17T16:32Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Staff Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4503704736/",
+"visa": ""
+},
+"4503745957": {
+"company": "Amazon",
+"dup": true,
+"first_seen_at": "2026-12-18T02:32Z",
+"id": "4503745957",
+"level": "senior",
+"location": "Barcelona, Catalonia, Spain",
+"posted": "2026-12-17",
+"posted_ts": "2026-12-17T19:32Z",
+"regions": [
+"Europe"
+],
+"score": 90,
+"tier": 1,
+"title": "Sr. Product Manager - Tech, Global Payroll Product",
+"url": "https://www.linkedin.com/jobs/view/4503745957/",
+"visa": ""
+},
+"4503790230": {
+"company": "Mavenir",
+"dup": false,
+"first_seen_at": "2026-12-18T02:32Z",
+"id": "4503790230",
+"level": "reach",
+"location": "Yvelines, Île-de-France, France",
+"posted": "2026-12-17",
+"posted_ts": "2026-12-17T22:32Z",
+"regions": [
+"Europe"
+],
+"score": 58,
+"tier": 3,
+"title": "Principal Product Manager, NeoCloud AI Platform & Agentic Applications",
+"url": "https://www.linkedin.com/jobs/view/4503790230/",
+"visa": ""
 }
 },
 "last_block_ping": "2026-12-17T23:20Z",
-"last_rollup": "2026-12-17T15:30Z",
+"last_rollup": "2026-12-18T02:32Z",
 "last_scan": "2026-11-17T22:05Z",
-"updated": "2026-12-17T23:20Z"
+"updated": "2026-12-18T02:32Z"
 }
