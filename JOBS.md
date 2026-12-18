@@ -1,6 +1,6 @@
 # SPM Job Radar
 
-_Updated 2026-12-18 00:43 UTC · 394 open matches · 9 new in the last 24h · 88/98 sources healthy_
+_Updated 2026-12-18 06:42 UTC · 398 open matches · 13 new in the last 24h · 88/98 sources healthy_
 
 Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa/relocation signal (±10) + freshness (10) + required experience (±) + domain fit with your background (up to 12). ⭐ = Tier-1 big tech. Full data: [`data/jobs.json`](data/jobs.json). How to use it: [PLAYBOOK.md](PLAYBOOK.md).
 
@@ -11,14 +11,18 @@ Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa
 | 100 | ⭐ Amazon | [Sr. Product Manager, Amazon Customer Service, Customer Experience Improvements](https://www.amazon.jobs/en/jobs/10632104/sr-product-manager-amazon-customer-service-customer-experience-improvements) | Madrid, Community of Madrid, ESP |  | 2026-12-17 |
 | 98 | Toast | [Senior Product Manager, Fintech Reporting](https://careers.toasttab.com/jobs?gh_jid=8485314) | Dublin |  | 2026-12-17 |
 | 96 | ⭐ Amazon | [Sr. Product Manager - Tech, Global Payroll Product](https://www.amazon.jobs/en/jobs/10626857/sr-product-manager-tech-global-payroll-product) | Barcelona, Catalonia, ESP |  | 2026-12-17 |
+| 93 | ⭐ Amazon | [Senior Product Manager - Tech, Verification Services](https://www.amazon.jobs/en/jobs/10629187/senior-product-manager-tech-verification-services) | Bengaluru, Karnataka, IND |  | 2026-12-18 |
 | 90 | ⭐ Google | [Regional Product Lead, Media Effectiveness](https://www.google.com/about/careers/applications/jobs/results/89613364451254982-regional-product-lead-media-effectiveness) | Gurugram, Haryana, India |  | 2026-12-17 |
 | 89 | ⭐ Amazon | [Sr. Product Manager - Tech, Global Payroll Product](https://www.amazon.jobs/en/jobs/10630714/sr-product-manager-tech-global-payroll-product) | Hyderabad, Telangana, IND |  | 2026-12-17 |
 | 85 | Delivery Hero | [Sr. Product Manager ](https://jobs.smartrecruiters.com/DeliveryHero/744000167657930) | Dubai, Dubai, United Arab Emirates |  | 2026-12-17 |
+| 77 | ⭐ Zscaler | [Senior Product Manager](https://job-boards.greenhouse.io/zscaler/jobs/5122174007) | Bangalore, IND; Bangalore, IND |  | 2026-04-29 |
 | 76 | Delivery Hero | [Product Manager](https://jobs.smartrecruiters.com/DeliveryHero/744000167664609) | Dubai, Dubai, United Arab Emirates |  | 2026-12-17 |
 | 73 | Delivery Hero | [Principal Product Manager - Network & Supply Chain](https://jobs.smartrecruiters.com/DeliveryHero/744000167601773) | Berlin, , Germany |  | 2026-12-17 |
+| 73 | ⭐ GitLab | [Staff Product Manager - Continuous Deployment ](https://job-boards.greenhouse.io/gitlab/jobs/8982507002) | Bangalore, India |  | 2026-12-18 |
+| 67 | Tide | [Head of Product, Payroll](https://job-boards.greenhouse.io/tide/jobs/8237638003) | United Kingdom |  | 2026-12-18 |
 | 63 | Meesho | [Product Manager II](https://jobs.lever.co/meesho/e184b67a-5aad-4a55-b27d-9d9c1ee4f83b) | Bangalore, Karnataka |  | 2026-12-14 |
 
-## UK — 86 open
+## UK — 87 open
 
 | Score | Company | Role | Location | Visa | Posted |
 |---:|---|---|---|---|---|
@@ -83,7 +87,7 @@ Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa
 | 70 | ⭐ Stripe | [Senior Staff Product Manager, Risk](https://stripe.com/jobs/search?gh_jid=8273741) | London |  | 2026-10-12 |
 | 69 | Wise | [Principal Product Manager - Agentic Support Automation](https://jobs.smartrecruiters.com/Wise/744000165235651) | London, , United Kingdom |  | 2026-12-04 |
 
-_…and 26 more in data/jobs.json_
+_…and 27 more in data/jobs.json_
 
 ## Europe — 109 open
 
@@ -205,10 +209,11 @@ _…and 49 more in data/jobs.json_
 | 48 | Airwallex | [Staff/Senior Product Manager (0-1 Billing)](https://jobs.ashbyhq.com/airwallex/2a471f31-9cc8-4ab5-9f6c-921fc1f137d6) | SG - Singapore; Singapore |  | 2026-01-28 |
 | 42 | Visa | [Director, Product Manager AI and Innovation, Asia Pacific](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/SG---Singapore/Director--Innovation--Asia-Pacific_REF087222W-1) | SG - Singapore |  | 2026-11-27 |
 
-## India — 114 open
+## India — 117 open
 
 | Score | Company | Role | Location | Visa | Posted |
 |---:|---|---|---|---|---|
+| 93 | ⭐ Amazon | [Senior Product Manager - Tech, Verification Services](https://www.amazon.jobs/en/jobs/10629187/senior-product-manager-tech-verification-services) | Bengaluru, Karnataka, IND |  | 2026-12-18 |
 | 90 | ⭐ Google | [Regional Product Lead, Media Effectiveness](https://www.google.com/about/careers/applications/jobs/results/89613364451254982-regional-product-lead-media-effectiveness) | Gurugram, Haryana, India |  | 2026-12-17 |
 | 89 | ⭐ Amazon | [Sr. Product Manager - Tech, Global Payroll Product](https://www.amazon.jobs/en/jobs/10630714/sr-product-manager-tech-global-payroll-product) | Hyderabad, Telangana, IND |  | 2026-12-17 |
 | 88 | ⭐ Amazon | [Senior Product Manager - Technical, World Wide Operations Security Tech(WWOS Tech)](https://www.amazon.jobs/en/jobs/10626714/senior-product-manager-technical-world-wide-operations-security-tech-wwos-tech) | Bengaluru, Karnataka, IND |  | 2026-12-11 |
@@ -268,9 +273,8 @@ _…and 49 more in data/jobs.json_
 | 77 | ⭐ Amazon | [Senior Product Manager, ROW (Rest Of World- APAC, LATAM, MENA) First Mile Product](https://www.amazon.jobs/en/jobs/10621736/senior-product-manager-row-rest-of-world-apac-latam-mena-first-mile-product) | Bengaluru, Karnataka, IND |  | 2026-12-07 |
 | 77 | ⭐ Amazon | [Product Manager II, Rapid Local Fulfillment](https://www.amazon.jobs/en/jobs/10626704/product-manager-ii-rapid-local-fulfillment) | Bengaluru, Karnataka, IND |  | 2026-12-11 |
 | 77 | Mastercard | [Senior Specialist Product Manager](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Senior-Specialist-Product-Manager_R-290092) | Pune, India |  | 2026-10-08 |
-| 77 | Visa | [Sr Product Manager](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Sr-Product-Manager_REF090037W-1) | IN - Bengaluru, India |  | 2026-11-18 |
 
-_…and 54 more in data/jobs.json_
+_…and 57 more in data/jobs.json_
 
 <details><summary>Source health</summary>
 
@@ -278,13 +282,13 @@ _…and 54 more in data/jobs.json_
 |---|---|---:|---:|
 | 1Password | ok | 59 | 2 |
 | Adobe | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
-| Adyen | ok | 219 | 7 |
+| Adyen | ok | 220 | 7 |
 | Affirm | ok | 215 | 6 |
-| Agoda | ok | 309 | 8 |
-| Airbnb | ok | 179 | 0 |
-| Airwallex | ok | 530 | 6 |
-| Amazon | ok | 190 | 97 |
-| Anthropic | ok | 721 | 0 |
+| Agoda | ok | 308 | 8 |
+| Airbnb | ok | 180 | 0 |
+| Airwallex | ok | 526 | 6 |
+| Amazon | ok | 191 | 98 |
+| Anthropic | ok | 720 | 0 |
 | Apple | ok |  |  |
 | Asana | ok | 116 | 7 |
 | Atlassian | ok | 0 | 0 |
@@ -293,27 +297,27 @@ _…and 54 more in data/jobs.json_
 | Brex | ok | 274 | 0 |
 | Canva | ok | 40 | 0 |
 | Celonis | ok | 253 | 1 |
-| Cloudflare | ok | 554 | 2 |
-| Cohere | ok | 129 | 2 |
+| Cloudflare | ok | 558 | 2 |
+| Cohere | ok | 130 | 2 |
 | Cresta | ok | 58 | 1 |
-| Datadog | ok | 404 | 2 |
+| Datadog | ok | 403 | 2 |
 | Decagon | ok | 89 | 0 |
 | Deliveroo | ok | 190 | 11 |
-| Delivery Hero | ok | 590 | 8 |
+| Delivery Hero | ok | 594 | 8 |
 | Deputy | ok | 1 | 0 |
 | Doctolib | ⚠️ HTTPError: HTTP Error 404: Not Found |  |  |
 | Ebury | ok | 186 | 4 |
-| Elastic | ok | 311 | 10 |
-| ElevenLabs | ok | 91 | 0 |
-| Expedia Group | ok | 73 | 9 |
+| Elastic | ok | 309 | 10 |
+| ElevenLabs | ok | 90 | 0 |
+| Expedia Group | ok | 68 | 9 |
 | Fivetran | ok | 173 | 1 |
 | Genesys | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Geotab | ok | 54 | 7 |
 | GetYourGuide | ⚠️ HTTPError: HTTP Error 404: Not Found |  |  |
-| GitLab | ok | 233 | 2 |
+| GitLab | ok | 234 | 3 |
 | GoCardless | ok | 26 | 0 |
 | Google | ok | 52 | 13 |
-| Grab | ok | 404 | 8 |
+| Grab | ok | 403 | 8 |
 | Grafana Labs | ok | 121 | 6 |
 | Intercom | ok | 155 | 9 |
 | JetBrains | ok | 7 | 0 |
@@ -323,7 +327,7 @@ _…and 54 more in data/jobs.json_
 | LinkedIn (all companies) | ok | 0 |  |
 | Lovable | ok | 78 | 4 |
 | Mastercard | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
-| Meesho | ok | 63 | 3 |
+| Meesho | ok | 64 | 3 |
 | Mentimeter | ok | 17 | 0 |
 | Meta | ok |  |  |
 | Microsoft | ok | 77 | 9 |
@@ -331,35 +335,35 @@ _…and 54 more in data/jobs.json_
 | MongoDB | ok | 449 | 8 |
 | Monzo | ok | 63 | 1 |
 | N26 | ok | 24 | 0 |
-| Netflix | ok | 172 | 1 |
+| Netflix | ok | 167 | 1 |
 | New Relic | ok | 41 | 0 |
-| Nium | ok | 40 | 4 |
+| Nium | ok | 41 | 4 |
 | Okta | ok | 338 | 3 |
-| OpenAI | ok | 886 | 0 |
+| OpenAI | ok | 890 | 0 |
 | Oyster | ok | 17 | 1 |
 | Paddle | ok | 9 | 0 |
 | Parloa | ok | 34 | 1 |
 | PayPal | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
-| Payoneer | ok | 98 | 0 |
+| Payoneer | ok | 97 | 0 |
 | Pennylane | ok | 212 | 2 |
 | Qonto | ok | 58 | 2 |
 | Razorpay | ok | 25 | 7 |
 | Revolut | ok |  |  |
-| Rubrik | ok | 232 | 1 |
-| Salesforce | ok | 375 | 1 |
-| Scale AI | ok | 154 | 4 |
+| Rubrik | ok | 231 | 1 |
+| Salesforce | ok | 377 | 1 |
+| Scale AI | ok | 153 | 4 |
 | ServiceNow | ok | 1 | 0 |
 | Shopee | ok |  |  |
-| Sierra | ok | 197 | 6 |
+| Sierra | ok | 196 | 6 |
 | Snyk | ok | 35 | 1 |
 | Spotify | ok | 0 | 0 |
 | Stripe | ok | 742 | 17 |
 | SumUp | ok | 321 | 2 |
 | Synthesia | ok | 12 | 0 |
-| Tide | ok | 89 | 5 |
-| Toast | ok | 305 | 6 |
+| Tide | ok | 90 | 6 |
+| Toast | ok | 306 | 6 |
 | Trustpilot | ok | 42 | 0 |
-| Twilio | ok | 109 | 0 |
+| Twilio | ok | 108 | 0 |
 | Uber | ok |  |  |
 | Visa | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Wealthsimple | ok | 20 | 1 |
@@ -370,7 +374,7 @@ _…and 54 more in data/jobs.json_
 | Zego | ok | 9 | 2 |
 | Zendesk | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Zip | ok | 110 | 3 |
-| Zscaler | ok | 347 | 1 |
+| Zscaler | ok | 347 | 2 |
 | eBay | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | loveholidays | ok | 16 | 3 |
 | n8n | ok | 76 | 5 |
