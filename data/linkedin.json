@@ -1,13 +1,13 @@
 {
-"blocked_until": "2026-12-18T20:38Z",
+"blocked_until": "2026-12-19T00:01Z",
 "health": {
-"calls": 2,
-"cards": 10,
+"calls": 6,
+"cards": 40,
 "errors": 1,
 "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-"new": 10,
+"new": 23,
 "rate_limited": true,
-"requests": 2,
+"requests": 6,
 "window_min": 1440
 },
 "jobs": {
@@ -27,6 +27,42 @@
 "tier": 3,
 "title": "Product Manager F/M",
 "url": "https://www.linkedin.com/jobs/view/4229825167/",
+"visa": ""
+},
+"4336821317": {
+"company": "Scale",
+"dup": false,
+"first_seen_at": "2026-12-18T23:21Z",
+"id": "4336821317",
+"level": "unlevelled",
+"location": "Dubai, Dubai, United Arab Emirates",
+"posted": "2026-12-18",
+"posted_ts": "2026-12-18T15:21Z",
+"regions": [
+"Gulf"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager of AI Applications, Global Public Sector",
+"url": "https://www.linkedin.com/jobs/view/4336821317/",
+"visa": ""
+},
+"4363534320": {
+"company": "Scale",
+"dup": false,
+"first_seen_at": "2026-12-18T23:21Z",
+"id": "4363534320",
+"level": "unlevelled",
+"location": "Riyadh, Riyadh, Saudi Arabia",
+"posted": "2026-12-18",
+"posted_ts": "2026-12-18T14:21Z",
+"regions": [
+"Gulf"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager of AI Applications, Global Public Sector",
+"url": "https://www.linkedin.com/jobs/view/4363534320/",
 "visa": ""
 },
 "4395154145": {
@@ -119,6 +155,24 @@
 "url": "https://www.linkedin.com/jobs/view/4433889750/",
 "visa": ""
 },
+"4434187540": {
+"company": "Affirm",
+"dup": true,
+"first_seen_at": "2026-12-18T23:21Z",
+"id": "4434187540",
+"level": "senior",
+"location": "Winnipeg, Manitoba, Canada",
+"posted": "2026-12-18",
+"posted_ts": "2026-12-18T10:21Z",
+"regions": [
+"Canada"
+],
+"score": 80,
+"tier": 2,
+"title": "Senior Product Manager, Credit & Pricing",
+"url": "https://www.linkedin.com/jobs/view/4434187540/",
+"visa": ""
+},
 "4449498496": {
 "company": "Arthrex GmbH",
 "dup": false,
@@ -153,6 +207,24 @@
 "tier": 2,
 "title": "Senior Product Manager, 1: Many Merchant Growth",
 "url": "https://www.linkedin.com/jobs/view/4451102594/",
+"visa": ""
+},
+"4451108606": {
+"company": "Affirm",
+"dup": true,
+"first_seen_at": "2026-12-18T23:21Z",
+"id": "4451108606",
+"level": "senior",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-18",
+"posted_ts": "2026-12-18T10:21Z",
+"regions": [
+"Canada"
+],
+"score": 80,
+"tier": 2,
+"title": "Senior Product Manager, 1: Many Merchant Growth",
+"url": "https://www.linkedin.com/jobs/view/4451108606/",
 "visa": ""
 },
 "4458408069": {
@@ -317,6 +389,24 @@
 "url": "https://www.linkedin.com/jobs/view/4468255690/",
 "visa": ""
 },
+"4469190584": {
+"company": "Property Finder",
+"dup": false,
+"first_seen_at": "2026-12-18T23:21Z",
+"id": "4469190584",
+"level": "senior",
+"location": "Dubai, United Arab Emirates",
+"posted": "2026-12-18",
+"posted_ts": "2026-12-18T15:21Z",
+"regions": [
+"Gulf"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager - Growth",
+"url": "https://www.linkedin.com/jobs/view/4469190584/",
+"visa": ""
+},
 "4471319782": {
 "company": "Semji",
 "dup": false,
@@ -387,6 +477,24 @@
 "tier": 2,
 "title": "Staff Product Manager, Consumer Growth Loyalty",
 "url": "https://www.linkedin.com/jobs/view/4478403894/",
+"visa": ""
+},
+"4478853744": {
+"company": "Veeva Systems",
+"dup": false,
+"first_seen_at": "2026-12-18T23:21Z",
+"id": "4478853744",
+"level": "senior",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-18",
+"posted_ts": "2026-12-18T15:21Z",
+"regions": [
+"Canada"
+],
+"score": 67,
+"tier": 3,
+"title": "Senior Product Manager - PromoMats",
+"url": "https://www.linkedin.com/jobs/view/4478853744/",
 "visa": ""
 },
 "4479559110": {
@@ -531,6 +639,24 @@
 "tier": 3,
 "title": "Senior Lead - Digital Operations Retail Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4485398326/",
+"visa": ""
+},
+"4485882030": {
+"company": "Asana",
+"dup": true,
+"first_seen_at": "2026-12-18T23:21Z",
+"id": "4485882030",
+"level": "senior",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-18",
+"posted_ts": "2026-12-18T16:21Z",
+"regions": [
+"Canada"
+],
+"score": 87,
+"tier": 1,
+"title": "Lead Product Manager, APIs and MCP",
+"url": "https://www.linkedin.com/jobs/view/4485882030/",
 "visa": ""
 },
 "4486179936": {
@@ -1091,6 +1217,42 @@
 "url": "https://www.linkedin.com/jobs/view/4495043352/",
 "visa": ""
 },
+"4495044807": {
+"company": "Hopper",
+"dup": false,
+"first_seen_at": "2026-12-18T23:21Z",
+"id": "4495044807",
+"level": "unlevelled",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-18",
+"posted_ts": "2026-12-18T11:21Z",
+"regions": [
+"Canada"
+],
+"score": 51,
+"tier": 3,
+"title": "Growth Product Manager, HTS Media",
+"url": "https://www.linkedin.com/jobs/view/4495044807/",
+"visa": ""
+},
+"4495045216": {
+"company": "Kraken",
+"dup": false,
+"first_seen_at": "2026-12-18T23:21Z",
+"id": "4495045216",
+"level": "senior",
+"location": "United Arab Emirates",
+"posted": "2026-12-18",
+"posted_ts": "2026-12-18T13:21Z",
+"regions": [
+"Gulf"
+],
+"score": 70,
+"tier": 3,
+"title": "Sr Product Manager - Quantitative Growth",
+"url": "https://www.linkedin.com/jobs/view/4495045216/",
+"visa": ""
+},
 "4495233088": {
 "company": "Louis Vuitton",
 "dup": false,
@@ -1125,6 +1287,24 @@
 "tier": 2,
 "title": "Senior Product Manager, Team Management",
 "url": "https://www.linkedin.com/jobs/view/4495233460/",
+"visa": ""
+},
+"4495289493": {
+"company": "Al-Futtaim",
+"dup": false,
+"first_seen_at": "2026-12-18T23:21Z",
+"id": "4495289493",
+"level": "unlevelled",
+"location": "Saudi Arabia",
+"posted": "2026-12-18",
+"posted_ts": "2026-12-18T12:21Z",
+"regions": [
+"Gulf"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager - Maxus | Al-Futtaim Automotive | FAMCO",
+"url": "https://www.linkedin.com/jobs/view/4495289493/",
 "visa": ""
 },
 "4495307585": {
@@ -2802,6 +2982,24 @@
 "url": "https://www.linkedin.com/jobs/view/4502009411/",
 "visa": ""
 },
+"4502049247": {
+"company": "Remarcable",
+"dup": false,
+"first_seen_at": "2026-12-18T23:21Z",
+"id": "4502049247",
+"level": "unlevelled",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-17",
+"posted_ts": "2026-12-18T00:21Z",
+"regions": [
+"Canada"
+],
+"score": 51,
+"tier": 3,
+"title": "Product Manager (Store)",
+"url": "https://www.linkedin.com/jobs/view/4502049247/",
+"visa": ""
+},
 "4502057771": {
 "company": "Trust In SODA",
 "dup": false,
@@ -2820,6 +3018,24 @@
 "url": "https://www.linkedin.com/jobs/view/4502057771/",
 "visa": ""
 },
+"4502078456": {
+"company": "Q1 Technologies, Inc.",
+"dup": false,
+"first_seen_at": "2026-12-18T23:21Z",
+"id": "4502078456",
+"level": "unlevelled",
+"location": "Abu Dhabi Emirate, United Arab Emirates",
+"posted": "2026-12-18",
+"posted_ts": "2026-12-18T06:21Z",
+"regions": [
+"Gulf"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Owner – Integration Platform",
+"url": "https://www.linkedin.com/jobs/view/4502078456/",
+"visa": ""
+},
 "4502090221": {
 "company": "Ubique Systems",
 "dup": false,
@@ -2836,6 +3052,24 @@
 "tier": 3,
 "title": "Senior Technical Product Manager – Data Platform (Azure Databricks)",
 "url": "https://www.linkedin.com/jobs/view/4502090221/",
+"visa": ""
+},
+"4502097454": {
+"company": "Gateworth Group",
+"dup": false,
+"first_seen_at": "2026-12-18T23:21Z",
+"id": "4502097454",
+"level": "unlevelled",
+"location": "Dubai, United Arab Emirates",
+"posted": "2026-12-18",
+"posted_ts": "2026-12-18T08:21Z",
+"regions": [
+"Gulf"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4502097454/",
 "visa": ""
 },
 "4502143724": {
@@ -3016,6 +3250,24 @@
 "tier": 3,
 "title": "Product Manager, Europe",
 "url": "https://www.linkedin.com/jobs/view/4502499977/",
+"visa": ""
+},
+"4502501437": {
+"company": "Sav",
+"dup": false,
+"first_seen_at": "2026-12-18T23:21Z",
+"id": "4502501437",
+"level": "senior",
+"location": "Dubai, United Arab Emirates",
+"posted": "2026-12-18",
+"posted_ts": "2026-12-18T09:21Z",
+"regions": [
+"Gulf"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4502501437/",
 "visa": ""
 },
 "4502515210": {
@@ -3216,6 +3468,42 @@
 "url": "https://www.linkedin.com/jobs/view/4502777866/",
 "visa": ""
 },
+"4502926180": {
+"company": "Delivery Hero",
+"dup": true,
+"first_seen_at": "2026-12-18T23:21Z",
+"id": "4502926180",
+"level": "senior",
+"location": "Dubai, Dubai, United Arab Emirates",
+"posted": "2026-12-18",
+"posted_ts": "2026-12-18T11:21Z",
+"regions": [
+"Gulf"
+],
+"score": 87,
+"tier": 2,
+"title": "Sr. Product Manager - Payments",
+"url": "https://www.linkedin.com/jobs/view/4502926180/",
+"visa": ""
+},
+"4502933158": {
+"company": "Delivery Hero",
+"dup": true,
+"first_seen_at": "2026-12-18T23:21Z",
+"id": "4502933158",
+"level": "unlevelled",
+"location": "Dubai, Dubai, United Arab Emirates",
+"posted": "2026-12-18",
+"posted_ts": "2026-12-18T12:21Z",
+"regions": [
+"Gulf"
+],
+"score": 67,
+"tier": 2,
+"title": "Product Manager - talabat pro (Acquisition)",
+"url": "https://www.linkedin.com/jobs/view/4502933158/",
+"visa": ""
+},
 "4502934406": {
 "company": "ZEAL Network SE",
 "dup": false,
@@ -3360,6 +3648,24 @@
 "url": "https://www.linkedin.com/jobs/view/4503074123/",
 "visa": ""
 },
+"4503400102": {
+"company": "Fours (formerly Suger)",
+"dup": false,
+"first_seen_at": "2026-12-18T23:21Z",
+"id": "4503400102",
+"level": "senior",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-17",
+"posted_ts": "2026-12-18T00:21Z",
+"regions": [
+"Canada"
+],
+"score": 67,
+"tier": 3,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4503400102/",
+"visa": ""
+},
 "4503470521": {
 "company": "Aritech",
 "dup": false,
@@ -3487,6 +3793,42 @@
 "url": "https://www.linkedin.com/jobs/view/4503790230/",
 "visa": ""
 },
+"4503924744": {
+"company": "Electronic Arts (EA)",
+"dup": false,
+"first_seen_at": "2026-12-18T23:21Z",
+"id": "4503924744",
+"level": "unlevelled",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-18",
+"posted_ts": "2026-12-18T07:21Z",
+"regions": [
+"Canada"
+],
+"score": 51,
+"tier": 3,
+"title": "Product Manager - EAX",
+"url": "https://www.linkedin.com/jobs/view/4503924744/",
+"visa": ""
+},
+"4503928572": {
+"company": "Electronic Arts (EA)",
+"dup": false,
+"first_seen_at": "2026-12-18T23:21Z",
+"id": "4503928572",
+"level": "unlevelled",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-18",
+"posted_ts": "2026-12-18T07:21Z",
+"regions": [
+"Canada"
+],
+"score": 51,
+"tier": 3,
+"title": "Product Manager - EAX",
+"url": "https://www.linkedin.com/jobs/view/4503928572/",
+"visa": ""
+},
 "4503963897": {
 "company": "KMD",
 "dup": false,
@@ -3503,6 +3845,24 @@
 "tier": 3,
 "title": "Lead Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4503963897/",
+"visa": ""
+},
+"4503966032": {
+"company": "ORO24 Developments",
+"dup": false,
+"first_seen_at": "2026-12-18T23:21Z",
+"id": "4503966032",
+"level": "unlevelled",
+"location": "Dubai, Dubai, United Arab Emirates",
+"posted": "2026-12-18",
+"posted_ts": "2026-12-18T08:21Z",
+"regions": [
+"Gulf"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4503966032/",
 "visa": ""
 },
 "4503974769": {
@@ -3541,6 +3901,42 @@
 "url": "https://www.linkedin.com/jobs/view/4503983283/",
 "visa": ""
 },
+"4503989018": {
+"company": "EWOR",
+"dup": false,
+"first_seen_at": "2026-12-18T23:21Z",
+"id": "4503989018",
+"level": "stretch",
+"location": "Doha, Doha, Qatar",
+"posted": "2026-12-18",
+"posted_ts": "2026-12-18T11:21Z",
+"regions": [
+"Gulf"
+],
+"score": 48,
+"tier": 3,
+"title": "AI Research Lab Co-Founder / Head of Product (100 % remote) (m/f/d)",
+"url": "https://www.linkedin.com/jobs/view/4503989018/",
+"visa": ""
+},
+"4504102163": {
+"company": "Parfums de Marly",
+"dup": false,
+"first_seen_at": "2026-12-18T23:21Z",
+"id": "4504102163",
+"level": "unlevelled",
+"location": "Dubai, United Arab Emirates",
+"posted": "2026-12-18",
+"posted_ts": "2026-12-18T13:21Z",
+"regions": [
+"Gulf"
+],
+"score": 54,
+"tier": 3,
+"title": "E-commerce Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4504102163/",
+"visa": ""
+},
 "4504122282": {
 "company": "ROCKWOOL Group",
 "dup": false,
@@ -3557,6 +3953,24 @@
 "tier": 3,
 "title": "Product Manager, Technical Insulation",
 "url": "https://www.linkedin.com/jobs/view/4504122282/",
+"visa": ""
+},
+"4504128341": {
+"company": "NDT Global",
+"dup": false,
+"first_seen_at": "2026-12-18T23:21Z",
+"id": "4504128341",
+"level": "senior",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-18",
+"posted_ts": "2026-12-18T17:21Z",
+"regions": [
+"Canada"
+],
+"score": 67,
+"tier": 3,
+"title": "Senior Product Manager – Digital Products (Oil & Gas)",
+"url": "https://www.linkedin.com/jobs/view/4504128341/",
 "visa": ""
 },
 "4504133547": {
@@ -3578,8 +3992,8 @@
 "visa": ""
 }
 },
-"last_block_ping": "2026-12-18T15:29Z",
+"last_block_ping": "2026-12-18T23:21Z",
 "last_rollup": "2026-12-18T15:29Z",
 "last_scan": "2026-11-17T22:05Z",
-"updated": "2026-12-18T19:58Z"
+"updated": "2026-12-18T23:21Z"
 }
