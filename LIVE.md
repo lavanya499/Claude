@@ -1,6 +1,6 @@
 # Live LinkedIn roles (last 48 hours, newest first)
 
-Updated 18 Dec 20:59 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
+Updated 19 Dec 01:28 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
 
 ## Target companies (2)
 
@@ -9,17 +9,27 @@ Updated 18 Dec 20:59 IST. Scanned every 15 minutes across 21 countries. A leadin
 | 17 Dec 19:00 | Toast | [Senior Product Manager, Fintech Reporting](https://www.linkedin.com/jobs/view/4503493271/) | Dublin, County Dublin, Ireland | senior | 87 |
 | 17 Dec 11:00 | Genesys | [Staff Product Manager - Enterprise Workflows](https://www.linkedin.com/jobs/view/4498499443/) | Galway, County Galway, Ireland | reach | 71 |
 
-## Everyone else, every level except junior (50)
+## Everyone else, every level except junior (60)
 
 | Posted (IST) | Company | Role | Where | Level | Score |
 |---|---|---|---|---|---|
+| 19 Dec 00:28 | Flügger group A/S | [Product Manager - Filler, Adhesives & Wall Solutions](https://www.linkedin.com/jobs/view/4495043352/) | Rødovre, Capital Region of Denmark, Denmark | unlevelled | 54 |
+| 18 Dec 23:28 | EG | [Product Manager - Front Systems, Retail](https://www.linkedin.com/jobs/view/4502966519/) | Copenhagen, Capital Region of Denmark, Denmark | unlevelled | 54 |
+| 18 Dec 23:28 | Jyske Bank | [Product Owner til Financial Crime Prevention](https://www.linkedin.com/jobs/view/4504133547/) | Fredericia, Region of Southern Denmark, Denmark | unlevelled | 54 |
+| 18 Dec 22:28 | ROCKWOOL Group | [Product Manager, Technical Insulation](https://www.linkedin.com/jobs/view/4504122282/) | Hedehusene, Capital Region of Denmark, Denmark | unlevelled | 54 |
 | 18 Dec 20:15 | Unzer | [Senior Product Manager - POS Payments (m/f/d)](https://www.linkedin.com/jobs/view/4479559110/) | Berlin, Berlin, Germany | senior | 74 |
 | 18 Dec 20:07 | Contabo | [Senior Cloud Product Manager (all genders)(EN)](https://www.linkedin.com/jobs/view/4463276820/) | Germany | senior | 70 |
+| 18 Dec 19:28 | EY | [Talent Product Owner - Skills - Associate Director](https://www.linkedin.com/jobs/view/4459971122/) | Copenhagen, Capital Region of Denmark, Denmark | stretch | 48 |
 | 18 Dec 18:59 | ZEAL Network SE | [Senior Product Manager – Back Office (f/m/d)](https://www.linkedin.com/jobs/view/4502934406/) | Hamburg, Hamburg, Germany | senior | 70 |
 | 18 Dec 18:59 | Jobgether | [Senior Product Manager (m/w/d) - AI-First](https://www.linkedin.com/jobs/view/4502934468/) | Germany | senior | 70 |
 | 18 Dec 17:59 | Passion for People GmbH | [Senior Product Manager (m/w/d) / Strategisches Produktmanagement – Mess- & Prüftechnik](https://www.linkedin.com/jobs/view/4502937110/) | Nuremberg, Bavaria, Germany | senior | 70 |
+| 18 Dec 17:28 | KMD | [Senior Product Manager](https://www.linkedin.com/jobs/view/4503983283/) | Aalborg Municipality, North Denmark Region, Denmar | senior | 70 |
+| 18 Dec 17:28 | A.P. Moller - Maersk | [Senior Product Manager, Integrated Routing Platform - Contract to January 2028](https://www.linkedin.com/jobs/view/4503974769/) | Copenhagen, Capital Region of Denmark, Denmark | senior | 50 |
 | 18 Dec 16:59 | Mirantus Health | [Senior Product Manager - Internationalisierung (m/w/d)](https://www.linkedin.com/jobs/view/4502515210/) | Berlin Metropolitan Area | senior | 70 |
+| 18 Dec 16:28 | KMD | [Lead Product Manager](https://www.linkedin.com/jobs/view/4503963897/) | Aalborg Municipality, North Denmark Region, Denmar | senior | 70 |
+| 18 Dec 15:28 | ROCKWOOL Technical Insulation | [Global Product Manager](https://www.linkedin.com/jobs/view/4502362919/) | Hedehusene, Capital Region of Denmark, Denmark | unlevelled | 54 |
 | 18 Dec 14:59 | Arthrex GmbH | [Senior Product Manager Shoulder & Elbow EMEA (w/m/d)](https://www.linkedin.com/jobs/view/4449498496/) | Munich, Bavaria, Germany | senior | 70 |
+| 18 Dec 12:28 | Ubique Systems | [Senior Technical Product Manager – Data Platform (Azure Databricks)](https://www.linkedin.com/jobs/view/4502090221/) | Copenhagen, Capital Region of Denmark, Denmark | senior | 70 |
 | 18 Dec 10:59 | Trust In SODA | [Senior Product Manager](https://www.linkedin.com/jobs/view/4502057771/) | Berlin, Germany | senior | 70 |
 | 18 Dec 07:02 | Rollstack | [Product Manager, Europe](https://www.linkedin.com/jobs/view/4502499977/) | Spain | unlevelled | 54 |
 | 18 Dec 04:02 | Pillar | [Product Manager, Tender](https://www.linkedin.com/jobs/view/4502465992/) | Barcelona, Catalonia, Spain | unlevelled | 54 |
@@ -32,8 +42,8 @@ Updated 18 Dec 20:59 IST. Scanned every 15 minutes across 21 countries. A leadin
 | 17 Dec 22:02 | Trading 212 | [Senior Product Manager](https://www.linkedin.com/jobs/view/4493452667/) | Barcelona, Catalonia, Spain | senior | 70 |
 | 17 Dec 22:02 | Pigment | [Senior Product Manager (DataFetch)](https://www.linkedin.com/jobs/view/4494659481/) | France | senior | 70 |
 | 17 Dec 22:02 | Didomi | [Staff Product Manager](https://www.linkedin.com/jobs/view/4503704736/) | Paris, Île-de-France, France | reach | 54 |
-| 17 Dec 21:59 | EGYM Wellpass DE | [Senior Product Manager (m/f/d)](https://www.linkedin.com/jobs/view/4503732013/) | Munich, Bavaria, Germany | senior | 70 |
 | 17 Dec 21:59 | zvoove | [Senior Product Manager (m/w/d) - AI-First](https://www.linkedin.com/jobs/view/4502004586/) | Germany | senior | 70 |
+| 17 Dec 21:59 | EGYM Wellpass DE | [Senior Product Manager (m/f/d)](https://www.linkedin.com/jobs/view/4503732013/) | Munich, Bavaria, Germany | senior | 70 |
 | 17 Dec 21:02 | Thales | [Product Manager](https://www.linkedin.com/jobs/view/4494697085/) | La Ciotat, Provence-Alpes-Côte d'Azur, France | unlevelled | 54 |
 | 17 Dec 21:02 | WorkFlex | [Product Manager](https://www.linkedin.com/jobs/view/4501934253/) | Spain | unlevelled | 54 |
 | 17 Dec 19:02 | Frontiers | [Senior Product Manager](https://www.linkedin.com/jobs/view/4485081412/) | Madrid, Community of Madrid, Spain | senior | 70 |
