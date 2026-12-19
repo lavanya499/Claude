@@ -13,7 +13,7 @@
  "Adyen": {
   "matched": 5,
   "ok": true,
-  "total": 207,
+  "total": 206,
   "via": "greenhouse"
  },
  "Affirm": {
@@ -49,7 +49,7 @@
  "Anthropic": {
   "matched": 0,
   "ok": true,
-  "total": 727,
+  "total": 726,
   "via": "greenhouse"
  },
  "Apple": {
@@ -102,13 +102,13 @@
  "Cloudflare": {
   "matched": 2,
   "ok": true,
-  "total": 563,
+  "total": 561,
   "via": "greenhouse"
  },
  "Cohere": {
   "matched": 2,
   "ok": true,
-  "total": 134,
+  "total": 135,
   "via": "ashby"
  },
  "Cresta": {
@@ -167,7 +167,7 @@
  "ElevenLabs": {
   "matched": 0,
   "ok": true,
-  "total": 89,
+  "total": 87,
   "via": "ashby"
  },
  "Expedia Group": {
@@ -183,7 +183,7 @@
   "via": "greenhouse"
  },
  "Genesys": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "ok": false,
   "via": "workday"
  },
@@ -293,7 +293,7 @@
  "Microsoft": {
   "matched": 9,
   "ok": true,
-  "total": 73,
+  "total": 72,
   "via": "microsoft"
  },
  "Moneybox": {
@@ -369,7 +369,7 @@
   "via": "ashby"
  },
  "PayPal": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "ok": false,
   "via": "workday"
  },
@@ -411,7 +411,7 @@
  "Salesforce": {
   "matched": 4,
   "ok": true,
-  "total": 381,
+  "total": 379,
   "via": "workday"
  },
  "Scale AI": {
@@ -497,7 +497,7 @@
   "via": "linkedin_company"
  },
  "Visa": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "ok": false,
   "via": "workday"
  },
@@ -510,7 +510,7 @@
  "Wise": {
   "matched": 12,
   "ok": true,
-  "total": 304,
+  "total": 303,
   "via": "smartrecruiters"
  },
  "Wolt": {
@@ -537,7 +537,7 @@
   "via": "ashby"
  },
  "Zendesk": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "ok": false,
   "via": "workday"
  },
@@ -554,7 +554,7 @@
   "via": "greenhouse"
  },
  "eBay": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "ok": false,
   "via": "workday"
  },

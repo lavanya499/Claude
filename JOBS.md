@@ -1,6 +1,6 @@
 # SPM Job Radar
 
-_Updated 2026-12-19 02:16 UTC · 405 open matches · 16 new in the last 24h · 88/98 sources healthy_
+_Updated 2026-12-19 08:00 UTC · 405 open matches · 16 new in the last 24h · 88/98 sources healthy_
 
 Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa/relocation signal (±10) + freshness (10) + required experience (±) + domain fit with your background (up to 12). ⭐ = Tier-1 big tech. Full data: [`data/jobs.json`](data/jobs.json). How to use it: [PLAYBOOK.md](PLAYBOOK.md).
 
@@ -178,7 +178,7 @@ _…and 48 more in data/jobs.json_
 | 73 | Agoda | [Tax Product Leader (Bangkok-based)](https://job-boards.greenhouse.io/agoda/jobs/8046187) | Bangkok, Thailand |  | 2026-07-07 |
 | 57 | Agoda | [Principal Product Manager (Bangkok-based)](https://job-boards.greenhouse.io/agoda/jobs/4208934) | Bangkok (Central World Office) |  | 2024-06-27 |
 | 57 | Agoda | [Product Manager (Bangkok-based)](https://job-boards.greenhouse.io/agoda/jobs/8284146) | Bangkok |  | 2026-10-16 |
-| 57 | Xendit | [Product Manager - Developer Experience](https://job-boards.greenhouse.io/xendit/jobs/7992374003) | Bali, Indonesia; Bangkok, Thailand; Jakarta, Indonesia; Kual |  | 2026-09-11 |
+| 57 | Xendit | [Product Manager - Developer Experience](https://job-boards.greenhouse.io/xendit/jobs/7992374003) | Bangkok, Thailand; India; Kuala Lumpur, Malaysia; Manila, Ph |  | 2026-09-11 |
 | 51 | Agoda | [Associate Director, Product Legal (Bangkok-based, Relocation Provided)](https://job-boards.greenhouse.io/agoda/jobs/8230094) | Bangkok, Thailand |  | 2026-09-25 |
 
 ## Malaysia — 2 open
@@ -286,13 +286,13 @@ _…and 57 more in data/jobs.json_
 |---|---|---:|---:|
 | 1Password | ok | 62 | 2 |
 | Adobe | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
-| Adyen | ok | 207 | 5 |
+| Adyen | ok | 206 | 5 |
 | Affirm | ok | 219 | 6 |
 | Agoda | ok | 301 | 8 |
 | Airbnb | ok | 189 | 0 |
 | Airwallex | ok | 521 | 6 |
 | Amazon | ok | 195 | 100 |
-| Anthropic | ok | 727 | 0 |
+| Anthropic | ok | 726 | 0 |
 | Apple | ok |  |  |
 | Asana | ok | 116 | 7 |
 | Atlassian | ok | 0 | 0 |
@@ -301,8 +301,8 @@ _…and 57 more in data/jobs.json_
 | Brex | ok | 283 | 0 |
 | Canva | ok | 38 | 0 |
 | Celonis | ok | 251 | 1 |
-| Cloudflare | ok | 563 | 2 |
-| Cohere | ok | 134 | 2 |
+| Cloudflare | ok | 561 | 2 |
+| Cohere | ok | 135 | 2 |
 | Cresta | ok | 59 | 1 |
 | Datadog | ok | 392 | 2 |
 | Decagon | ok | 87 | 0 |
@@ -312,10 +312,10 @@ _…and 57 more in data/jobs.json_
 | Doctolib | ⚠️ HTTPError: HTTP Error 404: Not Found |  |  |
 | Ebury | ok | 186 | 5 |
 | Elastic | ok | 324 | 10 |
-| ElevenLabs | ok | 89 | 0 |
+| ElevenLabs | ok | 87 | 0 |
 | Expedia Group | ok | 67 | 9 |
 | Fivetran | ok | 168 | 1 |
-| Genesys | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
+| Genesys | ⚠️ JSONDecodeError: Expecting value: line 1 column 1 (char 0) |  |  |
 | Geotab | ok | 57 | 8 |
 | GetYourGuide | ⚠️ HTTPError: HTTP Error 404: Not Found |  |  |
 | GitLab | ok | 227 | 3 |
@@ -334,7 +334,7 @@ _…and 57 more in data/jobs.json_
 | Meesho | ok | 64 | 3 |
 | Mentimeter | ok | 16 | 0 |
 | Meta | ok |  |  |
-| Microsoft | ok | 73 | 9 |
+| Microsoft | ok | 72 | 9 |
 | Moneybox | ok | 14 | 1 |
 | MongoDB | ok | 455 | 9 |
 | Monzo | ok | 58 | 1 |
@@ -347,14 +347,14 @@ _…and 57 more in data/jobs.json_
 | Oyster | ok | 16 | 1 |
 | Paddle | ok | 8 | 0 |
 | Parloa | ok | 31 | 1 |
-| PayPal | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
+| PayPal | ⚠️ JSONDecodeError: Expecting value: line 1 column 1 (char 0) |  |  |
 | Payoneer | ok | 97 | 0 |
 | Pennylane | ok | 208 | 2 |
 | Qonto | ok | 58 | 2 |
 | Razorpay | ok | 25 | 7 |
 | Revolut | ok |  |  |
 | Rubrik | ok | 241 | 1 |
-| Salesforce | ok | 381 | 4 |
+| Salesforce | ok | 379 | 4 |
 | Scale AI | ok | 152 | 4 |
 | ServiceNow | ok | 1 | 0 |
 | Shopee | ok |  |  |
@@ -369,17 +369,17 @@ _…and 57 more in data/jobs.json_
 | Trustpilot | ok | 41 | 0 |
 | Twilio | ok | 103 | 0 |
 | Uber | ok |  |  |
-| Visa | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
+| Visa | ⚠️ JSONDecodeError: Expecting value: line 1 column 1 (char 0) |  |  |
 | Wealthsimple | ok | 21 | 1 |
-| Wise | ok | 304 | 12 |
+| Wise | ok | 303 | 12 |
 | Wolt | ok | 189 | 2 |
 | Xendit | ok | 17 | 4 |
 | Zalando | ok |  |  |
 | Zego | ok | 9 | 2 |
-| Zendesk | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
+| Zendesk | ⚠️ JSONDecodeError: Expecting value: line 1 column 1 (char 0) |  |  |
 | Zip | ok | 110 | 3 |
 | Zscaler | ok | 345 | 2 |
-| eBay | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
+| eBay | ⚠️ JSONDecodeError: Expecting value: line 1 column 1 (char 0) |  |  |
 | loveholidays | ok | 17 | 3 |
 | n8n | ok | 78 | 5 |
 
