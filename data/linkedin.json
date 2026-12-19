@@ -1,13 +1,13 @@
 {
-"blocked_until": "2026-12-19T14:53Z",
+"blocked_until": "2026-12-19T19:06Z",
 "health": {
-"calls": 4,
-"cards": 30,
+"calls": 6,
+"cards": 50,
 "errors": 1,
 "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-"new": 9,
+"new": 15,
 "rate_limited": true,
-"requests": 4,
+"requests": 6,
 "window_min": 1440
 },
 "jobs": {
@@ -281,6 +281,24 @@
 "url": "https://www.linkedin.com/jobs/view/4442209438/",
 "visa": ""
 },
+"4442635105": {
+"company": "GovTech Singapore",
+"dup": false,
+"first_seen_at": "2026-12-19T18:26Z",
+"id": "4442635105",
+"level": "unlevelled",
+"location": "Singapore",
+"posted": "2026-12-19",
+"posted_ts": "2026-12-19T16:27Z",
+"regions": [
+"Singapore"
+],
+"score": 51,
+"tier": 3,
+"title": "Product Manager, Excellence & Performance",
+"url": "https://www.linkedin.com/jobs/view/4442635105/",
+"visa": ""
+},
 "4449498496": {
 "company": "Arthrex GmbH",
 "dup": false,
@@ -444,6 +462,24 @@
 "url": "https://www.linkedin.com/jobs/view/4461205521/",
 "visa": ""
 },
+"4461765488": {
+"company": "Klook",
+"dup": false,
+"first_seen_at": "2026-12-19T18:26Z",
+"id": "4461765488",
+"level": "senior",
+"location": "Singapore, Singapore",
+"posted": "2026-12-19",
+"posted_ts": "2026-12-19T13:27Z",
+"regions": [
+"Singapore"
+],
+"score": 67,
+"tier": 3,
+"title": "Senior Product Manager, User Journey",
+"url": "https://www.linkedin.com/jobs/view/4461765488/",
+"visa": ""
+},
 "4462765666": {
 "company": "Voodoo",
 "dup": false,
@@ -514,6 +550,24 @@
 "tier": 3,
 "title": "Sr Product Manager EDR",
 "url": "https://www.linkedin.com/jobs/view/4466995290/",
+"visa": ""
+},
+"4469018473": {
+"company": "GovTech Singapore",
+"dup": false,
+"first_seen_at": "2026-12-19T18:26Z",
+"id": "4469018473",
+"level": "senior",
+"location": "Singapore",
+"posted": "2026-12-19",
+"posted_ts": "2026-12-19T15:27Z",
+"regions": [
+"Singapore"
+],
+"score": 67,
+"tier": 3,
+"title": "Lead / Senior Product Manager, Ministry of Sustainability and the Environment (MSE)",
+"url": "https://www.linkedin.com/jobs/view/4469018473/",
 "visa": ""
 },
 "4469190584": {
@@ -588,6 +642,24 @@
 "url": "https://www.linkedin.com/jobs/view/4471319782/",
 "visa": ""
 },
+"4471690189": {
+"company": "JPMorganChase",
+"dup": false,
+"first_seen_at": "2026-12-19T18:26Z",
+"id": "4471690189",
+"level": "stretch",
+"location": "Singapore, Singapore",
+"posted": "2026-12-19",
+"posted_ts": "2026-12-19T10:27Z",
+"regions": [
+"Singapore"
+],
+"score": 49,
+"tier": 3,
+"title": "Payments - Regional Receivables & Country Product Manager - Vice President",
+"url": "https://www.linkedin.com/jobs/view/4471690189/",
+"visa": ""
+},
 "4477033231": {
 "company": "Altana",
 "dup": false,
@@ -604,6 +676,24 @@
 "tier": 3,
 "title": "Senior Agent Product Manager, LSP (Amsterdam)",
 "url": "https://www.linkedin.com/jobs/view/4477033231/",
+"visa": ""
+},
+"4477333138": {
+"company": "UST",
+"dup": false,
+"first_seen_at": "2026-12-19T18:26Z",
+"id": "4477333138",
+"level": "senior",
+"location": "Singapore",
+"posted": "2026-12-19",
+"posted_ts": "2026-12-19T10:27Z",
+"regions": [
+"Singapore"
+],
+"score": 67,
+"tier": 3,
+"title": "Artificial Intelligence Governance Product Lead (AI Product Lead)",
+"url": "https://www.linkedin.com/jobs/view/4477333138/",
 "visa": ""
 },
 "4477860106": {
@@ -1074,6 +1164,42 @@
 "url": "https://www.linkedin.com/jobs/view/4486598606/",
 "visa": ""
 },
+"4486781030": {
+"company": "Saxo Bank",
+"dup": false,
+"first_seen_at": "2026-12-19T18:26Z",
+"id": "4486781030",
+"level": "senior",
+"location": "Copenhagen, Capital Region of Denmark, Denmark",
+"posted": "2026-12-19",
+"posted_ts": "2026-12-19T15:26Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Pension Product Manager, Danish Pensions",
+"url": "https://www.linkedin.com/jobs/view/4486781030/",
+"visa": ""
+},
+"4486922438": {
+"company": "Citi",
+"dup": false,
+"first_seen_at": "2026-12-19T18:26Z",
+"id": "4486922438",
+"level": "stretch",
+"location": "Singapore, Singapore",
+"posted": "2026-12-19",
+"posted_ts": "2026-12-19T16:27Z",
+"regions": [
+"Singapore"
+],
+"score": 49,
+"tier": 3,
+"title": "Transaction Banking - Cross Border Payments Cluster Product Manager - Asia Cluster (Vice President)",
+"url": "https://www.linkedin.com/jobs/view/4486922438/",
+"visa": ""
+},
 "4486962934": {
 "company": "Scalable Capital",
 "dup": false,
@@ -1126,6 +1252,24 @@
 "tier": 3,
 "title": "Senior Product Manager (Growth)",
 "url": "https://www.linkedin.com/jobs/view/4487504082/",
+"visa": ""
+},
+"4487596511": {
+"company": "MYOB",
+"dup": false,
+"first_seen_at": "2026-12-19T18:26Z",
+"id": "4487596511",
+"level": "stretch",
+"location": "Melbourne, Victoria, Australia",
+"posted": "2026-12-19",
+"posted_ts": "2026-12-19T13:26Z",
+"regions": [
+"Australia"
+],
+"score": 48,
+"tier": 3,
+"title": "Head of Product, Practice",
+"url": "https://www.linkedin.com/jobs/view/4487596511/",
 "visa": ""
 },
 "4490395607": {
@@ -1432,6 +1576,24 @@
 "tier": 3,
 "title": "Product Manager – Terminal Operations, Hardware & Insights",
 "url": "https://www.linkedin.com/jobs/view/4494041297/",
+"visa": ""
+},
+"4494212622": {
+"company": "n8n",
+"dup": true,
+"first_seen_at": "2026-12-19T18:26Z",
+"id": "4494212622",
+"level": "reach",
+"location": "Portugal",
+"posted": "2026-12-19",
+"posted_ts": "2026-12-19T15:26Z",
+"regions": [
+"Europe"
+],
+"score": 67,
+"tier": 2,
+"title": "Group Product Manager - AI Experience",
+"url": "https://www.linkedin.com/jobs/view/4494212622/",
 "visa": ""
 },
 "4494320767": {
@@ -1882,6 +2044,42 @@
 "tier": 3,
 "title": "Senior Product Manager - Client Activation (B2B Onboarding)",
 "url": "https://www.linkedin.com/jobs/view/4495549055/",
+"visa": ""
+},
+"4495587401": {
+"company": "StarHub",
+"dup": false,
+"first_seen_at": "2026-12-19T18:26Z",
+"id": "4495587401",
+"level": "unlevelled",
+"location": "Singapore, Singapore",
+"posted": "2026-12-19",
+"posted_ts": "2026-12-19T10:27Z",
+"regions": [
+"Singapore"
+],
+"score": 51,
+"tier": 3,
+"title": "Product Manager, Enterprise Mobile",
+"url": "https://www.linkedin.com/jobs/view/4495587401/",
+"visa": ""
+},
+"4495597315": {
+"company": "Traveloka",
+"dup": false,
+"first_seen_at": "2026-12-19T18:26Z",
+"id": "4495597315",
+"level": "senior",
+"location": "Singapore, Singapore",
+"posted": "2026-12-19",
+"posted_ts": "2026-12-19T09:27Z",
+"regions": [
+"Singapore"
+],
+"score": 67,
+"tier": 3,
+"title": "Senior Technical Product Manager, Accommodation",
+"url": "https://www.linkedin.com/jobs/view/4495597315/",
 "visa": ""
 },
 "4498499443": {
@@ -3251,6 +3449,24 @@
 "tier": 3,
 "title": "Principal Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4502579331/",
+"visa": ""
+},
+"4502582732": {
+"company": "Satair",
+"dup": false,
+"first_seen_at": "2026-12-19T18:26Z",
+"id": "4502582732",
+"level": "unlevelled",
+"location": "Copenhagen Metropolitan Area",
+"posted": "2026-12-19",
+"posted_ts": "2026-12-19T16:26Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "A220 Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4502582732/",
 "visa": ""
 },
 "4502617818": {
@@ -5003,10 +5219,64 @@
 "title": "Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4504309555/",
 "visa": ""
+},
+"4504310501": {
+"company": "ByteDance",
+"dup": false,
+"first_seen_at": "2026-12-19T18:26Z",
+"id": "4504310501",
+"level": "unlevelled",
+"location": "Singapore, Singapore",
+"posted": "2026-12-19",
+"posted_ts": "2026-12-19T04:27Z",
+"regions": [
+"Singapore"
+],
+"score": 51,
+"tier": 3,
+"title": "Consumer Financing Product Manager, ROW Markets - Global Payment - Global Payment",
+"url": "https://www.linkedin.com/jobs/view/4504310501/",
+"visa": ""
+},
+"4504335322": {
+"company": "Land Transport Authority (LTA) Singapore",
+"dup": false,
+"first_seen_at": "2026-12-19T18:26Z",
+"id": "4504335322",
+"level": "senior",
+"location": "Singapore, Singapore",
+"posted": "2026-12-19",
+"posted_ts": "2026-12-19T08:27Z",
+"regions": [
+"Singapore"
+],
+"score": 67,
+"tier": 3,
+"title": "[LTA-TRO] PRODUCT LEAD (SENSOR SYSTEMS), TRAFFIC LIGHT MGMT & SENSORS",
+"url": "https://www.linkedin.com/jobs/view/4504335322/",
+"visa": ""
+},
+"4504367577": {
+"company": "HelloFresh",
+"dup": false,
+"first_seen_at": "2026-12-19T18:26Z",
+"id": "4504367577",
+"level": "unlevelled",
+"location": "Copenhagen Municipality, Capital Region of Denmark, Denmark",
+"posted": "2026-12-19",
+"posted_ts": "2026-12-19T18:21Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager, Commercial Strategy and Campaign Management (all genders)",
+"url": "https://www.linkedin.com/jobs/view/4504367577/",
+"visa": ""
 }
 },
-"last_block_ping": "2026-12-19T08:14Z",
+"last_block_ping": "2026-12-19T18:26Z",
 "last_rollup": "2026-12-19T14:13Z",
 "last_scan": "2026-11-17T22:05Z",
-"updated": "2026-12-19T14:13Z"
+"updated": "2026-12-19T18:26Z"
 }
