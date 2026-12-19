@@ -1,13 +1,13 @@
 {
-"blocked_until": "2026-12-19T00:01Z",
+"blocked_until": "2026-12-19T03:05Z",
 "health": {
-"calls": 6,
-"cards": 40,
+"calls": 2,
+"cards": 10,
 "errors": 1,
 "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-"new": 23,
+"new": 9,
 "rate_limited": true,
-"requests": 6,
+"requests": 2,
 "window_min": 1440
 },
 "jobs": {
@@ -515,6 +515,24 @@
 "url": "https://www.linkedin.com/jobs/view/4479559110/",
 "visa": ""
 },
+"4479800927": {
+"company": "Zeller",
+"dup": false,
+"first_seen_at": "2026-12-19T02:25Z",
+"id": "4479800927",
+"level": "unlevelled",
+"location": "Melbourne, Victoria, Australia",
+"posted": "2026-12-18",
+"posted_ts": "2026-12-18T15:25Z",
+"regions": [
+"Australia"
+],
+"score": 54,
+"tier": 3,
+"title": "Mid-Level Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4479800927/",
+"visa": ""
+},
 "4479933660": {
 "company": "Buena",
 "dup": false,
@@ -731,6 +749,24 @@
 "url": "https://www.linkedin.com/jobs/view/4486426132/",
 "visa": ""
 },
+"4486585241": {
+"company": "Electro Optic Systems",
+"dup": false,
+"first_seen_at": "2026-12-19T02:25Z",
+"id": "4486585241",
+"level": "unlevelled",
+"location": "Canberra, Australian Capital Territory, Australia",
+"posted": "2026-12-18",
+"posted_ts": "2026-12-18T15:25Z",
+"regions": [
+"Australia"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4486585241/",
+"visa": ""
+},
 "4486852549": {
 "company": "Box",
 "dup": false,
@@ -819,6 +855,24 @@
 "tier": 3,
 "title": "Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4492132619/",
+"visa": ""
+},
+"4492550411": {
+"company": "Topcon Positioning Systems",
+"dup": false,
+"first_seen_at": "2026-12-19T02:25Z",
+"id": "4492550411",
+"level": "unlevelled",
+"location": "Brisbane, Queensland, Australia",
+"posted": "2026-12-18",
+"posted_ts": "2026-12-18T23:25Z",
+"regions": [
+"Australia"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager – Road Construction Technologies",
+"url": "https://www.linkedin.com/jobs/view/4492550411/",
 "visa": ""
 },
 "4492569202": {
@@ -1341,6 +1395,24 @@
 "tier": 3,
 "title": "Product Manager Plumbing Systems (m/f/d)",
 "url": "https://www.linkedin.com/jobs/view/4495316104/",
+"visa": ""
+},
+"4495549055": {
+"company": "Reap",
+"dup": false,
+"first_seen_at": "2026-12-19T02:25Z",
+"id": "4495549055",
+"level": "senior",
+"location": "Australia",
+"posted": "2026-12-18",
+"posted_ts": "2026-12-18T13:25Z",
+"regions": [
+"Australia"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager - Client Activation (B2B Onboarding)",
+"url": "https://www.linkedin.com/jobs/view/4495549055/",
 "visa": ""
 },
 "4498031000": {
@@ -3018,6 +3090,24 @@
 "url": "https://www.linkedin.com/jobs/view/4502057771/",
 "visa": ""
 },
+"4502075060": {
+"company": "Talent",
+"dup": false,
+"first_seen_at": "2026-12-19T02:25Z",
+"id": "4502075060",
+"level": "unlevelled",
+"location": "Adelaide, South Australia, Australia",
+"posted": "2026-12-18",
+"posted_ts": "2026-12-18T05:25Z",
+"regions": [
+"Australia"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Owner",
+"url": "https://www.linkedin.com/jobs/view/4502075060/",
+"visa": ""
+},
 "4502078456": {
 "company": "Q1 Technologies, Inc.",
 "dup": false,
@@ -3468,6 +3558,41 @@
 "url": "https://www.linkedin.com/jobs/view/4502777866/",
 "visa": ""
 },
+"4502922082": {
+"company": "AMP",
+"dup": false,
+"first_seen_at": "2026-12-19T02:25Z",
+"id": "4502922082",
+"level": "unlevelled",
+"location": "Sydney, New South Wales, Australia",
+"posted": "2026-12-18",
+"regions": [
+"UK",
+"Australia"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager - Managed Portfolios and Investments",
+"url": "https://www.linkedin.com/jobs/view/4502922082/",
+"visa": ""
+},
+"4502923106": {
+"company": "Novus Recruitment Solutions",
+"dup": false,
+"first_seen_at": "2026-12-19T02:25Z",
+"id": "4502923106",
+"level": "unlevelled",
+"location": "Melbourne, Victoria, Australia",
+"posted": "2026-12-18",
+"regions": [
+"Australia"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager (Product-Led Growth)",
+"url": "https://www.linkedin.com/jobs/view/4502923106/",
+"visa": ""
+},
 "4502926180": {
 "company": "Delivery Hero",
 "dup": true,
@@ -3829,6 +3954,25 @@
 "url": "https://www.linkedin.com/jobs/view/4503928572/",
 "visa": ""
 },
+"4503958046": {
+"company": "Commonwealth Bank",
+"dup": false,
+"first_seen_at": "2026-12-19T02:25Z",
+"id": "4503958046",
+"level": "senior",
+"location": "Sydney, New South Wales, Australia",
+"posted": "2026-12-18",
+"posted_ts": "2026-12-18T07:25Z",
+"regions": [
+"UK",
+"Australia"
+],
+"score": 70,
+"tier": 3,
+"title": "Product Lead - Inward Clearing",
+"url": "https://www.linkedin.com/jobs/view/4503958046/",
+"visa": ""
+},
 "4503963897": {
 "company": "KMD",
 "dup": false,
@@ -3881,6 +4025,25 @@
 "tier": 3,
 "title": "Senior Product Manager, Integrated Routing Platform - Contract to January 2028",
 "url": "https://www.linkedin.com/jobs/view/4503974769/",
+"visa": ""
+},
+"4503982560": {
+"company": "Ebury",
+"dup": true,
+"first_seen_at": "2026-12-19T02:25Z",
+"id": "4503982560",
+"level": "senior",
+"location": "Sydney, New South Wales, Australia",
+"posted": "2026-12-18",
+"posted_ts": "2026-12-18T12:25Z",
+"regions": [
+"UK",
+"Australia"
+],
+"score": 83,
+"tier": 2,
+"title": "Senior Product Manager - API",
+"url": "https://www.linkedin.com/jobs/view/4503982560/",
 "visa": ""
 },
 "4503983283": {
@@ -3993,7 +4156,7 @@
 }
 },
 "last_block_ping": "2026-12-18T23:21Z",
-"last_rollup": "2026-12-18T15:29Z",
+"last_rollup": "2026-12-19T02:25Z",
 "last_scan": "2026-11-17T22:05Z",
-"updated": "2026-12-18T23:21Z"
+"updated": "2026-12-19T02:25Z"
 }
