@@ -1,13 +1,13 @@
 {
-"blocked_until": "2026-12-20T20:15Z",
+"blocked_until": "2026-12-20T23:28Z",
 "health": {
-"calls": 4,
-"cards": 30,
+"calls": 3,
+"cards": 20,
 "errors": 1,
 "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-"new": 11,
+"new": 1,
 "rate_limited": true,
-"requests": 4,
+"requests": 3,
 "window_min": 1440
 },
 "jobs": {
@@ -3123,6 +3123,24 @@
 "tier": 3,
 "title": "Senior Product Manager - Invoicing & Partner Payouts (m/f/d) - Barcelona",
 "url": "https://www.linkedin.com/jobs/view/4496918065/",
+"visa": ""
+},
+"4498390869": {
+"company": "DB Recruitment",
+"dup": false,
+"first_seen_at": "2026-12-20T22:48Z",
+"id": "4498390869",
+"level": "unlevelled",
+"location": "Dublin, County Dublin, Ireland",
+"posted": "2026-12-20",
+"posted_ts": "2026-12-20T20:49Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "AI Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4498390869/",
 "visa": ""
 },
 "4498499443": {
@@ -6735,8 +6753,8 @@
 "visa": ""
 }
 },
-"last_block_ping": "2026-12-20T15:44Z",
+"last_block_ping": "2026-12-20T22:48Z",
 "last_rollup": "2026-12-20T15:44Z",
 "last_scan": "2026-11-17T22:05Z",
-"updated": "2026-12-20T19:35Z"
+"updated": "2026-12-20T22:48Z"
 }
