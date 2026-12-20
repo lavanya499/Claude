@@ -1,6 +1,6 @@
 # SPM Job Radar
 
-_Updated 2026-12-20 01:04 UTC · 404 open matches · 0 new in the last 24h · 88/98 sources healthy_
+_Updated 2026-12-20 06:31 UTC · 404 open matches · 0 new in the last 24h · 88/98 sources healthy_
 
 Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa/relocation signal (±10) + freshness (10) + required experience (±) + domain fit with your background (up to 12). ⭐ = Tier-1 big tech. Full data: [`data/jobs.json`](data/jobs.json). How to use it: [PLAYBOOK.md](PLAYBOOK.md).
 
@@ -204,6 +204,7 @@ _…and 48 more in data/jobs.json_
 |---:|---|---|---|---|---|
 | 93 | ⭐ Amazon | [Senior Product Manager - Tech, Verification Services](https://www.amazon.jobs/en/jobs/10629187/senior-product-manager-tech-verification-services) | Bengaluru, Karnataka, IND |  | 2026-12-18 |
 | 88 | Xendit | [Senior Product Manager - Payments Acceptance (Merchant of Record)](https://job-boards.greenhouse.io/xendit/jobs/8204621003) | Bangalore, India ; Jakarta, Indonesia; Kuala Lumpur, Malaysi |  | 2026-11-16 |
+| 86 | Expedia Group | [Senior Product manager-Payments](https://expedia.wd108.myworkdayjobs.com/en-US/search/job/India---Gurgaon/Senior-Product-manager_R-110203) | India - Gurgaon |  | 2026-12-20 |
 | 85 | ⭐ Google | [Regional Product Lead, Media Effectiveness](https://www.google.com/about/careers/applications/jobs/results/89613364451254982-regional-product-lead-media-effectiveness) | Gurugram, Haryana, India |  | 2026-12-17 |
 | 84 | ⭐ Amazon | [Senior Product Manager, Alexa Automotive, Scaling Initiatives, Amazon Smart Vehicles](https://www.amazon.jobs/en/jobs/10469361/senior-product-manager-alexa-automotive-scaling-initiatives-amazon-smart-vehicles) | Bengaluru, Karnataka, IND |  | 2026-07-08 |
 | 84 | ⭐ Amazon | [Sr.Product Manager - Tech, Trustworthy Shopping Experience - Ops](https://www.amazon.jobs/en/jobs/10624132/sr-product-manager-tech-trustworthy-shopping-experience-ops) | Bengaluru, Karnataka, IND |  | 2026-12-14 |
@@ -261,7 +262,6 @@ _…and 48 more in data/jobs.json_
 | 77 | ⭐ Google | [Senior Product Manager, Google Cloud Storage](https://www.google.com/about/careers/applications/jobs/results/131637270095504070-senior-product-manager-google-cloud-storage) | Hyderabad, Telangana, India; Bengaluru, Karnataka, India |  | 2026-12-11 |
 | 77 | Mastercard | [Senior Specialist Product Manager](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Senior-Specialist-Product-Manager_R-290092) | Pune, India |  | 2026-10-08 |
 | 77 | Toast | [Senior Product Manager, New Ventures](https://careers.toasttab.com/jobs?gh_jid=8428702) | Bengaluru |  | 2026-12-11 |
-| 77 | Visa | [Sr Product Manager](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Sr-Product-Manager_REF090037W-1) | IN - Bengaluru, India |  | 2026-11-18 |
 
 _…and 56 more in data/jobs.json_
 
@@ -273,7 +273,7 @@ _…and 56 more in data/jobs.json_
 | Adobe | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Adyen | ok | 207 | 5 |
 | Affirm | ok | 218 | 6 |
-| Agoda | ok | 299 | 8 |
+| Agoda | ok | 300 | 8 |
 | Airbnb | ok | 189 | 0 |
 | Airwallex | ok | 521 | 6 |
 | Amazon | ok | 195 | 100 |
@@ -286,7 +286,7 @@ _…and 56 more in data/jobs.json_
 | Brex | ok | 283 | 0 |
 | Canva | ok | 38 | 0 |
 | Celonis | ok | 251 | 1 |
-| Cloudflare | ok | 561 | 2 |
+| Cloudflare | ok | 560 | 2 |
 | Cohere | ok | 135 | 2 |
 | Cresta | ok | 59 | 1 |
 | Datadog | ok | 392 | 2 |
@@ -296,9 +296,9 @@ _…and 56 more in data/jobs.json_
 | Deputy | ok | 1 | 0 |
 | Doctolib | ⚠️ HTTPError: HTTP Error 404: Not Found |  |  |
 | Ebury | ok | 186 | 5 |
-| Elastic | ok | 324 | 10 |
+| Elastic | ok | 323 | 10 |
 | ElevenLabs | ok | 87 | 0 |
-| Expedia Group | ok | 65 | 9 |
+| Expedia Group | ok | 63 | 9 |
 | Fivetran | ok | 168 | 1 |
 | Genesys | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Geotab | ok | 57 | 8 |
@@ -336,7 +336,7 @@ _…and 56 more in data/jobs.json_
 | Payoneer | ok | 97 | 0 |
 | Pennylane | ok | 208 | 2 |
 | Qonto | ok | 58 | 2 |
-| Razorpay | ok | 25 | 7 |
+| Razorpay | ok | 24 | 7 |
 | Revolut | ok |  |  |
 | Rubrik | ok | 240 | 1 |
 | Salesforce | ok | 377 | 4 |
@@ -363,7 +363,7 @@ _…and 56 more in data/jobs.json_
 | Zego | ok | 9 | 2 |
 | Zendesk | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Zip | ok | 110 | 3 |
-| Zscaler | ok | 345 | 2 |
+| Zscaler | ok | 344 | 2 |
 | eBay | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | loveholidays | ok | 17 | 3 |
 | n8n | ok | 78 | 5 |
