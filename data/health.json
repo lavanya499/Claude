@@ -1,8 +1,8 @@
 {
  "1Password": {
-  "matched": 2,
+  "matched": 1,
   "ok": true,
-  "total": 62,
+  "total": 61,
   "via": "ashby"
  },
  "Adobe": {
@@ -19,23 +19,23 @@
  "Affirm": {
   "matched": 6,
   "ok": true,
-  "total": 218,
+  "total": 215,
   "via": "greenhouse"
  },
  "Agoda": {
   "matched": 8,
   "ok": true,
-  "total": 296,
+  "total": 297,
   "via": "greenhouse"
  },
  "Airbnb": {
   "matched": 0,
   "ok": true,
-  "total": 188,
+  "total": 193,
   "via": "greenhouse"
  },
  "Airwallex": {
-  "matched": 6,
+  "matched": 7,
   "ok": true,
   "total": 521,
   "via": "ashby"
@@ -43,7 +43,7 @@
  "Amazon": {
   "matched": 98,
   "ok": true,
-  "total": 193,
+  "total": 191,
   "via": "amazon"
  },
  "Anthropic": {
@@ -72,7 +72,7 @@
  "Bitpanda": {
   "matched": 3,
   "ok": true,
-  "total": 22,
+  "total": 20,
   "via": "greenhouse"
  },
  "Booking.com": {
@@ -96,19 +96,19 @@
  "Celonis": {
   "matched": 1,
   "ok": true,
-  "total": 250,
+  "total": 252,
   "via": "greenhouse"
  },
  "Cloudflare": {
   "matched": 2,
   "ok": true,
-  "total": 562,
+  "total": 558,
   "via": "greenhouse"
  },
  "Cohere": {
   "matched": 2,
   "ok": true,
-  "total": 135,
+  "total": 138,
   "via": "ashby"
  },
  "Cresta": {
@@ -120,25 +120,25 @@
  "Datadog": {
   "matched": 2,
   "ok": true,
-  "total": 396,
+  "total": 393,
   "via": "greenhouse"
  },
  "Decagon": {
   "matched": 0,
   "ok": true,
-  "total": 87,
+  "total": 86,
   "via": "ashby"
  },
  "Deliveroo": {
   "matched": 11,
   "ok": true,
-  "total": 186,
+  "total": 180,
   "via": "greenhouse"
  },
  "Delivery Hero": {
   "matched": 11,
   "ok": true,
-  "total": 591,
+  "total": 586,
   "via": "smartrecruiters"
  },
  "Deputy": {
@@ -153,33 +153,33 @@
   "via": "greenhouse"
  },
  "Ebury": {
-  "matched": 5,
+  "matched": 7,
   "ok": true,
-  "total": 187,
+  "total": 184,
   "via": "greenhouse"
  },
  "Elastic": {
   "matched": 10,
   "ok": true,
-  "total": 323,
+  "total": 320,
   "via": "greenhouse"
  },
  "ElevenLabs": {
   "matched": 0,
   "ok": true,
-  "total": 84,
+  "total": 82,
   "via": "ashby"
  },
  "Expedia Group": {
   "matched": 9,
   "ok": true,
-  "total": 54,
+  "total": 53,
   "via": "workday"
  },
  "Fivetran": {
-  "matched": 1,
+  "matched": 0,
   "ok": true,
-  "total": 166,
+  "total": 159,
   "via": "greenhouse"
  },
  "Genesys": {
@@ -190,7 +190,7 @@
  "Geotab": {
   "matched": 8,
   "ok": true,
-  "total": 57,
+  "total": 59,
   "via": "greenhouse"
  },
  "GetYourGuide": {
@@ -201,7 +201,7 @@
  "GitLab": {
   "matched": 3,
   "ok": true,
-  "total": 227,
+  "total": 230,
   "via": "greenhouse"
  },
  "GoCardless": {
@@ -225,13 +225,13 @@
  "Grafana Labs": {
   "matched": 6,
   "ok": true,
-  "total": 104,
+  "total": 105,
   "via": "greenhouse"
  },
  "Intercom": {
   "matched": 9,
   "ok": true,
-  "total": 160,
+  "total": 158,
   "via": "greenhouse"
  },
  "JetBrains": {
@@ -253,7 +253,7 @@
  "LinkedIn": {
   "matched": 0,
   "ok": true,
-  "total": 185,
+  "total": 179,
   "via": "smartrecruiters"
  },
  "LinkedIn (all companies)": {
@@ -291,9 +291,9 @@
   "via": "linkedin_company"
  },
  "Microsoft": {
-  "matched": 8,
+  "matched": 11,
   "ok": true,
-  "total": 70,
+  "total": 71,
   "via": "microsoft"
  },
  "Moneybox": {
@@ -311,13 +311,13 @@
  "Monzo": {
   "matched": 1,
   "ok": true,
-  "total": 59,
+  "total": 64,
   "via": "greenhouse"
  },
  "N26": {
   "matched": 0,
   "ok": true,
-  "total": 22,
+  "total": 21,
   "via": "greenhouse"
  },
  "Netflix": {
@@ -347,7 +347,7 @@
  "OpenAI": {
   "matched": 0,
   "ok": true,
-  "total": 907,
+  "total": 897,
   "via": "ashby"
  },
  "Oyster": {
@@ -365,7 +365,7 @@
  "Parloa": {
   "matched": 1,
   "ok": true,
-  "total": 30,
+  "total": 28,
   "via": "ashby"
  },
  "PayPal": {
@@ -376,25 +376,25 @@
  "Payoneer": {
   "matched": 0,
   "ok": true,
-  "total": 97,
+  "total": 101,
   "via": "greenhouse"
  },
  "Pennylane": {
   "matched": 2,
   "ok": true,
-  "total": 208,
+  "total": 209,
   "via": "ashby"
  },
  "Qonto": {
-  "matched": 2,
+  "matched": 3,
   "ok": true,
-  "total": 58,
+  "total": 56,
   "via": "ashby"
  },
  "Razorpay": {
-  "matched": 7,
+  "matched": 8,
   "ok": true,
-  "total": 22,
+  "total": 24,
   "via": "greenhouse"
  },
  "Revolut": {
@@ -405,19 +405,19 @@
  "Rubrik": {
   "matched": 1,
   "ok": true,
-  "total": 239,
+  "total": 238,
   "via": "greenhouse"
  },
  "Salesforce": {
-  "matched": 4,
+  "matched": 2,
   "ok": true,
-  "total": 373,
+  "total": 364,
   "via": "workday"
  },
  "Scale AI": {
   "matched": 4,
   "ok": true,
-  "total": 152,
+  "total": 151,
   "via": "greenhouse"
  },
  "ServiceNow": {
@@ -452,43 +452,43 @@
  "Stripe": {
   "matched": 17,
   "ok": true,
-  "total": 735,
+  "total": 732,
   "via": "greenhouse"
  },
  "SumUp": {
   "matched": 2,
   "ok": true,
-  "total": 325,
+  "total": 320,
   "via": "greenhouse"
  },
  "Synthesia": {
   "matched": 0,
   "ok": true,
-  "total": 11,
+  "total": 14,
   "via": "ashby"
  },
  "Tide": {
   "matched": 5,
   "ok": true,
-  "total": 88,
+  "total": 89,
   "via": "greenhouse"
  },
  "Toast": {
   "matched": 6,
   "ok": true,
-  "total": 308,
+  "total": 320,
   "via": "greenhouse"
  },
  "Trustpilot": {
   "matched": 0,
   "ok": true,
-  "total": 41,
+  "total": 40,
   "via": "greenhouse"
  },
  "Twilio": {
   "matched": 0,
   "ok": true,
-  "total": 103,
+  "total": 104,
   "via": "greenhouse"
  },
  "Uber": {
@@ -504,19 +504,19 @@
  "Wealthsimple": {
   "matched": 1,
   "ok": true,
-  "total": 21,
+  "total": 25,
   "via": "ashby"
  },
  "Wise": {
   "matched": 12,
   "ok": true,
-  "total": 297,
+  "total": 287,
   "via": "smartrecruiters"
  },
  "Wolt": {
   "matched": 2,
   "ok": true,
-  "total": 184,
+  "total": 183,
   "via": "greenhouse"
  },
  "Xendit": {
@@ -550,7 +550,7 @@
  "Zscaler": {
   "matched": 2,
   "ok": true,
-  "total": 341,
+  "total": 337,
   "via": "greenhouse"
  },
  "eBay": {
@@ -561,13 +561,13 @@
  "loveholidays": {
   "matched": 3,
   "ok": true,
-  "total": 17,
+  "total": 14,
   "via": "ashby"
  },
  "n8n": {
   "matched": 5,
   "ok": true,
-  "total": 77,
+  "total": 76,
   "via": "ashby"
  }
 }
