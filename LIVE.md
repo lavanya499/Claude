@@ -1,6 +1,6 @@
 # Live LinkedIn roles (last 48 hours, newest first)
 
-Updated 21 Dec 04:18 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
+Updated 21 Dec 07:13 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
 
 ## Target companies (2)
 
@@ -9,7 +9,7 @@ Updated 21 Dec 04:18 IST. Scanned every 15 minutes across 21 countries. A leadin
 | 19 Dec 22:03 | ⭐ Google | [Regional Product Lead, YouTube Influencer Marketing (English)](https://www.linkedin.com/jobs/view/4503367624/) | Singapore | senior | 87 |
 | 18 Dec 18:44 | Visa | [Senior Product Manager](https://www.linkedin.com/jobs/view/4503951108/) | Bengaluru, Karnataka, India | senior | 76 |
 
-## Everyone else, every level except junior (211)
+## Everyone else, every level except junior (193)
 
 | Posted (IST) | Company | Role | Where | Level | Score |
 |---|---|---|---|---|---|
@@ -131,5 +131,5 @@ Updated 21 Dec 04:18 IST. Scanned every 15 minutes across 21 countries. A leadin
 | 18 Dec 23:45 | Resmed | [Lead Product Manager - Interoperability - EMEA](https://www.linkedin.com/jobs/view/4504151005/) | Dublin, County Dublin, Ireland | senior | 70 |
 | 18 Dec 23:44 | Haystack | [Senior Product Manager](https://www.linkedin.com/jobs/view/4502959837/) | Canada | senior | 67 |
 | 18 Dec 23:43 | Fundraise Up | [Lead Product Manager, Online Donations](https://www.linkedin.com/jobs/view/4502957817/) | Portugal | senior | 70 |
-| 18 Dec 22:51 | NDT Global | [Senior Product Manager – Digital Products (Oil & Gas)](https://www.linkedin.com/jobs/view/4504128341/) | Calgary, Alberta, Canada | senior | 67 |
 | 18 Dec 22:46 | Qliro | [Product Manager - Credit & Fraud](https://www.linkedin.com/jobs/view/4437852814/) | Stockholm, Stockholm County, Sweden | unlevelled | 58 |
+| 18 Dec 22:46 | EF | [AI Product Manager](https://www.linkedin.com/jobs/view/4494320767/) | Zurich, Zurich, Switzerland | unlevelled | 54 |

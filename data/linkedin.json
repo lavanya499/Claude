@@ -1,13 +1,13 @@
 {
-"blocked_until": "2026-12-20T23:28Z",
+"blocked_until": "2026-12-21T02:23Z",
 "health": {
-"calls": 3,
-"cards": 20,
+"calls": 1,
+"cards": 0,
 "errors": 1,
 "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-"new": 1,
+"new": 0,
 "rate_limited": true,
-"requests": 3,
+"requests": 1,
 "window_min": 1440
 },
 "jobs": {
@@ -6756,5 +6756,5 @@
 "last_block_ping": "2026-12-20T22:48Z",
 "last_rollup": "2026-12-20T15:44Z",
 "last_scan": "2026-11-17T22:05Z",
-"updated": "2026-12-20T22:48Z"
+"updated": "2026-12-21T01:43Z"
 }
