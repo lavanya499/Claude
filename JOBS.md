@@ -1,6 +1,6 @@
 # SPM Job Radar
 
-_Updated 2026-12-22 01:32 UTC · 414 open matches · 19 new in the last 24h · 88/98 sources healthy_
+_Updated 2026-12-22 09:04 UTC · 417 open matches · 22 new in the last 24h · 88/98 sources healthy_
 
 Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa/relocation signal (±10) + freshness (10) + required experience (±) + domain fit with your background (up to 12). ⭐ = Tier-1 big tech. Full data: [`data/jobs.json`](data/jobs.json). How to use it: [PLAYBOOK.md](PLAYBOOK.md).
 
@@ -8,25 +8,28 @@ Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa
 
 | Score | Company | Role | Location | Visa | Posted |
 |---:|---|---|---|---|---|
-| 100 | ⭐ Elastic | [Senior Product Manager (Product Operations and Analytics) - Security Solutions](https://jobs.elastic.co/jobs?gh_jid=8507448&gh_jid=8507448) | United Kingdom |  | 2026-12-21 |
-| 100 | ⭐ Elastic | [Senior Product Manager (Product Operations and Analytics) - Security Solutions](https://jobs.elastic.co/jobs?gh_jid=8507443&gh_jid=8507443) | Portugal |  | 2026-12-21 |
-| 100 | ⭐ Elastic | [Senior Product Manager (Product Operations and Analytics) - Security Solutions](https://jobs.elastic.co/jobs?gh_jid=8507441&gh_jid=8507441) | Poland |  | 2026-12-21 |
-| 100 | ⭐ Elastic | [Senior Product Manager (Product Operations and Analytics) - Security Solutions](https://jobs.elastic.co/jobs?gh_jid=8507439&gh_jid=8507439) | Switzerland |  | 2026-12-21 |
-| 100 | ⭐ Elastic | [Senior Product Manager (Product Operations and Analytics) - Security Solutions](https://jobs.elastic.co/jobs?gh_jid=8507438&gh_jid=8507438) | Poland |  | 2026-12-21 |
-| 100 | ⭐ Elastic | [Senior Product Manager (Product Operations and Analytics) - Security Solutions](https://jobs.elastic.co/jobs?gh_jid=8507433&gh_jid=8507433) | Ireland |  | 2026-12-21 |
 | 100 | ⭐ Elastic | [Senior Product Manager (Product Operations and Analytics) - Security Solutions](https://jobs.elastic.co/jobs?gh_jid=8507430&gh_jid=8507430) | Spain |  | 2026-12-21 |
 | 100 | ⭐ Elastic | [Senior Product Manager (Product Operations and Analytics) - Security Solutions](https://jobs.elastic.co/jobs?gh_jid=8507431&gh_jid=8507431) | Greece |  | 2026-12-21 |
+| 100 | ⭐ Elastic | [Senior Product Manager (Product Operations and Analytics) - Security Solutions](https://jobs.elastic.co/jobs?gh_jid=8507433&gh_jid=8507433) | Ireland |  | 2026-12-21 |
+| 100 | ⭐ Elastic | [Senior Product Manager (Product Operations and Analytics) - Security Solutions](https://jobs.elastic.co/jobs?gh_jid=8507438&gh_jid=8507438) | Poland |  | 2026-12-21 |
+| 100 | ⭐ Elastic | [Senior Product Manager (Product Operations and Analytics) - Security Solutions](https://jobs.elastic.co/jobs?gh_jid=8507439&gh_jid=8507439) | Switzerland |  | 2026-12-21 |
+| 100 | ⭐ Elastic | [Senior Product Manager (Product Operations and Analytics) - Security Solutions](https://jobs.elastic.co/jobs?gh_jid=8507441&gh_jid=8507441) | Poland |  | 2026-12-21 |
+| 100 | ⭐ Elastic | [Senior Product Manager (Product Operations and Analytics) - Security Solutions](https://jobs.elastic.co/jobs?gh_jid=8507443&gh_jid=8507443) | Portugal |  | 2026-12-21 |
+| 100 | ⭐ Elastic | [Senior Product Manager (Product Operations and Analytics) - Security Solutions](https://jobs.elastic.co/jobs?gh_jid=8507448&gh_jid=8507448) | United Kingdom |  | 2026-12-21 |
 | 97 | ⭐ Elastic | [Senior Product Manager (Product Operations and Analytics) - Security Solutions](https://jobs.elastic.co/jobs?gh_jid=8507421&gh_jid=8507421) | Canada |  | 2026-12-21 |
 | 97 | ⭐ Google | [Regional Product Lead, YouTube](https://www.google.com/about/careers/applications/jobs/results/131563478262391494-regional-product-lead-youtube) | Sydney NSW, Australia |  | 2026-12-21 |
 | 92 | ⭐ Google | [Product Manager, Payments Risk Management](https://www.google.com/about/careers/applications/jobs/results/97298435333333702-product-manager-payments-risk-management) | Hyderabad, Telangana, India |  | 2026-12-21 |
 | 91 | ⭐ Amazon | [Sr Product Manager Technical, EU INTech - Selection Excellence Technology (SET)](https://www.amazon.jobs/en/jobs/10629804/sr-product-manager-technical-eu-intech-selection-excellence-technology-set) | Clichy, Ile-de-France, FRA |  | 2026-12-16 |
 | 89 | ⭐ Google | [Senior Product Manager, Merchant Foundations](https://www.google.com/about/careers/applications/jobs/results/88058002174550726-senior-product-manager-merchant-foundations) | Bengaluru, Karnataka, India |  | 2026-12-21 |
+| 86 | Grab | [Lead Product Manager, Physical AI](https://jobs.smartrecruiters.com/Grab/744000168461139) | Singapore, , Singapore |  | 2026-12-22 |
 | 84 | Airwallex | [Senior Product Manager, LATAM](https://jobs.ashbyhq.com/airwallex/b3d03f6d-f6ea-4d57-b2d1-d551804b6908) | UK - London; United Kingdom |  | 2026-11-02 |
 | 80 | ⭐ GitLab | [Principal Product Manager, AI Software Factory](https://job-boards.greenhouse.io/gitlab/jobs/8987314002) | Remote Ireland; Remote, United Kingdom |  | 2026-12-21 |
 | 78 | ⭐ Okta | [Staff Product Manager](https://www.okta.com/company/careers/job-listing/?gh_jid=8498051) | United Kingdom Remote |  | 2026-12-21 |
 | 73 | Ebury | [Product Manager - General Ledger](https://job-boards.eu.greenhouse.io/ebury/jobs/5086110101) | Madrid |  | 2026-12-21 |
 | 73 | Ebury | [Product Manager - Application Ledger](https://job-boards.eu.greenhouse.io/ebury/jobs/5086122101) | Madrid |  | 2026-12-21 |
 | 73 | Qonto | [Staff Product Manager - Card Acceptance](https://jobs.ashbyhq.com/qonto/9bb54cb9-9484-429c-8fd1-cf36d61e03b1) | Paris, France; Berlin, Germany; Milan, Italy; Madrid, Spain; |  | 2026-12-21 |
+| 72 | Agoda | [Technical Product Manager, LLM/ML Domain](https://job-boards.greenhouse.io/agoda/jobs/7767925) | Bangkok, Thailand |  | 2026-04-21 |
+| 72 | Razorpay | [Senior Product Manager](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4694507005) | Bengaluru |  | 2026-05-18 |
 
 ## UK — 90 open
 
@@ -99,13 +102,13 @@ _…and 30 more in data/jobs.json_
 
 | Score | Company | Role | Location | Visa | Posted |
 |---:|---|---|---|---|---|
-| 100 | ⭐ Elastic | [Senior Product Manager (Product Operations and Analytics) - Security Solutions](https://jobs.elastic.co/jobs?gh_jid=8507443&gh_jid=8507443) | Portugal |  | 2026-12-21 |
-| 100 | ⭐ Elastic | [Senior Product Manager (Product Operations and Analytics) - Security Solutions](https://jobs.elastic.co/jobs?gh_jid=8507441&gh_jid=8507441) | Poland |  | 2026-12-21 |
-| 100 | ⭐ Elastic | [Senior Product Manager (Product Operations and Analytics) - Security Solutions](https://jobs.elastic.co/jobs?gh_jid=8507439&gh_jid=8507439) | Switzerland |  | 2026-12-21 |
-| 100 | ⭐ Elastic | [Senior Product Manager (Product Operations and Analytics) - Security Solutions](https://jobs.elastic.co/jobs?gh_jid=8507438&gh_jid=8507438) | Poland |  | 2026-12-21 |
-| 100 | ⭐ Elastic | [Senior Product Manager (Product Operations and Analytics) - Security Solutions](https://jobs.elastic.co/jobs?gh_jid=8507433&gh_jid=8507433) | Ireland |  | 2026-12-21 |
 | 100 | ⭐ Elastic | [Senior Product Manager (Product Operations and Analytics) - Security Solutions](https://jobs.elastic.co/jobs?gh_jid=8507430&gh_jid=8507430) | Spain |  | 2026-12-21 |
 | 100 | ⭐ Elastic | [Senior Product Manager (Product Operations and Analytics) - Security Solutions](https://jobs.elastic.co/jobs?gh_jid=8507431&gh_jid=8507431) | Greece |  | 2026-12-21 |
+| 100 | ⭐ Elastic | [Senior Product Manager (Product Operations and Analytics) - Security Solutions](https://jobs.elastic.co/jobs?gh_jid=8507433&gh_jid=8507433) | Ireland |  | 2026-12-21 |
+| 100 | ⭐ Elastic | [Senior Product Manager (Product Operations and Analytics) - Security Solutions](https://jobs.elastic.co/jobs?gh_jid=8507438&gh_jid=8507438) | Poland |  | 2026-12-21 |
+| 100 | ⭐ Elastic | [Senior Product Manager (Product Operations and Analytics) - Security Solutions](https://jobs.elastic.co/jobs?gh_jid=8507439&gh_jid=8507439) | Switzerland |  | 2026-12-21 |
+| 100 | ⭐ Elastic | [Senior Product Manager (Product Operations and Analytics) - Security Solutions](https://jobs.elastic.co/jobs?gh_jid=8507441&gh_jid=8507441) | Poland |  | 2026-12-21 |
+| 100 | ⭐ Elastic | [Senior Product Manager (Product Operations and Analytics) - Security Solutions](https://jobs.elastic.co/jobs?gh_jid=8507443&gh_jid=8507443) | Portugal |  | 2026-12-21 |
 | 95 | ⭐ Amazon | [Sr. Product Manager, Customer Experience Improvements](https://www.amazon.jobs/en/jobs/10632104/sr-product-manager-customer-experience-improvements) | Madrid, Community of Madrid, ESP |  | 2026-12-17 |
 | 95 | ⭐ Elastic | [Senior Product Manager - Self service cloud](https://jobs.elastic.co/jobs?gh_jid=8028261&gh_jid=8028261) | Spain |  | 2026-07-01 |
 | 95 | ⭐ Elastic | [Senior Product Manager - Self service cloud](https://jobs.elastic.co/jobs?gh_jid=8041202&gh_jid=8041202) | Greece |  | 2026-07-01 |
@@ -171,7 +174,7 @@ _…and 53 more in data/jobs.json_
 | 84 | Ebury | [Senior Product Manager - API](https://job-boards.eu.greenhouse.io/ebury/jobs/5078949101) | Sydney |  | 2026-12-18 |
 | 68 | Airwallex | [Staff Product Manager, Yield](https://jobs.ashbyhq.com/airwallex/a4c847b0-1867-4154-ab61-4dfe9a1ddaec) | AU - Sydney; Australia; Remote |  | 2026-04-09 |
 
-## Thailand — 9 open
+## Thailand — 10 open
 
 | Score | Company | Role | Location | Visa | Posted |
 |---:|---|---|---|---|---|
@@ -180,6 +183,7 @@ _…and 53 more in data/jobs.json_
 | 73 | Agoda | [Senior Product Manager (Japanese Speaking, Tokyo or Bangkok based)](https://job-boards.greenhouse.io/agoda/jobs/3317368) | Japan or Bangkok (One Bangkok) |  | 2021-08-16 |
 | 73 | Agoda | [Senior Product Manager (Bangkok-based)](https://job-boards.greenhouse.io/agoda/jobs/3855570) | Bangkok |  | 2022-01-24 |
 | 73 | Agoda | [Tax Product Leader (Bangkok-based)](https://job-boards.greenhouse.io/agoda/jobs/8046187) | Bangkok, Thailand |  | 2026-07-07 |
+| 72 | Agoda | [Technical Product Manager, LLM/ML Domain](https://job-boards.greenhouse.io/agoda/jobs/7767925) | Bangkok, Thailand |  | 2026-04-21 |
 | 57 | Agoda | [Principal Product Manager (Bangkok-based)](https://job-boards.greenhouse.io/agoda/jobs/4208934) | Bangkok (Central World Office) |  | 2024-06-27 |
 | 57 | Agoda | [Product Manager (Bangkok-based)](https://job-boards.greenhouse.io/agoda/jobs/8284146) | Bangkok |  | 2026-10-16 |
 | 57 | Xendit | [Product Manager - Developer Experience](https://job-boards.greenhouse.io/xendit/jobs/7992374003) | Bangkok, Thailand; India; Kuala Lumpur, Malaysia; Manila, Ph |  | 2026-09-11 |
@@ -192,12 +196,13 @@ _…and 53 more in data/jobs.json_
 | 82 | Grab | [Lead Product Manager, Grabmart](https://jobs.smartrecruiters.com/Grab/744000163597989) | Petaling Jaya, , Malaysia |  | 2026-11-25 |
 | 55 | Grab | [Head of Product, Insurance](https://jobs.smartrecruiters.com/Grab/744000132549419) | Petaling Jaya, , Malaysia |  | 2026-06-17 |
 
-## Singapore — 20 open
+## Singapore — 21 open
 
 | Score | Company | Role | Location | Visa | Posted |
 |---:|---|---|---|---|---|
 | 88 | ⭐ Amazon | [Sr Product Manager, Technical, AWS Forward Deployed Engineering (FDE)](https://www.amazon.jobs/en/jobs/10578161/sr-product-manager-technical-aws-forward-deployed-engineering-fde) | SGP |  | 2026-10-14 |
 | 87 | ⭐ Stripe | [Product Lead, Payments ](https://stripe.com/jobs/search?gh_jid=8328114) | Singapore |  | 2026-11-17 |
+| 86 | Grab | [Lead Product Manager, Physical AI](https://jobs.smartrecruiters.com/Grab/744000168461139) | Singapore, , Singapore |  | 2026-12-22 |
 | 81 | Airwallex | [Senior Product Manager, GTPN](https://jobs.ashbyhq.com/airwallex/859e5457-e5ec-4d78-9a83-e6a0eec270bc) | SG - Singapore; Singapore |  | 2026-11-16 |
 | 81 | Airwallex | [Senior Product Manager, Business Accounts](https://jobs.ashbyhq.com/airwallex/86a491ef-8246-4547-ae8d-ee3314d7b357) | SG - Singapore; Singapore |  | 2026-11-06 |
 | 76 | Delivery Hero | [Senior Product Manager, Checkout & Post-Order Experience](https://jobs.smartrecruiters.com/DeliveryHero/744000157739219) | Singapore, , Singapore |  | 2026-10-26 |
@@ -217,7 +222,7 @@ _…and 53 more in data/jobs.json_
 | 48 | Airwallex | [Staff/Senior Product Manager (0-1 Billing)](https://jobs.ashbyhq.com/airwallex/2a471f31-9cc8-4ab5-9f6c-921fc1f137d6) | SG - Singapore; Singapore |  | 2026-01-28 |
 | 42 | Visa | [Director, Product Manager AI and Innovation, Asia Pacific](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/SG---Singapore/Director--Innovation--Asia-Pacific_REF087222W-1) | SG - Singapore |  | 2026-11-27 |
 
-## India — 119 open
+## India — 120 open
 
 | Score | Company | Role | Location | Visa | Posted |
 |---:|---|---|---|---|---|
@@ -282,7 +287,7 @@ _…and 53 more in data/jobs.json_
 | 77 | ⭐ Google | [Senior Product Manager, Google Cloud Storage](https://www.google.com/about/careers/applications/jobs/results/131637270095504070-senior-product-manager-google-cloud-storage) | Hyderabad, Telangana, India; Bengaluru, Karnataka, India |  | 2026-12-11 |
 | 77 | Mastercard | [Senior Specialist Product Manager](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Senior-Specialist-Product-Manager_R-290092) | Pune, India |  | 2026-10-08 |
 
-_…and 59 more in data/jobs.json_
+_…and 60 more in data/jobs.json_
 
 <details><summary>Source health</summary>
 
@@ -292,97 +297,97 @@ _…and 59 more in data/jobs.json_
 | Adobe | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Adyen | ok | 201 | 2 |
 | Affirm | ok | 212 | 6 |
-| Agoda | ok | 297 | 8 |
-| Airbnb | ok | 196 | 0 |
-| Airwallex | ok | 522 | 7 |
-| Amazon | ok | 189 | 97 |
-| Anthropic | ok | 730 | 0 |
+| Agoda | ok | 292 | 9 |
+| Airbnb | ok | 195 | 0 |
+| Airwallex | ok | 520 | 7 |
+| Amazon | ok | 187 | 94 |
+| Anthropic | ok | 732 | 0 |
 | Apple | ok |  |  |
-| Asana | ok | 116 | 7 |
+| Asana | ok | 115 | 7 |
 | Atlassian | ok | 0 | 0 |
 | Bitpanda | ok | 20 | 3 |
 | Booking.com | ⚠️ URLError: <urlopen error [Errno -2] Name or service not known> (LinkedIn fallback queued) |  |  |
 | Brex | ok | 283 | 0 |
 | Canva | ok | 38 | 0 |
-| Celonis | ok | 252 | 1 |
+| Celonis | ok | 250 | 1 |
 | Cloudflare | ok | 558 | 2 |
 | Cohere | ok | 139 | 2 |
 | Cresta | ok | 58 | 1 |
 | Datadog | ok | 395 | 2 |
 | Decagon | ok | 86 | 0 |
 | Deliveroo | ok | 181 | 11 |
-| Delivery Hero | ok | 586 | 11 |
+| Delivery Hero | ok | 579 | 11 |
 | Deputy | ok | 1 | 0 |
 | Doctolib | ⚠️ HTTPError: HTTP Error 404: Not Found |  |  |
 | Ebury | ok | 184 | 7 |
 | Elastic | ok | 329 | 19 |
 | ElevenLabs | ok | 79 | 0 |
-| Expedia Group | ok | 51 | 9 |
+| Expedia Group | ok | 52 | 9 |
 | Fivetran | ok | 168 | 0 |
 | Genesys | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Geotab | ok | 59 | 8 |
 | GetYourGuide | ⚠️ HTTPError: HTTP Error 404: Not Found |  |  |
 | GitLab | ok | 230 | 4 |
 | GoCardless | ok | 28 | 0 |
-| Google | ok | 52 | 15 |
-| Grab | ok | 399 | 8 |
+| Google | ok | 51 | 15 |
+| Grab | ok | 402 | 9 |
 | Grafana Labs | ok | 104 | 6 |
 | Intercom | ok | 158 | 9 |
 | JetBrains | ok | 7 | 0 |
 | Klarna | ok |  |  |
 | LINE MAN Wongnai | ok |  |  |
-| LinkedIn | ok | 177 | 0 |
+| LinkedIn | ok | 175 | 0 |
 | LinkedIn (all companies) | ok | 0 |  |
 | Lovable | ok | 78 | 4 |
 | Mastercard | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
-| Meesho | ok | 63 | 3 |
+| Meesho | ok | 62 | 3 |
 | Mentimeter | ok | 16 | 0 |
 | Meta | ok |  |  |
 | Microsoft | ok | 70 | 11 |
 | Moneybox | ok | 14 | 1 |
-| MongoDB | ok | 448 | 9 |
+| MongoDB | ok | 449 | 9 |
 | Monzo | ok | 64 | 1 |
 | N26 | ok | 21 | 0 |
-| Netflix | ok | 171 | 1 |
+| Netflix | ok | 172 | 1 |
 | New Relic | ok | 40 | 0 |
 | Nium | ok | 39 | 4 |
-| Okta | ok | 338 | 4 |
-| OpenAI | ok | 895 | 0 |
+| Okta | ok | 336 | 4 |
+| OpenAI | ok | 893 | 0 |
 | Oyster | ok | 15 | 1 |
 | Paddle | ok | 8 | 0 |
 | Parloa | ok | 28 | 1 |
 | PayPal | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
-| Payoneer | ok | 101 | 0 |
+| Payoneer | ok | 102 | 0 |
 | Pennylane | ok | 209 | 2 |
-| Qonto | ok | 56 | 3 |
-| Razorpay | ok | 24 | 8 |
+| Qonto | ok | 57 | 3 |
+| Razorpay | ok | 26 | 9 |
 | Revolut | ok |  |  |
-| Rubrik | ok | 239 | 1 |
-| Salesforce | ok | 348 | 2 |
+| Rubrik | ok | 238 | 1 |
+| Salesforce | ok | 347 | 2 |
 | Scale AI | ok | 150 | 4 |
 | ServiceNow | ok | 1 | 0 |
 | Shopee | ok |  |  |
 | Sierra | ok | 191 | 6 |
 | Snyk | ok | 37 | 1 |
 | Spotify | ok | 0 | 0 |
-| Stripe | ok | 732 | 17 |
+| Stripe | ok | 731 | 17 |
 | SumUp | ok | 316 | 2 |
 | Synthesia | ok | 14 | 0 |
-| Tide | ok | 89 | 5 |
-| Toast | ok | 322 | 6 |
+| Tide | ok | 90 | 5 |
+| Toast | ok | 323 | 6 |
 | Trustpilot | ok | 40 | 0 |
-| Twilio | ok | 108 | 0 |
+| Twilio | ok | 107 | 0 |
 | Uber | ok |  |  |
 | Visa | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Wealthsimple | ok | 25 | 1 |
 | Wise | ok | 287 | 12 |
 | Wolt | ok | 183 | 2 |
-| Xendit | ok | 17 | 4 |
+| Xendit | ok | 16 | 4 |
 | Zalando | ok |  |  |
 | Zego | ok | 9 | 2 |
 | Zendesk | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Zip | ok | 110 | 3 |
-| Zscaler | ok | 338 | 2 |
+| Zscaler | ok | 336 | 2 |
 | eBay | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | loveholidays | ok | 14 | 3 |
 | n8n | ok | 76 | 5 |
