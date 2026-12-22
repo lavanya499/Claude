@@ -1,33 +1,35 @@
 # Live LinkedIn roles (last 48 hours, newest first)
 
-Updated 22 Dec 05:13 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
+Updated 22 Dec 09:46 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
 
-## Target companies (0)
-
-| Posted (IST) | Company | Role | Where | Level | Score |
-|---|---|---|---|---|---|
-
-## Everyone else, every level except junior (184)
+## Target companies (1)
 
 | Posted (IST) | Company | Role | Where | Level | Score |
 |---|---|---|---|---|---|
+| 22 Dec 09:33 | ⭐ Apple | [Senior Product Manager](https://www.linkedin.com/jobs/view/4504407605/) | Singapore, Singapore | senior | 87 |
+
+## Everyone else, every level except junior (185)
+
+| Posted (IST) | Company | Role | Where | Level | Score |
+|---|---|---|---|---|---|
+| 22 Dec 07:46 | ST Engineering | [Product Manager - DSC/EZ](https://www.linkedin.com/jobs/view/4496609617/) | Singapore, Singapore | unlevelled | 51 |
 | 22 Dec 04:20 | Hello Watt | [Product Manager (H/F)](https://www.linkedin.com/jobs/view/4504094071/) | Paris, Île-de-France, France | unlevelled | 54 |
 | 22 Dec 04:13 | ADM | [Global Product Manager Mycotoxin Risk Management & Gut Health](https://www.linkedin.com/jobs/view/4484223228/) | Rolle, Vaud, Switzerland | unlevelled | 54 |
 | 22 Dec 04:13 | Sendify | [Product Manager](https://www.linkedin.com/jobs/view/4504069854/) | Gothenburg, Västra Götaland County, Sweden | unlevelled | 54 |
-| 22 Dec 03:13 | Cederia | [Product Manager](https://www.linkedin.com/jobs/view/4504878905/) | Amsterdam Area | unlevelled | 54 |
 | 22 Dec 03:13 | Quantum Systems | [Product Manager - Edge AI & Swarming (m/f/d)](https://www.linkedin.com/jobs/view/4504062763/) | Greater Munich Metropolitan Area | unlevelled | 54 |
+| 22 Dec 03:13 | Cederia | [Product Manager](https://www.linkedin.com/jobs/view/4504878905/) | Amsterdam Area | unlevelled | 54 |
 | 22 Dec 01:13 | MyDigitalWork | [Staff Product Manager – Firefox Enterprise](https://www.linkedin.com/jobs/view/4504880407/) | Netherlands | reach | 54 |
-| 22 Dec 00:13 | Mozilla | [Staff Product Manager – Firefox Enterprise](https://www.linkedin.com/jobs/view/4504066178/) | Netherlands | reach | 54 |
-| 22 Dec 00:13 | Mozilla | [Staff Product Manager – Firefox Enterprise](https://www.linkedin.com/jobs/view/4504062289/) | Germany | reach | 54 |
-| 22 Dec 00:13 | MATISA Matériel Industriel S.A. | [Product Manager](https://www.linkedin.com/jobs/view/4504846312/) | Crissier, Vaud, Switzerland | unlevelled | 54 |
+| 22 Dec 00:13 | Telia | [AI Platform Product Lead](https://www.linkedin.com/jobs/view/4488840803/) | Solna, Stockholm County, Sweden | senior | 70 |
+| 22 Dec 00:13 | Mozilla | [Staff Product Manager – Firefox Enterprise](https://www.linkedin.com/jobs/view/4499027533/) | Paris, Île-de-France, France | reach | 54 |
 | 22 Dec 00:13 | Sonar | [Senior Staff Product Manager - AI Agents](https://www.linkedin.com/jobs/view/4502216834/) | Geneva, Geneva, Switzerland | reach | 58 |
 | 22 Dec 00:13 | Mozilla | [Staff Product Manager – Firefox Enterprise](https://www.linkedin.com/jobs/view/4504060400/) | Sweden | reach | 54 |
-| 22 Dec 00:13 | Telia | [AI Platform Product Lead](https://www.linkedin.com/jobs/view/4488840803/) | Solna, Stockholm County, Sweden | senior | 70 |
 | 22 Dec 00:13 | Mozilla | [Staff Product Manager – Firefox Enterprise](https://www.linkedin.com/jobs/view/4504060409/) | Spain | reach | 54 |
-| 22 Dec 00:13 | Mozilla | [Staff Product Manager – Firefox Enterprise](https://www.linkedin.com/jobs/view/4499027533/) | Paris, Île-de-France, France | reach | 54 |
 | 22 Dec 00:13 | La Fourche | [Product Manager](https://www.linkedin.com/jobs/view/4504061318/) | Paris, Île-de-France, France | unlevelled | 54 |
-| 21 Dec 23:13 | SmartEdge, Lda | [Lead Product Owner](https://www.linkedin.com/jobs/view/4504047594/) | Eindhoven, North Brabant, Netherlands | senior | 70 |
+| 22 Dec 00:13 | Mozilla | [Staff Product Manager – Firefox Enterprise](https://www.linkedin.com/jobs/view/4504062289/) | Germany | reach | 54 |
+| 22 Dec 00:13 | Mozilla | [Staff Product Manager – Firefox Enterprise](https://www.linkedin.com/jobs/view/4504066178/) | Netherlands | reach | 54 |
+| 22 Dec 00:13 | MATISA Matériel Industriel S.A. | [Product Manager](https://www.linkedin.com/jobs/view/4504846312/) | Crissier, Vaud, Switzerland | unlevelled | 54 |
 | 21 Dec 23:13 | Wemolo | [Senior Product Manager (all genders) - Core Parking Platform](https://www.linkedin.com/jobs/view/4503104659/) | Munich, Bavaria, Germany | senior | 70 |
+| 21 Dec 23:13 | SmartEdge, Lda | [Lead Product Owner](https://www.linkedin.com/jobs/view/4504047594/) | Eindhoven, North Brabant, Netherlands | senior | 70 |
 | 21 Dec 23:13 | Hamilton Medical | [Product Manager 80 - 100 % (f/m/d)](https://www.linkedin.com/jobs/view/4504048361/) | Bonaduz, Graubünden, Switzerland | unlevelled | 54 |
 | ~21 Dec 22:54 | BizAway | [Lead Product Manager - Travel Tech](https://www.linkedin.com/jobs/view/4452393629/) | Barcelona, Catalonia, Spain | senior | 70 |
 | 21 Dec 22:48 | DSV - Global Transport and Logistics | [IT Senior Product Owner](https://www.linkedin.com/jobs/view/4504038799/) | Hedehusene, Capital Region of Denmark, Denmark | senior | 70 |
@@ -35,10 +37,10 @@ Updated 22 Dec 05:13 IST. Scanned every 15 minutes across 21 countries. A leadin
 | 21 Dec 22:41 | Hacksaw Studios | [Product Owner – Game development](https://www.linkedin.com/jobs/view/4497463348/) | Stockholm, Stockholm County, Sweden | unlevelled | 54 |
 | 21 Dec 22:24 | Quartex | [Product Lead](https://www.linkedin.com/jobs/view/4496320443/) | Perth, Western Australia, Australia | senior | 70 |
 | 21 Dec 22:23 | Telia | [Product Manager – LAN & SD-WAN](https://www.linkedin.com/jobs/view/4504830396/) | Gothenburg, Västra Götaland County, Sweden | unlevelled | 54 |
-| 21 Dec 22:13 | STX Group | [Product Manager - Trading](https://www.linkedin.com/jobs/view/4504826439/) | Amsterdam, North Holland, Netherlands | unlevelled | 54 |
-| 21 Dec 22:13 | enmacc | [Senior Product Manager- Energy Trading (m/f/d)](https://www.linkedin.com/jobs/view/4504834102/) | Munich, Bavaria, Germany | senior | 70 |
 | 21 Dec 22:13 | EAO | [Senior Product Manager. w/m/d. 100%.](https://www.linkedin.com/jobs/view/4503101677/) | Olten, Solothurn, Switzerland | senior | 70 |
 | 21 Dec 22:13 | Swiss Post | [Product Owner Digital Building](https://www.linkedin.com/jobs/view/4504024100/) | Bern, Berne, Switzerland | unlevelled | 54 |
+| 21 Dec 22:13 | STX Group | [Product Manager - Trading](https://www.linkedin.com/jobs/view/4504826439/) | Amsterdam, North Holland, Netherlands | unlevelled | 54 |
+| 21 Dec 22:13 | enmacc | [Senior Product Manager- Energy Trading (m/f/d)](https://www.linkedin.com/jobs/view/4504834102/) | Munich, Bavaria, Germany | senior | 70 |
 | 21 Dec 22:10 | ABB | [Global Product Manager- Advisory Services](https://www.linkedin.com/jobs/view/4504828417/) | Poland | unlevelled | 58 |
 | 21 Dec 21:58 | Metrea | [Product Manager - Game Engine SDK](https://www.linkedin.com/jobs/view/4504830180/) | Stockholm, Stockholm County, Sweden | unlevelled | 54 |
 | 21 Dec 21:57 | Sweco | [Strategisk stærk Senior Product Manager til vores digitale løsninger inden for affaldshåndtering](https://www.linkedin.com/jobs/view/4504809972/) | Copenhagen Municipality, Capital Region of Denmark | senior | 70 |
@@ -75,8 +77,8 @@ Updated 22 Dec 05:13 IST. Scanned every 15 minutes across 21 countries. A leadin
 | 21 Dec 17:55 | Danske Bank | [Product Owner in Regulatory Reporting Systems, Markets Post-trade Technology Tribe](https://www.linkedin.com/jobs/view/4499855755/) | Copenhagen, Capital Region of Denmark, Denmark | unlevelled | 54 |
 | 21 Dec 17:55 | Interacoustics A/S | [Clinical Product Manager](https://www.linkedin.com/jobs/view/4503672659/) | Middelfart, Region of Southern Denmark, Denmark | unlevelled | 54 |
 | 21 Dec 17:55 | Theodo | [Product Manager Senior - CDI Paris - Theodo Extend](https://www.linkedin.com/jobs/view/4504596443/) | Greater Paris Metropolitan Region | senior | 70 |
-| 21 Dec 17:13 | Quooker | [Commercial Product Manager](https://www.linkedin.com/jobs/view/4499405992/) | Ridderkerk, South Holland, Netherlands | unlevelled | 54 |
 | 21 Dec 17:13 | plancraft | [Senior AI Product Manager (f/m/d)](https://www.linkedin.com/jobs/view/4472071957/) | Greater Hamburg Area | senior | 70 |
+| 21 Dec 17:13 | Quooker | [Commercial Product Manager](https://www.linkedin.com/jobs/view/4499405992/) | Ridderkerk, South Holland, Netherlands | unlevelled | 54 |
 | 21 Dec 17:13 | Sandoz | [Product Manager Oncology](https://www.linkedin.com/jobs/view/4504588393/) | Rotkreuz, Zug, Switzerland | unlevelled | 54 |
 | 21 Dec 16:55 | Sii Poland | [Senior Technical Product Owner](https://www.linkedin.com/jobs/view/4502866847/) | Bydgoszcz, Kujawsko-pomorskie, Poland | senior | 70 |
 | 21 Dec 16:55 | Sii Poland | [Senior Technical Product Owner](https://www.linkedin.com/jobs/view/4502872450/) | Toruń, Kujawsko-pomorskie, Poland | senior | 70 |
@@ -85,15 +87,15 @@ Updated 22 Dec 05:13 IST. Scanned every 15 minutes across 21 countries. A leadin
 | 21 Dec 16:55 | OKX | [(Senior) Product Manager, Wallet as a Service (WaaS) - Enterprise Wallet](https://www.linkedin.com/jobs/view/4503679073/) | Singapore, Singapore | senior | 71 |
 | 21 Dec 16:55 | SIBS | [Treasury Product Owner](https://www.linkedin.com/jobs/view/4504584421/) | Alfragide, Lisbon, Portugal | unlevelled | 54 |
 | 21 Dec 16:55 | Energy Aspects | [Product Manager](https://www.linkedin.com/jobs/view/4504590426/) | Paris, Île-de-France, France | unlevelled | 54 |
-| 21 Dec 16:13 | bol | [Senior Product Manager - Attract & Engage](https://www.linkedin.com/jobs/view/4504583212/) | Utrecht, Utrecht, Netherlands | senior | 70 |
-| 21 Dec 16:13 | bol | [Senior Product Manager - Pricing](https://www.linkedin.com/jobs/view/4504579382/) | Utrecht, Utrecht, Netherlands | senior | 70 |
 | 21 Dec 16:13 | Kanton Luzern | [Strategic IT Product Manager (a) BKD](https://www.linkedin.com/jobs/view/4504575699/) | Emmenbrücke, Lucerne, Switzerland | unlevelled | 54 |
+| 21 Dec 16:13 | bol | [Senior Product Manager - Pricing](https://www.linkedin.com/jobs/view/4504579382/) | Utrecht, Utrecht, Netherlands | senior | 70 |
+| 21 Dec 16:13 | bol | [Senior Product Manager - Attract & Engage](https://www.linkedin.com/jobs/view/4504583212/) | Utrecht, Utrecht, Netherlands | senior | 70 |
 | 21 Dec 15:55 | Wivoo, a Wavestone Company | [Senior AI Product Manager - Agentic & ML](https://www.linkedin.com/jobs/view/4491572248/) | Paris, Île-de-France, France | senior | 74 |
 | 21 Dec 15:55 | Gateway Search | [Senior Product Manager - monetization, dating app](https://www.linkedin.com/jobs/view/4502119294/) | Singapore, Singapore | senior | 67 |
 | 21 Dec 15:55 | Bullish | [Senior Product Manager](https://www.linkedin.com/jobs/view/4504576572/) | Braga, Braga, Portugal | senior | 70 |
 | 21 Dec 15:55 | Bullish | [Product Manager](https://www.linkedin.com/jobs/view/4504577569/) | Braga, Braga, Portugal | unlevelled | 54 |
-| 21 Dec 15:13 | Xempus | [(Senior) Product Manager (m/w/d) – B2B-Produkte Insurtech & AI](https://www.linkedin.com/jobs/view/4502877014/) | Munich, Bavaria, Germany | senior | 74 |
 | 21 Dec 15:13 | Xempus | [(Senior) Product Manager (m/w/d) – B2B-Produkte Insurtech & AI](https://www.linkedin.com/jobs/view/4502857889/) | Munich, Bavaria, Germany | senior | 74 |
+| 21 Dec 15:13 | Xempus | [(Senior) Product Manager (m/w/d) – B2B-Produkte Insurtech & AI](https://www.linkedin.com/jobs/view/4502877014/) | Munich, Bavaria, Germany | senior | 74 |
 | 21 Dec 14:55 | Commissariat au Numérique de Défense - CND | [Product manager Cloud F/H](https://www.linkedin.com/jobs/view/4471424985/) | Le Kremlin-Bicêtre, Île-de-France, France | unlevelled | 54 |
 | 21 Dec 14:55 | Air Apps | [AI Product Manager](https://www.linkedin.com/jobs/view/4478284608/) | Lisboa, Lisbon, Portugal | unlevelled | 54 |
 | 21 Dec 14:55 | Singtel | [Senior Product Manager (Cybersecurity)](https://www.linkedin.com/jobs/view/4480947231/) | Singapore, Singapore | senior | 67 |
@@ -130,4 +132,3 @@ Updated 22 Dec 05:13 IST. Scanned every 15 minutes across 21 countries. A leadin
 | 20 Dec 22:06 | Vodafone | [Senior AI Product Owner](https://www.linkedin.com/jobs/view/4502821905/) | London, England, United Kingdom | senior | 70 |
 | 20 Dec 20:51 | LCL | [Product Manager H/F](https://www.linkedin.com/jobs/view/4463612653/) | Paris, Île-de-France, France | unlevelled | 54 |
 | 20 Dec 20:14 | Fever | [Senior Product Manager](https://www.linkedin.com/jobs/view/4242475871/) | Madrid, Community of Madrid, Spain | senior | 70 |
-| 20 Dec 20:14 | Proton | [Senior Product Manager (Pass)](https://www.linkedin.com/jobs/view/4385577427/) | Barcelona, Catalonia, Spain | senior | 70 |
