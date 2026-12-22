@@ -1,13 +1,13 @@
 {
-"blocked_until": "2026-12-22T19:11Z",
+"blocked_until": "2026-12-23T00:12Z",
 "health": {
-"calls": 9,
-"cards": 80,
+"calls": 3,
+"cards": 20,
 "errors": 1,
 "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-"new": 51,
+"new": 12,
 "rate_limited": true,
-"requests": 9,
+"requests": 3,
 "window_min": 1440
 },
 "jobs": {
@@ -172,6 +172,24 @@
 "tier": 3,
 "title": "Senior Product Manager (Pass)",
 "url": "https://www.linkedin.com/jobs/view/4385578372/",
+"visa": ""
+},
+"4394787731": {
+"company": "UOB",
+"dup": false,
+"first_seen_at": "2026-12-22T23:32Z",
+"id": "4394787731",
+"level": "stretch",
+"location": "Singapore, Singapore",
+"posted": "2026-12-22",
+"posted_ts": "2026-12-22T10:32Z",
+"regions": [
+"Singapore"
+],
+"score": 49,
+"tier": 3,
+"title": "Senior VP, Product Manager - Digital Currency and Payments, GroupTransaction Banking",
+"url": "https://www.linkedin.com/jobs/view/4394787731/",
 "visa": ""
 },
 "4395154145": {
@@ -1271,6 +1289,24 @@
 "url": "https://www.linkedin.com/jobs/view/4470451062/",
 "visa": ""
 },
+"4471307827": {
+"company": "GovTech Singapore",
+"dup": false,
+"first_seen_at": "2026-12-22T23:32Z",
+"id": "4471307827",
+"level": "senior",
+"location": "Singapore",
+"posted": "2026-12-22",
+"posted_ts": "2026-12-22T15:32Z",
+"regions": [
+"Singapore"
+],
+"score": 67,
+"tier": 3,
+"title": "Lead Product Manager (AGC)",
+"url": "https://www.linkedin.com/jobs/view/4471307827/",
+"visa": ""
+},
 "4471319782": {
 "company": "Semji",
 "dup": false,
@@ -1701,6 +1737,25 @@
 "tier": 3,
 "title": "Lead Product Manager(Data Cloud Team)",
 "url": "https://www.linkedin.com/jobs/view/4479805999/",
+"visa": ""
+},
+"4479945802": {
+"company": "Eucalyptus",
+"dup": false,
+"first_seen_at": "2026-12-22T23:32Z",
+"id": "4479945802",
+"level": "reach",
+"location": "Sydney, New South Wales, Australia",
+"posted": "2026-12-22",
+"posted_ts": "2026-12-22T14:32Z",
+"regions": [
+"UK",
+"Australia"
+],
+"score": 54,
+"tier": 3,
+"title": "Group Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4479945802/",
 "visa": ""
 },
 "4480115886": {
@@ -4171,6 +4226,24 @@
 "tier": 3,
 "title": "Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4499202791/",
+"visa": ""
+},
+"4499339857": {
+"company": "Auto Parts Group",
+"dup": false,
+"first_seen_at": "2026-12-22T23:32Z",
+"id": "4499339857",
+"level": "unlevelled",
+"location": "Brendale, Queensland, Australia",
+"posted": "2026-12-22",
+"posted_ts": "2026-12-22T19:32Z",
+"regions": [
+"Australia"
+],
+"score": 54,
+"tier": 3,
+"title": "Catalogue and Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4499339857/",
 "visa": ""
 },
 "4499405992": {
@@ -6949,6 +7022,43 @@
 "url": "https://www.linkedin.com/jobs/view/4503493271/",
 "visa": ""
 },
+"4503519396": {
+"company": "Lockheed Martin",
+"dup": false,
+"first_seen_at": "2026-12-22T23:32Z",
+"id": "4503519396",
+"level": "unlevelled",
+"location": "Mawson Lakes, South Australia, Australia",
+"posted": "2026-12-22",
+"posted_ts": "2026-12-22T16:32Z",
+"regions": [
+"Australia"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Owner",
+"url": "https://www.linkedin.com/jobs/view/4503519396/",
+"visa": ""
+},
+"4503550307": {
+"company": "Mable",
+"dup": false,
+"first_seen_at": "2026-12-22T23:32Z",
+"id": "4503550307",
+"level": "reach",
+"location": "Sydney, New South Wales, Australia",
+"posted": "2026-12-22",
+"posted_ts": "2026-12-22T22:32Z",
+"regions": [
+"UK",
+"Australia"
+],
+"score": 54,
+"tier": 3,
+"title": "Principal Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4503550307/",
+"visa": ""
+},
 "4503614963": {
 "company": "OneMD",
 "dup": false,
@@ -8685,6 +8795,25 @@
 "url": "https://www.linkedin.com/jobs/view/4504407824/",
 "visa": ""
 },
+"4504411333": {
+"company": "Lendi Group",
+"dup": false,
+"first_seen_at": "2026-12-22T23:32Z",
+"id": "4504411333",
+"level": "senior",
+"location": "Sydney, New South Wales, Australia",
+"posted": "2026-12-22",
+"posted_ts": "2026-12-22T04:32Z",
+"regions": [
+"UK",
+"Australia"
+],
+"score": 74,
+"tier": 3,
+"title": "AI Product Lead - Customer Engagement",
+"url": "https://www.linkedin.com/jobs/view/4504411333/",
+"visa": ""
+},
 "4504414342": {
 "company": "Haystack",
 "dup": false,
@@ -8737,6 +8866,25 @@
 "tier": 2,
 "title": "Technical Product Manager, LLM/ML Domain",
 "url": "https://www.linkedin.com/jobs/view/4504422453/",
+"visa": ""
+},
+"4504422505": {
+"company": "Ambu",
+"dup": false,
+"first_seen_at": "2026-12-22T23:32Z",
+"id": "4504422505",
+"level": "unlevelled",
+"location": "Sydney, New South Wales, Australia",
+"posted": "2026-12-22",
+"posted_ts": "2026-12-22T06:32Z",
+"regions": [
+"UK",
+"Australia"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4504422505/",
 "visa": ""
 },
 "4504424661": {
@@ -8811,6 +8959,24 @@
 "url": "https://www.linkedin.com/jobs/view/4504451809/",
 "visa": ""
 },
+"4504462502": {
+"company": "GovTech Singapore",
+"dup": false,
+"first_seen_at": "2026-12-22T23:32Z",
+"id": "4504462502",
+"level": "senior",
+"location": "Singapore",
+"posted": "2026-12-22",
+"posted_ts": "2026-12-22T14:32Z",
+"regions": [
+"Singapore"
+],
+"score": 67,
+"tier": 3,
+"title": "Lead Product Manager (CCYC)",
+"url": "https://www.linkedin.com/jobs/view/4504462502/",
+"visa": ""
+},
 "4504464008": {
 "company": "Fruition Group Ireland",
 "dup": false,
@@ -8845,6 +9011,24 @@
 "tier": 3,
 "title": "Senior Technology Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4504473533/",
+"visa": ""
+},
+"4504492863": {
+"company": "TikTok",
+"dup": false,
+"first_seen_at": "2026-12-22T23:32Z",
+"id": "4504492863",
+"level": "unlevelled",
+"location": "Singapore, Singapore",
+"posted": "2026-12-22",
+"posted_ts": "2026-12-22T20:32Z",
+"regions": [
+"Singapore"
+],
+"score": 51,
+"tier": 3,
+"title": "Product Manager - App Ads Signals & Attribution Strategy",
+"url": "https://www.linkedin.com/jobs/view/4504492863/",
 "visa": ""
 },
 "4504514190": {
@@ -9605,6 +9789,25 @@
 "url": "https://www.linkedin.com/jobs/view/4505127442/",
 "visa": ""
 },
+"4505133268": {
+"company": "Stake",
+"dup": false,
+"first_seen_at": "2026-12-22T23:32Z",
+"id": "4505133268",
+"level": "unlevelled",
+"location": "Sydney, New South Wales, Australia",
+"posted": "2026-12-22",
+"posted_ts": "2026-12-22T02:32Z",
+"regions": [
+"UK",
+"Australia"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4505133268/",
+"visa": ""
+},
 "4505141506": {
 "company": "Elastic",
 "dup": true,
@@ -9821,6 +10024,24 @@
 "url": "https://www.linkedin.com/jobs/view/4505180731/",
 "visa": ""
 },
+"4505184553": {
+"company": "Sonova Group",
+"dup": false,
+"first_seen_at": "2026-12-22T23:32Z",
+"id": "4505184553",
+"level": "unlevelled",
+"location": "Singapore, Singapore",
+"posted": "2026-12-22",
+"posted_ts": "2026-12-22T12:32Z",
+"regions": [
+"Singapore"
+],
+"score": 51,
+"tier": 3,
+"title": "Product Manager, Marketing",
+"url": "https://www.linkedin.com/jobs/view/4505184553/",
+"visa": ""
+},
 "4505186375": {
 "company": "RH Aero",
 "dup": false,
@@ -10005,5 +10226,5 @@
 "last_block_ping": "2026-12-22T18:31Z",
 "last_rollup": "2026-12-22T11:53Z",
 "last_scan": "2026-11-17T22:05Z",
-"updated": "2026-12-22T18:31Z"
+"updated": "2026-12-22T23:32Z"
 }
