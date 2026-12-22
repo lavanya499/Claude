@@ -1,13 +1,13 @@
 {
-"blocked_until": "2026-12-22T04:56Z",
+"blocked_until": "2026-12-22T12:33Z",
 "health": {
-"calls": 3,
-"cards": 20,
+"calls": 6,
+"cards": 50,
 "errors": 1,
 "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-"new": 2,
+"new": 23,
 "rate_limited": true,
-"requests": 3,
+"requests": 6,
 "window_min": 1440
 },
 "jobs": {
@@ -801,24 +801,6 @@
 "tier": 3,
 "title": "Product Manager Officer Comptabilité et IA F/H",
 "url": "https://www.linkedin.com/jobs/view/4452454770/",
-"visa": ""
-},
-"4458408069": {
-"company": "Teads",
-"dup": false,
-"first_seen_at": "2026-12-15T07:49Z",
-"id": "4458408069",
-"level": "senior",
-"location": "London Area, United Kingdom",
-"posted": "2026-12-14",
-"posted_ts": "2026-12-14T13:49Z",
-"regions": [
-"UK"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager Performance team",
-"url": "https://www.linkedin.com/jobs/view/4458408069/",
 "visa": ""
 },
 "4459596196": {
@@ -2591,7 +2573,7 @@
 "id": "4492801053",
 "level": "senior",
 "location": "WP. Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
-"posted": "2026-12-21",
+"posted": "2026-12-22",
 "posted_ts": "2026-12-21T08:25Z",
 "regions": [
 "Malaysia"
@@ -2618,6 +2600,24 @@
 "tier": 3,
 "title": "Principal Product Manager - Platform",
 "url": "https://www.linkedin.com/jobs/view/4493087542/",
+"visa": ""
+},
+"4493094090": {
+"company": "SleekFlow",
+"dup": false,
+"first_seen_at": "2026-12-22T11:53Z",
+"id": "4493094090",
+"level": "senior",
+"location": "WP. Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+"posted": "2026-12-22",
+"posted_ts": "2026-12-22T03:53Z",
+"regions": [
+"Malaysia"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager, Growth & Platform",
+"url": "https://www.linkedin.com/jobs/view/4493094090/",
 "visa": ""
 },
 "4493427809": {
@@ -3538,6 +3538,24 @@
 "url": "https://www.linkedin.com/jobs/view/4496331939/",
 "visa": ""
 },
+"4496585899": {
+"company": "Sunway Fintech",
+"dup": false,
+"first_seen_at": "2026-12-22T11:53Z",
+"id": "4496585899",
+"level": "unlevelled",
+"location": "Subang Jaya, Selangor, Malaysia",
+"posted": "2026-12-22",
+"posted_ts": "2026-12-22T01:53Z",
+"regions": [
+"Malaysia"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4496585899/",
+"visa": ""
+},
 "4496609617": {
 "company": "ST Engineering",
 "dup": false,
@@ -3828,24 +3846,6 @@
 "url": "https://www.linkedin.com/jobs/view/4499929473/",
 "visa": ""
 },
-"4499998701": {
-"company": "RAC",
-"dup": false,
-"first_seen_at": "2026-12-15T07:49Z",
-"id": "4499998701",
-"level": "senior",
-"location": "Bristol, England, United Kingdom",
-"posted": "2026-12-14",
-"posted_ts": "2026-12-14T16:49Z",
-"regions": [
-"UK"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4499998701/",
-"visa": ""
-},
 "4500397995": {
 "company": "Seagate Technology",
 "dup": false,
@@ -3853,14 +3853,14 @@
 "id": "4500397995",
 "level": "reach",
 "location": "Singapore, Singapore",
-"posted": "2026-12-21",
+"posted": "2026-12-22",
 "posted_ts": "2026-12-21T17:15Z",
 "regions": [
 "Singapore"
 ],
 "score": 51,
 "tier": 3,
-"title": "Senior Staff Product Manager",
+"title": "Senior Staff Product Manager (Anti-Fraud & Circularity)",
 "url": "https://www.linkedin.com/jobs/view/4500397995/",
 "visa": ""
 },
@@ -4024,24 +4024,6 @@
 "tier": 3,
 "title": "Product Manager (Expense Management)",
 "url": "https://www.linkedin.com/jobs/view/4501198067/",
-"visa": ""
-},
-"4501231755": {
-"company": "Choco",
-"dup": false,
-"first_seen_at": "2026-12-15T07:49Z",
-"id": "4501231755",
-"level": "senior",
-"location": "London, England, United Kingdom",
-"posted": "2026-12-14",
-"posted_ts": "2026-12-14T15:49Z",
-"regions": [
-"UK"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager (E-Commerce)",
-"url": "https://www.linkedin.com/jobs/view/4501231755/",
 "visa": ""
 },
 "4501409862": {
@@ -4260,24 +4242,6 @@
 "url": "https://www.linkedin.com/jobs/view/4501631301/",
 "visa": ""
 },
-"4501781026": {
-"company": "Lemonade",
-"dup": false,
-"first_seen_at": "2026-12-15T07:49Z",
-"id": "4501781026",
-"level": "senior",
-"location": "United Kingdom",
-"posted": "2026-12-15",
-"posted_ts": "2026-12-15T07:40Z",
-"regions": [
-"UK"
-],
-"score": 74,
-"tier": 3,
-"title": "Senior Insurance Product Manager, UK Market",
-"url": "https://www.linkedin.com/jobs/view/4501781026/",
-"visa": ""
-},
 "4501839053": {
 "company": "Emma – The Sleep Company",
 "dup": false,
@@ -4332,24 +4296,6 @@
 "url": "https://www.linkedin.com/jobs/view/4501895330/",
 "visa": ""
 },
-"4501927945": {
-"company": "MoonPay",
-"dup": false,
-"first_seen_at": "2026-12-15T07:49Z",
-"id": "4501927945",
-"level": "senior",
-"location": "United Kingdom",
-"posted": "2026-12-14",
-"posted_ts": "2026-12-14T10:49Z",
-"regions": [
-"UK"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager, KYB - MoonPay Enterprise",
-"url": "https://www.linkedin.com/jobs/view/4501927945/",
-"visa": ""
-},
 "4501934253": {
 "company": "WorkFlex",
 "dup": false,
@@ -4368,78 +4314,6 @@
 "url": "https://www.linkedin.com/jobs/view/4501934253/",
 "visa": ""
 },
-"4501938607": {
-"company": "MoonPay",
-"dup": false,
-"first_seen_at": "2026-12-15T07:49Z",
-"id": "4501938607",
-"level": "senior",
-"location": "London, England, United Kingdom",
-"posted": "2026-12-14",
-"posted_ts": "2026-12-14T10:49Z",
-"regions": [
-"UK"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager, KYB - MoonPay Enterprise",
-"url": "https://www.linkedin.com/jobs/view/4501938607/",
-"visa": ""
-},
-"4501945110": {
-"company": "Starling",
-"dup": false,
-"first_seen_at": "2026-12-15T07:49Z",
-"id": "4501945110",
-"level": "senior",
-"location": "London, England, United Kingdom",
-"posted": "2026-12-14",
-"posted_ts": "2026-12-14T08:49Z",
-"regions": [
-"UK"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager - Onboarding (KYC/KYB) - Engine by Starling",
-"url": "https://www.linkedin.com/jobs/view/4501945110/",
-"visa": ""
-},
-"4501953529": {
-"company": "Runtime Group Ltd",
-"dup": false,
-"first_seen_at": "2026-12-15T07:49Z",
-"id": "4501953529",
-"level": "senior",
-"location": "London Area, United Kingdom",
-"posted": "2026-12-14",
-"posted_ts": "2026-12-14T11:49Z",
-"regions": [
-"UK"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4501953529/",
-"visa": ""
-},
-"4501960731": {
-"company": "HSBC",
-"dup": false,
-"first_seen_at": "2026-12-15T07:49Z",
-"id": "4501960731",
-"level": "senior",
-"location": "London, England, United Kingdom",
-"posted": "2026-12-14",
-"posted_ts": "2026-12-14T13:49Z",
-"regions": [
-"UK"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager, Client Connectivity - Global Payment Solutions",
-"url": "https://www.linkedin.com/jobs/view/4501960731/",
-"visa": ""
-},
 "4501977525": {
 "company": "Schwarz Corporate Solutions",
 "dup": false,
@@ -4456,24 +4330,6 @@
 "tier": 3,
 "title": "(Senior) Product Manager - AI Platform (m/w/d)",
 "url": "https://www.linkedin.com/jobs/view/4501977525/",
-"visa": ""
-},
-"4501989306": {
-"company": "Sanderson",
-"dup": false,
-"first_seen_at": "2026-12-15T07:49Z",
-"id": "4501989306",
-"level": "senior",
-"location": "Greater Bristol Area, United Kingdom",
-"posted": "2026-12-14",
-"posted_ts": "2026-12-14T15:49Z",
-"regions": [
-"UK"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4501989306/",
 "visa": ""
 },
 "4502004586": {
@@ -6168,6 +6024,78 @@
 "url": "https://www.linkedin.com/jobs/view/4503113165/",
 "visa": ""
 },
+"4503155660": {
+"company": "AutoData Middle East",
+"dup": false,
+"first_seen_at": "2026-12-22T11:53Z",
+"id": "4503155660",
+"level": "unlevelled",
+"location": "Dubai, United Arab Emirates",
+"posted": "2026-12-22",
+"posted_ts": "2026-12-22T06:54Z",
+"regions": [
+"Gulf"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager (AI & New Products)",
+"url": "https://www.linkedin.com/jobs/view/4503155660/",
+"visa": ""
+},
+"4503157249": {
+"company": "Enterprise Systems Distribution",
+"dup": false,
+"first_seen_at": "2026-12-22T11:53Z",
+"id": "4503157249",
+"level": "unlevelled",
+"location": "Dubai, Dubai, United Arab Emirates",
+"posted": "2026-12-22",
+"posted_ts": "2026-12-22T04:54Z",
+"regions": [
+"Gulf"
+],
+"score": 54,
+"tier": 3,
+"title": "xFusion Product Manager – UAE",
+"url": "https://www.linkedin.com/jobs/view/4503157249/",
+"visa": ""
+},
+"4503166656": {
+"company": "OneCredit",
+"dup": false,
+"first_seen_at": "2026-12-22T11:53Z",
+"id": "4503166656",
+"level": "unlevelled",
+"location": "WP. Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+"posted": "2026-12-22",
+"posted_ts": "2026-12-22T09:53Z",
+"regions": [
+"Malaysia"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4503166656/",
+"visa": ""
+},
+"4503167045": {
+"company": "Dubai, United Arab Emirates\n 6 hours ago",
+"dup": false,
+"first_seen_at": "2026-12-22T11:53Z",
+"id": "4503167045",
+"level": "unlevelled",
+"location": "Dubai, United Arab Emirates",
+"posted": "2026-12-22",
+"posted_ts": "2026-12-22T05:54Z",
+"regions": [
+"Gulf"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4503167045/",
+"visa": ""
+},
 "4503307113": {
 "company": "System C",
 "dup": false,
@@ -7276,6 +7204,24 @@
 "url": "https://www.linkedin.com/jobs/view/4504032404/",
 "visa": ""
 },
+"4504033072": {
+"company": "Integrity Consulting and Service",
+"dup": false,
+"first_seen_at": "2026-12-22T11:53Z",
+"id": "4504033072",
+"level": "senior",
+"location": "Bangkok City, Thailand",
+"posted": "2026-12-21",
+"posted_ts": "2026-12-21T14:53Z",
+"regions": [
+"Thailand"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Owner",
+"url": "https://www.linkedin.com/jobs/view/4504033072/",
+"visa": ""
+},
 "4504038799": {
 "company": "DSV - Global Transport and Logistics",
 "dup": false,
@@ -7346,6 +7292,24 @@
 "tier": 3,
 "title": "Lead Product Owner",
 "url": "https://www.linkedin.com/jobs/view/4504047594/",
+"visa": ""
+},
+"4504047977": {
+"company": "TikTok",
+"dup": false,
+"first_seen_at": "2026-12-22T11:53Z",
+"id": "4504047977",
+"level": "unlevelled",
+"location": "Singapore, Singapore",
+"posted": "2026-12-21",
+"posted_ts": "2026-12-21T18:53Z",
+"regions": [
+"Singapore"
+],
+"score": 55,
+"tier": 3,
+"title": "Technical Product Manager - Trust & Safety",
+"url": "https://www.linkedin.com/jobs/view/4504047977/",
 "visa": ""
 },
 "4504048361": {
@@ -7456,6 +7420,24 @@
 "url": "https://www.linkedin.com/jobs/view/4504062763/",
 "visa": ""
 },
+"4504064705": {
+"company": "Payward",
+"dup": false,
+"first_seen_at": "2026-12-22T11:53Z",
+"id": "4504064705",
+"level": "stretch",
+"location": "United Arab Emirates",
+"posted": "2026-12-21",
+"posted_ts": "2026-12-21T21:54Z",
+"regions": [
+"Gulf"
+],
+"score": 52,
+"tier": 3,
+"title": "Senior Director of Product - P2P Marketplace & Platform",
+"url": "https://www.linkedin.com/jobs/view/4504064705/",
+"visa": ""
+},
 "4504066178": {
 "company": "Mozilla",
 "dup": false,
@@ -7544,6 +7526,24 @@
 "tier": 3,
 "title": "Product Manager (H/F)",
 "url": "https://www.linkedin.com/jobs/view/4504094071/",
+"visa": ""
+},
+"4504099573": {
+"company": "Solo Clash",
+"dup": false,
+"first_seen_at": "2026-12-22T11:53Z",
+"id": "4504099573",
+"level": "unlevelled",
+"location": "United Arab Emirates",
+"posted": "2026-12-22",
+"posted_ts": "2026-12-22T03:54Z",
+"regions": [
+"Gulf"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager - Prop Trading",
+"url": "https://www.linkedin.com/jobs/view/4504099573/",
 "visa": ""
 },
 "4504102163": {
@@ -8178,6 +8178,78 @@
 "url": "https://www.linkedin.com/jobs/view/4504407605/",
 "visa": ""
 },
+"4504421558": {
+"company": "TruNorth Partners",
+"dup": false,
+"first_seen_at": "2026-12-22T11:53Z",
+"id": "4504421558",
+"level": "unlevelled",
+"location": "Central Singapore Community Development Council, Singapore",
+"posted": "2026-12-22",
+"posted_ts": "2026-12-22T06:53Z",
+"regions": [
+"Singapore"
+],
+"score": 51,
+"tier": 3,
+"title": "Technical Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4504421558/",
+"visa": ""
+},
+"4504422453": {
+"company": "Agoda",
+"dup": true,
+"first_seen_at": "2026-12-22T11:53Z",
+"id": "4504422453",
+"level": "unlevelled",
+"location": "Bangkok, Bangkok City, Thailand",
+"posted": "2026-12-22",
+"posted_ts": "2026-12-22T05:53Z",
+"regions": [
+"Thailand"
+],
+"score": 71,
+"tier": 2,
+"title": "Technical Product Manager, LLM/ML Domain",
+"url": "https://www.linkedin.com/jobs/view/4504422453/",
+"visa": ""
+},
+"4504424661": {
+"company": "KTC - Krungthai Card",
+"dup": false,
+"first_seen_at": "2026-12-22T11:53Z",
+"id": "4504424661",
+"level": "unlevelled",
+"location": "Bangkok, Bangkok City, Thailand",
+"posted": "2026-12-22",
+"posted_ts": "2026-12-22T07:53Z",
+"regions": [
+"Thailand"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Owner",
+"url": "https://www.linkedin.com/jobs/view/4504424661/",
+"visa": ""
+},
+"4504430871": {
+"company": "Atomic Recruitment SEA",
+"dup": false,
+"first_seen_at": "2026-12-22T11:53Z",
+"id": "4504430871",
+"level": "senior",
+"location": "Greater Kuala Lumpur",
+"posted": "2026-12-22",
+"posted_ts": "2026-12-22T10:53Z",
+"regions": [
+"Malaysia"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Technical Product Manager (Financial Trade)",
+"url": "https://www.linkedin.com/jobs/view/4504430871/",
+"visa": ""
+},
 "4504514190": {
 "company": "SimCorp",
 "dup": false,
@@ -8465,6 +8537,24 @@
 "tier": 3,
 "title": "Treasury Product Owner",
 "url": "https://www.linkedin.com/jobs/view/4504584421/",
+"visa": ""
+},
+"4504585892": {
+"company": "ADVANCE.AI",
+"dup": false,
+"first_seen_at": "2026-12-22T11:53Z",
+"id": "4504585892",
+"level": "senior",
+"location": "Singapore, Singapore",
+"posted": "2026-12-21",
+"posted_ts": "2026-12-21T12:53Z",
+"regions": [
+"Singapore"
+],
+"score": 67,
+"tier": 3,
+"title": "Product Lead, D2C (Credit Bureau)",
+"url": "https://www.linkedin.com/jobs/view/4504585892/",
 "visa": ""
 },
 "4504588393": {
@@ -8845,10 +8935,154 @@
 "title": "Staff Product Manager – Firefox Enterprise",
 "url": "https://www.linkedin.com/jobs/view/4504880407/",
 "visa": ""
+},
+"4505127442": {
+"company": "Intellect",
+"dup": false,
+"first_seen_at": "2026-12-22T11:53Z",
+"id": "4505127442",
+"level": "senior",
+"location": "Greater Kuala Lumpur",
+"posted": "2026-12-22",
+"posted_ts": "2026-12-22T01:53Z",
+"regions": [
+"Malaysia"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4505127442/",
+"visa": ""
+},
+"4505141992": {
+"company": "Discova",
+"dup": false,
+"first_seen_at": "2026-12-22T11:53Z",
+"id": "4505141992",
+"level": "senior",
+"location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+"posted": "2026-12-22",
+"posted_ts": "2026-12-22T06:53Z",
+"regions": [
+"Malaysia"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager - Kuala Lumpur, Malaysia",
+"url": "https://www.linkedin.com/jobs/view/4505141992/",
+"visa": ""
+},
+"4505149072": {
+"company": "Forth Vending (TAO BIN)",
+"dup": false,
+"first_seen_at": "2026-12-22T11:53Z",
+"id": "4505149072",
+"level": "unlevelled",
+"location": "Bangkok City, Thailand",
+"posted": "2026-12-22",
+"posted_ts": "2026-12-22T09:53Z",
+"regions": [
+"Thailand"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4505149072/",
+"visa": ""
+},
+"4505163534": {
+"company": "Fanatics Momentum",
+"dup": false,
+"first_seen_at": "2026-12-22T11:53Z",
+"id": "4505163534",
+"level": "reach",
+"location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+"posted": "2026-12-22",
+"posted_ts": "2026-12-22T09:54Z",
+"regions": [
+"Gulf"
+],
+"score": 58,
+"tier": 3,
+"title": "Principal Product Manager, CRM & MarTech",
+"url": "https://www.linkedin.com/jobs/view/4505163534/",
+"visa": ""
+},
+"4505163551": {
+"company": "TNG Digital",
+"dup": false,
+"first_seen_at": "2026-12-22T11:53Z",
+"id": "4505163551",
+"level": "unlevelled",
+"location": "Federal Territory of Kuala Lumpur, Malaysia",
+"posted": "2026-12-22",
+"posted_ts": "2026-12-22T09:53Z",
+"regions": [
+"Malaysia"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager, Platform",
+"url": "https://www.linkedin.com/jobs/view/4505163551/",
+"visa": ""
+},
+"4505164218": {
+"company": "Crewlia",
+"dup": false,
+"first_seen_at": "2026-12-22T11:53Z",
+"id": "4505164218",
+"level": "unlevelled",
+"location": "United Arab Emirates",
+"posted": "2026-12-22",
+"posted_ts": "2026-12-22T11:01Z",
+"regions": [
+"Gulf"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Owner (Remote)",
+"url": "https://www.linkedin.com/jobs/view/4505164218/",
+"visa": ""
+},
+"4505186375": {
+"company": "RH Aero",
+"dup": false,
+"first_seen_at": "2026-12-22T11:53Z",
+"id": "4505186375",
+"level": "unlevelled",
+"location": "Dubai, Dubai, United Arab Emirates",
+"posted": "2026-12-22",
+"posted_ts": "2026-12-22T11:44Z",
+"regions": [
+"Gulf"
+],
+"score": 54,
+"tier": 3,
+"title": "Program & Product Manager, Engine Cleaning Technologies",
+"url": "https://www.linkedin.com/jobs/view/4505186375/",
+"visa": ""
+},
+"4505187408": {
+"company": "OSOME",
+"dup": false,
+"first_seen_at": "2026-12-22T11:53Z",
+"id": "4505187408",
+"level": "senior",
+"location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+"posted": "2026-12-22",
+"posted_ts": "2026-12-22T11:47Z",
+"regions": [
+"Malaysia"
+],
+"score": 74,
+"tier": 3,
+"title": "Senior Product Manager - Partner Experience (Malaysia)",
+"url": "https://www.linkedin.com/jobs/view/4505187408/",
+"visa": ""
 }
 },
-"last_block_ping": "2026-12-21T23:43Z",
-"last_rollup": "2026-12-22T04:16Z",
+"last_block_ping": "2026-12-22T11:53Z",
+"last_rollup": "2026-12-22T11:53Z",
 "last_scan": "2026-11-17T22:05Z",
-"updated": "2026-12-22T04:16Z"
+"updated": "2026-12-22T11:53Z"
 }
