@@ -1,13 +1,13 @@
 {
-"blocked_until": "2026-12-23T18:20Z",
+"blocked_until": "2026-12-23T22:51Z",
 "health": {
-"calls": 7,
-"cards": 60,
+"calls": 5,
+"cards": 40,
 "errors": 1,
 "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-"new": 46,
+"new": 22,
 "rate_limited": true,
-"requests": 7,
+"requests": 5,
 "window_min": 1440
 },
 "jobs": {
@@ -1488,6 +1488,24 @@
 "url": "https://www.linkedin.com/jobs/view/4472403058/",
 "visa": ""
 },
+"4473075275": {
+"company": "MR DIY International",
+"dup": false,
+"first_seen_at": "2026-12-23T22:11Z",
+"id": "4473075275",
+"level": "unlevelled",
+"location": "Seri Kembangan, Malaysia",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T12:11Z",
+"regions": [
+"Malaysia"
+],
+"score": 54,
+"tier": 3,
+"title": "Digital Product Owner",
+"url": "https://www.linkedin.com/jobs/view/4473075275/",
+"visa": ""
+},
 "4477033231": {
 "company": "Altana",
 "dup": false,
@@ -1704,6 +1722,24 @@
 "tier": 3,
 "title": "Senior Product Manager - PromoMats",
 "url": "https://www.linkedin.com/jobs/view/4478853744/",
+"visa": ""
+},
+"4478905939": {
+"company": "Kpler",
+"dup": false,
+"first_seen_at": "2026-12-23T22:11Z",
+"id": "4478905939",
+"level": "senior",
+"location": "Singapore",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T14:11Z",
+"regions": [
+"Singapore"
+],
+"score": 67,
+"tier": 3,
+"title": "Senior Product Manager - Containers & Automotive Intelligence",
+"url": "https://www.linkedin.com/jobs/view/4478905939/",
 "visa": ""
 },
 "4479111814": {
@@ -2029,6 +2065,24 @@
 "tier": 3,
 "title": "Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4480990524/",
+"visa": ""
+},
+"4481546051": {
+"company": "BTSE",
+"dup": false,
+"first_seen_at": "2026-12-23T22:11Z",
+"id": "4481546051",
+"level": "senior",
+"location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T13:11Z",
+"regions": [
+"Malaysia"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager (B2B Product)",
+"url": "https://www.linkedin.com/jobs/view/4481546051/",
 "visa": ""
 },
 "4481565434": {
@@ -2789,6 +2843,24 @@
 "url": "https://www.linkedin.com/jobs/view/4488178408/",
 "visa": ""
 },
+"4488183247": {
+"company": "Global Payments Inc.",
+"dup": false,
+"first_seen_at": "2026-12-23T22:11Z",
+"id": "4488183247",
+"level": "senior",
+"location": "Singapore, Singapore",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T11:11Z",
+"regions": [
+"Singapore"
+],
+"score": 71,
+"tier": 3,
+"title": "Senior Product Manager, Enterprise Payments",
+"url": "https://www.linkedin.com/jobs/view/4488183247/",
+"visa": ""
+},
 "4488794770": {
 "company": "Fuse Energy",
 "dup": false,
@@ -2931,6 +3003,24 @@
 "tier": 3,
 "title": "Product Manager AI",
 "url": "https://www.linkedin.com/jobs/view/4489283028/",
+"visa": ""
+},
+"4489421719": {
+"company": "CelcomDigi",
+"dup": false,
+"first_seen_at": "2026-12-23T22:11Z",
+"id": "4489421719",
+"level": "senior",
+"location": "Petaling Jaya, Selangor, Malaysia",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T13:11Z",
+"regions": [
+"Malaysia"
+],
+"score": 70,
+"tier": 3,
+"title": "Product Lead, Web Platform",
+"url": "https://www.linkedin.com/jobs/view/4489421719/",
 "visa": ""
 },
 "4490357617": {
@@ -4465,6 +4555,24 @@
 "url": "https://www.linkedin.com/jobs/view/4496785422/",
 "visa": ""
 },
+"4496900507": {
+"company": "GovTech Singapore",
+"dup": false,
+"first_seen_at": "2026-12-23T22:11Z",
+"id": "4496900507",
+"level": "senior",
+"location": "Singapore",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T15:11Z",
+"regions": [
+"Singapore"
+],
+"score": 67,
+"tier": 3,
+"title": "Lead Product Manager (BCA)",
+"url": "https://www.linkedin.com/jobs/view/4496900507/",
+"visa": ""
+},
 "4496918065": {
 "company": "Freenow",
 "dup": false,
@@ -4555,6 +4663,24 @@
 "url": "https://www.linkedin.com/jobs/view/4497601925/",
 "visa": ""
 },
+"4497605163": {
+"company": "Bitdeer (NASDAQ: BTDR)",
+"dup": false,
+"first_seen_at": "2026-12-23T22:11Z",
+"id": "4497605163",
+"level": "unlevelled",
+"location": "Singapore, Singapore",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T16:11Z",
+"regions": [
+"Singapore"
+],
+"score": 51,
+"tier": 3,
+"title": "Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4497605163/",
+"visa": ""
+},
 "4497608755": {
 "company": "Payward",
 "dup": false,
@@ -4625,6 +4751,24 @@
 "tier": 3,
 "title": "Senior AI Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4497678594/",
+"visa": ""
+},
+"4498106356": {
+"company": "Air Liquide",
+"dup": false,
+"first_seen_at": "2026-12-23T22:11Z",
+"id": "4498106356",
+"level": "unlevelled",
+"location": "Petaling Jaya, Selangor, Malaysia",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T01:11Z",
+"regions": [
+"Malaysia"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager (RPA)",
+"url": "https://www.linkedin.com/jobs/view/4498106356/",
 "visa": ""
 },
 "4498390869": {
@@ -7463,6 +7607,42 @@
 "url": "https://www.linkedin.com/jobs/view/4503790230/",
 "visa": ""
 },
+"4503800405": {
+"company": "Procter & Gamble",
+"dup": false,
+"first_seen_at": "2026-12-23T22:11Z",
+"id": "4503800405",
+"level": "unlevelled",
+"location": "Singapore, Singapore",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T12:11Z",
+"regions": [
+"Singapore"
+],
+"score": 51,
+"tier": 3,
+"title": "Digital Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4503800405/",
+"visa": ""
+},
+"4503818939": {
+"company": "QSR Brands",
+"dup": false,
+"first_seen_at": "2026-12-23T22:11Z",
+"id": "4503818939",
+"level": "unlevelled",
+"location": "Petaling Jaya, Selangor, Malaysia",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T17:11Z",
+"regions": [
+"Malaysia"
+],
+"score": 54,
+"tier": 3,
+"title": "Manager Digital Product Owner",
+"url": "https://www.linkedin.com/jobs/view/4503818939/",
+"visa": ""
+},
 "4503825635": {
 "company": "IPD Group",
 "dup": false,
@@ -9776,6 +9956,79 @@
 "url": "https://www.linkedin.com/jobs/view/4504627672/",
 "visa": ""
 },
+"4504633907": {
+"company": "Wise",
+"dup": true,
+"first_seen_at": "2026-12-23T22:11Z",
+"id": "4504633907",
+"level": "senior",
+"location": "Singapore",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T05:11Z",
+"regions": [
+"Singapore"
+],
+"score": 80,
+"tier": 2,
+"title": "Senior Product Manager - APAC Expansion",
+"url": "https://www.linkedin.com/jobs/view/4504633907/",
+"visa": ""
+},
+"4504635384": {
+"company": "Loma Technology",
+"dup": false,
+"first_seen_at": "2026-12-23T22:11Z",
+"id": "4504635384",
+"level": "unlevelled",
+"location": "Malaysia",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T03:11Z",
+"regions": [
+"Malaysia"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager (Chinese Speaking)",
+"url": "https://www.linkedin.com/jobs/view/4504635384/",
+"visa": ""
+},
+"4504641289": {
+"company": "Certis",
+"dup": false,
+"first_seen_at": "2026-12-23T22:11Z",
+"id": "4504641289",
+"level": "senior",
+"location": "Singapore, Singapore",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T04:11Z",
+"regions": [
+"Singapore"
+],
+"score": 67,
+"tier": 3,
+"title": "Senior Technical Product Manager (Robotics)",
+"url": "https://www.linkedin.com/jobs/view/4504641289/",
+"visa": ""
+},
+"4504644408": {
+"company": "Bluefin Resources",
+"dup": false,
+"first_seen_at": "2026-12-23T22:11Z",
+"id": "4504644408",
+"level": "senior",
+"location": "Sydney, New South Wales, Australia",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T05:11Z",
+"regions": [
+"UK",
+"Australia"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4504644408/",
+"visa": ""
+},
 "4504647750": {
 "company": "Stanbroke",
 "dup": false,
@@ -9812,6 +10065,24 @@
 "url": "https://www.linkedin.com/jobs/view/4504657027/",
 "visa": ""
 },
+"4504657697": {
+"company": "GovTech Singapore",
+"dup": false,
+"first_seen_at": "2026-12-23T22:11Z",
+"id": "4504657697",
+"level": "senior",
+"location": "Singapore",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T09:11Z",
+"regions": [
+"Singapore"
+],
+"score": 67,
+"tier": 3,
+"title": "Senior / Product Manager (ACRA)",
+"url": "https://www.linkedin.com/jobs/view/4504657697/",
+"visa": ""
+},
 "4504663127": {
 "company": "SEPTEO",
 "dup": false,
@@ -9828,6 +10099,24 @@
 "tier": 3,
 "title": "Product Manager Senior – Hospitality (H/F)",
 "url": "https://www.linkedin.com/jobs/view/4504663127/",
+"visa": ""
+},
+"4504663420": {
+"company": "IHH Healthcare",
+"dup": false,
+"first_seen_at": "2026-12-23T22:11Z",
+"id": "4504663420",
+"level": "senior",
+"location": "Singapore, Singapore",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T10:11Z",
+"regions": [
+"Singapore"
+],
+"score": 71,
+"tier": 3,
+"title": "Product Lead (Clinical Operations)",
+"url": "https://www.linkedin.com/jobs/view/4504663420/",
 "visa": ""
 },
 "4504664317": {
@@ -9864,6 +10153,24 @@
 "tier": 3,
 "title": "Product Manager Tech & AI",
 "url": "https://www.linkedin.com/jobs/view/4504667300/",
+"visa": ""
+},
+"4504677497": {
+"company": "Sokin",
+"dup": false,
+"first_seen_at": "2026-12-23T22:11Z",
+"id": "4504677497",
+"level": "unlevelled",
+"location": "Singapore",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T12:11Z",
+"regions": [
+"Singapore"
+],
+"score": 51,
+"tier": 3,
+"title": "Product Manager - APAC' Expansion",
+"url": "https://www.linkedin.com/jobs/view/4504677497/",
 "visa": ""
 },
 "4504681626": {
@@ -10261,6 +10568,24 @@
 "tier": 3,
 "title": "Senior Data Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4504901548/",
+"visa": ""
+},
+"4504930324": {
+"company": "affix",
+"dup": false,
+"first_seen_at": "2026-12-23T22:11Z",
+"id": "4504930324",
+"level": "unlevelled",
+"location": "Brisbane, Queensland, Australia",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T21:11Z",
+"regions": [
+"Australia"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4504930324/",
 "visa": ""
 },
 "4505120488": {
@@ -11074,6 +11399,24 @@
 "url": "https://www.linkedin.com/jobs/view/4505487208/",
 "visa": ""
 },
+"4505602833": {
+"company": "NSS IT Solution Sdn Bhd",
+"dup": false,
+"first_seen_at": "2026-12-23T22:11Z",
+"id": "4505602833",
+"level": "unlevelled",
+"location": "Cyberjaya, Selangor, Malaysia",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T03:11Z",
+"regions": [
+"Malaysia"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Owner",
+"url": "https://www.linkedin.com/jobs/view/4505602833/",
+"visa": ""
+},
 "4505613242": {
 "company": "E-nettet",
 "dup": false,
@@ -11326,10 +11669,64 @@
 "title": "Senior Product Manager - Purchase Experience (Real Estate)",
 "url": "https://www.linkedin.com/jobs/view/4505977599/",
 "visa": ""
+},
+"4505979571": {
+"company": "Ebury",
+"dup": true,
+"first_seen_at": "2026-12-23T22:11Z",
+"id": "4505979571",
+"level": "senior",
+"location": "Singapore",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T18:11Z",
+"regions": [
+"Singapore"
+],
+"score": 80,
+"tier": 2,
+"title": "Senior Product Manager - Money Flows",
+"url": "https://www.linkedin.com/jobs/view/4505979571/",
+"visa": ""
+},
+"4505995430": {
+"company": "Stripe",
+"dup": true,
+"first_seen_at": "2026-12-23T22:11Z",
+"id": "4505995430",
+"level": "unlevelled",
+"location": "Singapore, Singapore",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T20:11Z",
+"regions": [
+"Singapore"
+],
+"score": 81,
+"tier": 1,
+"title": "Product Manager, Global Self-Serve Product",
+"url": "https://www.linkedin.com/jobs/view/4505995430/",
+"visa": ""
+},
+"4506107185": {
+"company": "Stripe",
+"dup": true,
+"first_seen_at": "2026-12-23T22:11Z",
+"id": "4506107185",
+"level": "unlevelled",
+"location": "Singapore, Singapore",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T20:11Z",
+"regions": [
+"Singapore"
+],
+"score": 81,
+"tier": 1,
+"title": "Product Manager, Card Networks",
+"url": "https://www.linkedin.com/jobs/view/4506107185/",
+"visa": ""
 }
 },
 "last_block_ping": "2026-12-23T17:40Z",
 "last_rollup": "2026-12-23T17:40Z",
 "last_scan": "2026-11-17T22:05Z",
-"updated": "2026-12-23T17:40Z"
+"updated": "2026-12-23T22:11Z"
 }
