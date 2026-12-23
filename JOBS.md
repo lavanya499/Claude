@@ -1,6 +1,6 @@
 # SPM Job Radar
 
-_Updated 2026-12-23 02:31 UTC · 411 open matches · 19 new in the last 24h · 88/98 sources healthy_
+_Updated 2026-12-23 10:18 UTC · 413 open matches · 21 new in the last 24h · 88/98 sources healthy_
 
 Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa/relocation signal (±10) + freshness (10) + required experience (±) + domain fit with your background (up to 12). ⭐ = Tier-1 big tech. Full data: [`data/jobs.json`](data/jobs.json). How to use it: [PLAYBOOK.md](PLAYBOOK.md).
 
@@ -17,6 +17,7 @@ Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa
 | 100 | ⭐ Elastic | [Senior Product Manager (Product Operations and Analytics) - Security Solutions](https://jobs.elastic.co/jobs?gh_jid=8507443&gh_jid=8507443) | Portugal |  | 2026-12-21 |
 | 100 | ⭐ Elastic | [Senior Product Manager (Product Operations and Analytics) - Security Solutions](https://jobs.elastic.co/jobs?gh_jid=8507448&gh_jid=8507448) | United Kingdom |  | 2026-12-21 |
 | 97 | ⭐ Elastic | [Senior Product Manager (Product Operations and Analytics) - Security Solutions](https://jobs.elastic.co/jobs?gh_jid=8507421&gh_jid=8507421) | Canada |  | 2026-12-21 |
+| 97 | ⭐ Google | [Regional Product Lead, Measurement, PSA, GCS EMEA, (English, French)](https://www.google.com/about/careers/applications/jobs/results/76728977959330502-regional-product-lead-measurement-psa-gcs-emea-english-french) | Dublin, Ireland |  | 2026-12-23 |
 | 94 | ⭐ Google | [Product Manager, Agentic, Customer Engagement](https://www.google.com/about/careers/applications/jobs/results/74246624301195974-product-manager-agentic-customer-engagement) | Hyderabad, Telangana, India |  | 2026-12-22 |
 | 89 | ⭐ Amazon | [Senior Product Manager, Tech, Amazon Now ](https://www.amazon.jobs/en/jobs/10635114/senior-product-manager-tech-amazon-now) | Bengaluru, Karnataka, IND |  | 2026-12-22 |
 | 89 | Paddle | [Senior Product Manager (Seller Risk) ](https://jobs.ashbyhq.com/paddle/0c66bf21-3296-419c-aa5e-a689e3d8ba4e) | UK; Ireland; UK; Remote |  | 2026-12-22 |
@@ -27,6 +28,7 @@ Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa
 | 78 | Delivery Hero | [Technical Product Manager - (Logistics, Customer Choice)](https://jobs.smartrecruiters.com/DeliveryHero/744000168529781) | Berlin, , Germany |  | 2026-12-22 |
 | 72 | Agoda | [Technical Product Manager, LLM/ML Domain](https://job-boards.greenhouse.io/agoda/jobs/7767925) | Bangkok, Thailand |  | 2026-04-21 |
 | 72 | Razorpay | [Senior Product Manager](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4694507005) | Bengaluru |  | 2026-05-18 |
+| 63 | Meesho | [Product Manager II - Ranking](https://jobs.lever.co/meesho/9205b29b-1f94-46b9-93b9-585cb0aebcd9) | Bangalore, Karnataka |  | 2026-12-16 |
 
 ## UK — 88 open
 
@@ -95,7 +97,7 @@ Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa
 
 _…and 28 more in data/jobs.json_
 
-## Europe — 111 open
+## Europe — 112 open
 
 | Score | Company | Role | Location | Visa | Posted |
 |---:|---|---|---|---|---|
@@ -106,6 +108,7 @@ _…and 28 more in data/jobs.json_
 | 100 | ⭐ Elastic | [Senior Product Manager (Product Operations and Analytics) - Security Solutions](https://jobs.elastic.co/jobs?gh_jid=8507439&gh_jid=8507439) | Switzerland |  | 2026-12-21 |
 | 100 | ⭐ Elastic | [Senior Product Manager (Product Operations and Analytics) - Security Solutions](https://jobs.elastic.co/jobs?gh_jid=8507441&gh_jid=8507441) | Poland |  | 2026-12-21 |
 | 100 | ⭐ Elastic | [Senior Product Manager (Product Operations and Analytics) - Security Solutions](https://jobs.elastic.co/jobs?gh_jid=8507443&gh_jid=8507443) | Portugal |  | 2026-12-21 |
+| 97 | ⭐ Google | [Regional Product Lead, Measurement, PSA, GCS EMEA, (English, French)](https://www.google.com/about/careers/applications/jobs/results/76728977959330502-regional-product-lead-measurement-psa-gcs-emea-english-french) | Dublin, Ireland |  | 2026-12-23 |
 | 95 | ⭐ Elastic | [Senior Product Manager - Self service cloud](https://jobs.elastic.co/jobs?gh_jid=8028261&gh_jid=8028261) | Spain |  | 2026-07-01 |
 | 95 | ⭐ Elastic | [Senior Product Manager - Self service cloud](https://jobs.elastic.co/jobs?gh_jid=8041202&gh_jid=8041202) | Greece |  | 2026-07-01 |
 | 95 | ⭐ Elastic | [Senior Product Manager - Self service cloud](https://jobs.elastic.co/jobs?gh_jid=8041203&gh_jid=8041203) | Ireland |  | 2026-07-01 |
@@ -158,9 +161,8 @@ _…and 28 more in data/jobs.json_
 | 79 | n8n | [Senior Product Manager - Core Platform (Engine, Scale & Reliability)](https://jobs.ashbyhq.com/n8n/d418f8fb-b2f2-405e-8f22-db73dcf4e8b4) | Germany; Bosnia; Romania; Norway; Estonia; Latvia; Slovenia; |  | 2026-10-22 |
 | 78 | ⭐ Asana | [Product Manager, Coordinate](https://www.asana.com/jobs/apply/8282574?gh_jid=8282574) | Warsaw |  | 2026-10-19 |
 | 78 | Delivery Hero | [Technical Product Manager - (Logistics, Customer Choice)](https://jobs.smartrecruiters.com/DeliveryHero/744000168529781) | Berlin, , Germany |  | 2026-12-22 |
-| 77 | ⭐ Datadog | [Product Manager II - Real User Monitoring](https://careers.datadoghq.com/detail/8437666/?gh_jid=8437666) | Paris, France |  | 2026-12-02 |
 
-_…and 51 more in data/jobs.json_
+_…and 52 more in data/jobs.json_
 
 ## Australia — 4 open
 
@@ -220,7 +222,7 @@ _…and 51 more in data/jobs.json_
 | 48 | Airwallex | [Staff/Senior Product Manager (0-1 Billing)](https://jobs.ashbyhq.com/airwallex/2a471f31-9cc8-4ab5-9f6c-921fc1f137d6) | SG - Singapore; Singapore |  | 2026-01-28 |
 | 42 | Visa | [Director, Product Manager AI and Innovation, Asia Pacific](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/SG---Singapore/Director--Innovation--Asia-Pacific_REF087222W-1) | SG - Singapore |  | 2026-11-27 |
 
-## India — 117 open
+## India — 118 open
 
 | Score | Company | Role | Location | Visa | Posted |
 |---:|---|---|---|---|---|
@@ -285,7 +287,7 @@ _…and 51 more in data/jobs.json_
 | 77 | Mastercard | [Senior Specialist Product Manager](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Senior-Specialist-Product-Manager_R-290092) | Pune, India |  | 2026-10-08 |
 | 77 | Toast | [Senior Product Manager, New Ventures](https://careers.toasttab.com/jobs?gh_jid=8428702) | Bengaluru |  | 2026-12-11 |
 
-_…and 57 more in data/jobs.json_
+_…and 58 more in data/jobs.json_
 
 <details><summary>Source health</summary>
 
@@ -293,99 +295,99 @@ _…and 57 more in data/jobs.json_
 |---|---|---:|---:|
 | 1Password | ok | 60 | 1 |
 | Adobe | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
-| Adyen | ok | 199 | 3 |
-| Affirm | ok | 209 | 6 |
-| Agoda | ok | 299 | 9 |
-| Airbnb | ok | 196 | 0 |
-| Airwallex | ok | 523 | 7 |
-| Amazon | ok | 183 | 92 |
-| Anthropic | ok | 736 | 0 |
+| Adyen | ok | 200 | 3 |
+| Affirm | ok | 208 | 6 |
+| Agoda | ok | 300 | 8 |
+| Airbnb | ok | 198 | 0 |
+| Airwallex | ok | 525 | 7 |
+| Amazon | ok | 181 | 91 |
+| Anthropic | ok | 737 | 0 |
 | Apple | ok |  |  |
 | Asana | ok | 114 | 7 |
 | Atlassian | ok | 0 | 0 |
-| Bitpanda | ok | 20 | 3 |
+| Bitpanda | ok | 19 | 3 |
 | Booking.com | ⚠️ URLError: <urlopen error [Errno -2] Name or service not known> (LinkedIn fallback queued) |  |  |
 | Brex | ok | 279 | 0 |
 | Canva | ok | 35 | 0 |
-| Celonis | ok | 251 | 1 |
-| Cloudflare | ok | 553 | 2 |
-| Cohere | ok | 138 | 2 |
+| Celonis | ok | 250 | 1 |
+| Cloudflare | ok | 549 | 2 |
+| Cohere | ok | 137 | 2 |
 | Cresta | ok | 58 | 1 |
-| Datadog | ok | 392 | 2 |
+| Datadog | ok | 387 | 2 |
 | Decagon | ok | 86 | 0 |
-| Deliveroo | ok | 181 | 11 |
-| Delivery Hero | ok | 590 | 12 |
+| Deliveroo | ok | 180 | 11 |
+| Delivery Hero | ok | 595 | 12 |
 | Deputy | ok | 1 | 0 |
 | Doctolib | ⚠️ HTTPError: HTTP Error 404: Not Found |  |  |
-| Ebury | ok | 180 | 7 |
-| Elastic | ok | 319 | 19 |
-| ElevenLabs | ok | 75 | 0 |
+| Ebury | ok | 182 | 6 |
+| Elastic | ok | 318 | 19 |
+| ElevenLabs | ok | 74 | 0 |
 | Expedia Group | ok | 57 | 8 |
 | Fivetran | ok | 174 | 0 |
 | Genesys | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Geotab | ok | 60 | 8 |
 | GetYourGuide | ⚠️ HTTPError: HTTP Error 404: Not Found |  |  |
-| GitLab | ok | 231 | 4 |
+| GitLab | ok | 232 | 4 |
 | GoCardless | ok | 27 | 0 |
-| Google | ok | 53 | 16 |
-| Grab | ok | 402 | 9 |
-| Grafana Labs | ok | 102 | 6 |
-| Intercom | ok | 161 | 9 |
+| Google | ok | 53 | 17 |
+| Grab | ok | 406 | 9 |
+| Grafana Labs | ok | 97 | 6 |
+| Intercom | ok | 163 | 7 |
 | JetBrains | ok | 6 | 0 |
 | Klarna | ok |  |  |
 | LINE MAN Wongnai | ok |  |  |
-| LinkedIn | ok | 186 | 0 |
+| LinkedIn | ok | 184 | 0 |
 | LinkedIn (all companies) | ok | 0 |  |
 | Lovable | ok | 76 | 4 |
 | Mastercard | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
-| Meesho | ok | 62 | 3 |
+| Meesho | ok | 63 | 4 |
 | Mentimeter | ok | 17 | 1 |
 | Meta | ok |  |  |
-| Microsoft | ok | 71 | 10 |
-| Moneybox | ok | 13 | 1 |
-| MongoDB | ok | 444 | 8 |
+| Microsoft | ok | 72 | 9 |
+| Moneybox | ok | 11 | 1 |
+| MongoDB | ok | 446 | 8 |
 | Monzo | ok | 64 | 1 |
 | N26 | ok | 21 | 0 |
-| Netflix | ok | 169 | 1 |
+| Netflix | ok | 167 | 1 |
 | New Relic | ok | 39 | 0 |
 | Nium | ok | 39 | 4 |
-| Okta | ok | 327 | 4 |
+| Okta | ok | 326 | 4 |
 | OpenAI | ok | 891 | 0 |
 | Oyster | ok | 15 | 1 |
 | Paddle | ok | 10 | 1 |
-| Parloa | ok | 27 | 1 |
+| Parloa | ok | 28 | 1 |
 | PayPal | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Payoneer | ok | 100 | 0 |
-| Pennylane | ok | 209 | 2 |
-| Qonto | ok | 55 | 3 |
-| Razorpay | ok | 24 | 8 |
+| Pennylane | ok | 212 | 2 |
+| Qonto | ok | 56 | 3 |
+| Razorpay | ok | 23 | 8 |
 | Revolut | ok |  |  |
-| Rubrik | ok | 239 | 1 |
-| Salesforce | ok | 305 | 1 |
+| Rubrik | ok | 232 | 1 |
+| Salesforce | ok | 304 | 1 |
 | Scale AI | ok | 151 | 4 |
 | ServiceNow | ok | 1 | 0 |
 | Shopee | ok |  |  |
 | Sierra | ok | 194 | 6 |
 | Snyk | ok | 39 | 1 |
 | Spotify | ok | 0 | 0 |
-| Stripe | ok | 726 | 17 |
-| SumUp | ok | 317 | 2 |
+| Stripe | ok | 727 | 17 |
+| SumUp | ok | 316 | 2 |
 | Synthesia | ok | 14 | 0 |
 | Tide | ok | 89 | 5 |
-| Toast | ok | 314 | 6 |
+| Toast | ok | 311 | 6 |
 | Trustpilot | ok | 39 | 0 |
 | Twilio | ok | 109 | 0 |
 | Uber | ok |  |  |
 | Visa | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Wealthsimple | ok | 24 | 1 |
-| Wise | ok | 270 | 11 |
-| Wolt | ok | 185 | 2 |
+| Wise | ok | 266 | 11 |
+| Wolt | ok | 187 | 2 |
 | Xendit | ok | 16 | 4 |
 | Zalando | ok |  |  |
 | Zego | ok | 9 | 2 |
 | Zendesk | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Zip | ok | 110 | 3 |
-| Zscaler | ok | 333 | 2 |
+| Zscaler | ok | 331 | 2 |
 | eBay | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | loveholidays | ok | 14 | 3 |
 | n8n | ok | 76 | 5 |
