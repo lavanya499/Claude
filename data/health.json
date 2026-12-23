@@ -1,8 +1,8 @@
 {
  "1Password": {
-  "matched": 1,
+  "matched": 2,
   "ok": true,
-  "total": 60,
+  "total": 61,
   "via": "ashby"
  },
  "Adobe": {
@@ -25,7 +25,7 @@
  "Agoda": {
   "matched": 8,
   "ok": true,
-  "total": 300,
+  "total": 301,
   "via": "greenhouse"
  },
  "Airbnb": {
@@ -37,19 +37,19 @@
  "Airwallex": {
   "matched": 7,
   "ok": true,
-  "total": 525,
+  "total": 524,
   "via": "ashby"
  },
  "Amazon": {
   "matched": 92,
   "ok": true,
-  "total": 177,
+  "total": 178,
   "via": "amazon"
  },
  "Anthropic": {
   "matched": 0,
   "ok": true,
-  "total": 737,
+  "total": 736,
   "via": "greenhouse"
  },
  "Apple": {
@@ -60,7 +60,7 @@
  "Asana": {
   "matched": 7,
   "ok": true,
-  "total": 113,
+  "total": 115,
   "via": "greenhouse"
  },
  "Atlassian": {
@@ -84,7 +84,7 @@
  "Brex": {
   "matched": 0,
   "ok": true,
-  "total": 279,
+  "total": 278,
   "via": "greenhouse"
  },
  "Canva": {
@@ -102,7 +102,7 @@
  "Cloudflare": {
   "matched": 2,
   "ok": true,
-  "total": 547,
+  "total": 543,
   "via": "greenhouse"
  },
  "Cohere": {
@@ -120,7 +120,7 @@
  "Datadog": {
   "matched": 2,
   "ok": true,
-  "total": 380,
+  "total": 379,
   "via": "greenhouse"
  },
  "Decagon": {
@@ -132,7 +132,7 @@
  "Deliveroo": {
   "matched": 11,
   "ok": true,
-  "total": 182,
+  "total": 185,
   "via": "greenhouse"
  },
  "Delivery Hero": {
@@ -161,25 +161,25 @@
  "Elastic": {
   "matched": 19,
   "ok": true,
-  "total": 319,
+  "total": 315,
   "via": "greenhouse"
  },
  "ElevenLabs": {
   "matched": 0,
   "ok": true,
-  "total": 74,
+  "total": 72,
   "via": "ashby"
  },
  "Expedia Group": {
   "matched": 8,
   "ok": true,
-  "total": 57,
+  "total": 56,
   "via": "workday"
  },
  "Fivetran": {
   "matched": 0,
   "ok": true,
-  "total": 174,
+  "total": 172,
   "via": "greenhouse"
  },
  "Genesys": {
@@ -201,7 +201,7 @@
  "GitLab": {
   "matched": 4,
   "ok": true,
-  "total": 235,
+  "total": 241,
   "via": "greenhouse"
  },
  "GoCardless": {
@@ -211,7 +211,7 @@
   "via": "greenhouse"
  },
  "Google": {
-  "matched": 17,
+  "matched": 18,
   "ok": true,
   "total": 52,
   "via": "google"
@@ -231,7 +231,7 @@
  "Intercom": {
   "matched": 7,
   "ok": true,
-  "total": 164,
+  "total": 165,
   "via": "greenhouse"
  },
  "JetBrains": {
@@ -253,7 +253,7 @@
  "LinkedIn": {
   "matched": 0,
   "ok": true,
-  "total": 176,
+  "total": 177,
   "via": "smartrecruiters"
  },
  "LinkedIn (all companies)": {
@@ -305,7 +305,7 @@
  "MongoDB": {
   "matched": 8,
   "ok": true,
-  "total": 448,
+  "total": 445,
   "via": "greenhouse"
  },
  "Monzo": {
@@ -328,7 +328,7 @@
  "New Relic": {
   "matched": 0,
   "ok": true,
-  "total": 38,
+  "total": 39,
   "via": "greenhouse"
  },
  "Nium": {
@@ -340,13 +340,13 @@
  "Okta": {
   "matched": 4,
   "ok": true,
-  "total": 328,
+  "total": 326,
   "via": "greenhouse"
  },
  "OpenAI": {
   "matched": 0,
   "ok": true,
-  "total": 888,
+  "total": 885,
   "via": "ashby"
  },
  "Oyster": {
@@ -387,7 +387,7 @@
  "Qonto": {
   "matched": 3,
   "ok": true,
-  "total": 55,
+  "total": 53,
   "via": "ashby"
  },
  "Razorpay": {
@@ -410,13 +410,13 @@
  "Salesforce": {
   "matched": 1,
   "ok": true,
-  "total": 301,
+  "total": 300,
   "via": "workday"
  },
  "Scale AI": {
   "matched": 4,
   "ok": true,
-  "total": 151,
+  "total": 147,
   "via": "greenhouse"
  },
  "ServiceNow": {
@@ -451,7 +451,7 @@
  "Stripe": {
   "matched": 17,
   "ok": true,
-  "total": 724,
+  "total": 726,
   "via": "greenhouse"
  },
  "SumUp": {
@@ -475,7 +475,7 @@
  "Toast": {
   "matched": 6,
   "ok": true,
-  "total": 311,
+  "total": 310,
   "via": "greenhouse"
  },
  "Trustpilot": {
@@ -507,15 +507,15 @@
   "via": "ashby"
  },
  "Wise": {
-  "matched": 8,
+  "matched": 7,
   "ok": true,
-  "total": 263,
+  "total": 256,
   "via": "smartrecruiters"
  },
  "Wolt": {
   "matched": 2,
   "ok": true,
-  "total": 185,
+  "total": 186,
   "via": "greenhouse"
  },
  "Xendit": {
@@ -543,13 +543,13 @@
  "Zip": {
   "matched": 3,
   "ok": true,
-  "total": 110,
+  "total": 111,
   "via": "ashby"
  },
  "Zscaler": {
   "matched": 2,
   "ok": true,
-  "total": 323,
+  "total": 320,
   "via": "greenhouse"
  },
  "eBay": {

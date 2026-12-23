@@ -1,6 +1,6 @@
 # SPM Job Radar
 
-_Updated 2026-12-23 17:25 UTC · 416 open matches · 24 new in the last 24h · 87/98 sources healthy_
+_Updated 2026-12-23 23:09 UTC · 418 open matches · 26 new in the last 24h · 87/98 sources healthy_
 
 Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa/relocation signal (±10) + freshness (10) + required experience (±) + domain fit with your background (up to 12). ⭐ = Tier-1 big tech. Full data: [`data/jobs.json`](data/jobs.json). How to use it: [PLAYBOOK.md](PLAYBOOK.md).
 
@@ -21,6 +21,8 @@ Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa
 | 96 | ⭐ Amazon | [Sr Product Manager, Tax Engine](https://www.amazon.jobs/en/jobs/10636221/sr-product-manager-tax-engine) | London, England, GBR |  | 2026-12-23 |
 | 94 | ⭐ Amazon | [Sr. Product Manager - Tech, Sponsored Ads (Emerging Markets)](https://www.amazon.jobs/en/jobs/10635033/sr-product-manager-tech-sponsored-ads-emerging-markets) | Bengaluru, Karnataka, IND |  | 2026-12-23 |
 | 94 | ⭐ Google | [Product Manager, Agentic, Customer Engagement](https://www.google.com/about/careers/applications/jobs/results/74246624301195974-product-manager-agentic-customer-engagement) | Hyderabad, Telangana, India |  | 2026-12-22 |
+| 93 | ⭐ Google | [Senior Product Manager, Google Workspace](https://www.google.com/about/careers/applications/jobs/results/73656942471324358-senior-product-manager-google-workspace) | New York, NY, USA; Boulder, CO, USA; Sunnyvale, CA, USA; Tor |  | 2026-12-23 |
+| 91 | 1Password | [Senior Product Manager](https://jobs.ashbyhq.com/1password/bc596750-1822-40d6-98d1-8c4ed926027c) | Remote (United States / Canada); Remote |  | 2026-12-23 |
 | 91 | Ebury | [Senior Product Manager - Money Flows](https://job-boards.eu.greenhouse.io/ebury/jobs/5087940101) | Singapore |  | 2026-12-23 |
 | 89 | ⭐ Amazon | [Senior Product Manager, Tech, Amazon Now ](https://www.amazon.jobs/en/jobs/10635114/senior-product-manager-tech-amazon-now) | Bengaluru, Karnataka, IND |  | 2026-12-22 |
 | 89 | Paddle | [Senior Product Manager (Seller Risk) ](https://jobs.ashbyhq.com/paddle/0c66bf21-3296-419c-aa5e-a689e3d8ba4e) | UK; Ireland; UK; Remote |  | 2026-12-22 |
@@ -297,50 +299,50 @@ _…and 59 more in data/jobs.json_
 
 | Source | Status | Jobs scanned | Matches |
 |---|---|---:|---:|
-| 1Password | ok | 60 | 1 |
+| 1Password | ok | 61 | 2 |
 | Adobe | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Adyen | ok | 196 | 2 |
 | Affirm | ok | 203 | 5 |
-| Agoda | ok | 300 | 8 |
+| Agoda | ok | 301 | 8 |
 | Airbnb | ok | 198 | 0 |
-| Airwallex | ok | 525 | 7 |
-| Amazon | ok | 177 | 92 |
-| Anthropic | ok | 737 | 0 |
+| Airwallex | ok | 524 | 7 |
+| Amazon | ok | 178 | 92 |
+| Anthropic | ok | 736 | 0 |
 | Apple | ok |  |  |
-| Asana | ok | 113 | 7 |
+| Asana | ok | 115 | 7 |
 | Atlassian | ok | 0 | 0 |
 | Bitpanda | ok | 18 | 3 |
 | Booking.com | ⚠️ URLError: <urlopen error [Errno -2] Name or service not known> (LinkedIn fallback queued) |  |  |
-| Brex | ok | 279 | 0 |
+| Brex | ok | 278 | 0 |
 | Canva | ok | 35 | 0 |
 | Celonis | ok | 249 | 1 |
-| Cloudflare | ok | 547 | 2 |
+| Cloudflare | ok | 543 | 2 |
 | Cohere | ok | 139 | 2 |
 | Cresta | ok | 57 | 0 |
-| Datadog | ok | 380 | 2 |
+| Datadog | ok | 379 | 2 |
 | Decagon | ok | 86 | 0 |
-| Deliveroo | ok | 182 | 11 |
+| Deliveroo | ok | 185 | 11 |
 | Delivery Hero | ok | 597 | 12 |
 | Deputy | ok | 1 | 0 |
 | Doctolib | ⚠️ HTTPError: HTTP Error 404: Not Found |  |  |
 | Ebury | ok | 181 | 8 |
-| Elastic | ok | 319 | 19 |
-| ElevenLabs | ok | 74 | 0 |
-| Expedia Group | ok | 57 | 8 |
-| Fivetran | ok | 174 | 0 |
+| Elastic | ok | 315 | 19 |
+| ElevenLabs | ok | 72 | 0 |
+| Expedia Group | ok | 56 | 8 |
+| Fivetran | ok | 172 | 0 |
 | Genesys | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Geotab | ok | 59 | 8 |
 | GetYourGuide | ⚠️ HTTPError: HTTP Error 404: Not Found |  |  |
-| GitLab | ok | 235 | 4 |
+| GitLab | ok | 241 | 4 |
 | GoCardless | ok | 27 | 0 |
-| Google | ok | 52 | 17 |
+| Google | ok | 52 | 18 |
 | Grab | ok | 406 | 9 |
 | Grafana Labs | ok | 97 | 6 |
-| Intercom | ok | 164 | 7 |
+| Intercom | ok | 165 | 7 |
 | JetBrains | ok | 6 | 0 |
 | Klarna | ok |  |  |
 | LINE MAN Wongnai | ok |  |  |
-| LinkedIn | ok | 176 | 0 |
+| LinkedIn | ok | 177 | 0 |
 | LinkedIn (all companies) | ok | 0 |  |
 | Lovable | ok | 72 | 4 |
 | Mastercard | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
@@ -349,49 +351,49 @@ _…and 59 more in data/jobs.json_
 | Meta | ok |  |  |
 | Microsoft | ok | 74 | 9 |
 | Moneybox | ok | 10 | 1 |
-| MongoDB | ok | 448 | 8 |
+| MongoDB | ok | 445 | 8 |
 | Monzo | ok | 63 | 1 |
 | N26 | ok | 19 | 0 |
 | Netflix | ⚠️ HTTPError: HTTP Error 429: TOO MANY REQUESTS |  |  |
-| New Relic | ok | 38 | 0 |
+| New Relic | ok | 39 | 0 |
 | Nium | ok | 39 | 4 |
-| Okta | ok | 328 | 4 |
-| OpenAI | ok | 888 | 0 |
+| Okta | ok | 326 | 4 |
+| OpenAI | ok | 885 | 0 |
 | Oyster | ok | 15 | 1 |
 | Paddle | ok | 12 | 1 |
 | Parloa | ok | 28 | 1 |
 | PayPal | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Payoneer | ok | 100 | 0 |
 | Pennylane | ok | 197 | 2 |
-| Qonto | ok | 55 | 3 |
+| Qonto | ok | 53 | 3 |
 | Razorpay | ok | 23 | 8 |
 | Revolut | ok |  |  |
 | Rubrik | ok | 235 | 1 |
-| Salesforce | ok | 301 | 1 |
-| Scale AI | ok | 151 | 4 |
+| Salesforce | ok | 300 | 1 |
+| Scale AI | ok | 147 | 4 |
 | ServiceNow | ok | 1 | 0 |
 | Shopee | ok |  |  |
 | Sierra | ok | 194 | 6 |
 | Snyk | ok | 38 | 1 |
 | Spotify | ok | 0 | 0 |
-| Stripe | ok | 724 | 17 |
+| Stripe | ok | 726 | 17 |
 | SumUp | ok | 312 | 2 |
 | Synthesia | ok | 14 | 0 |
 | Tide | ok | 89 | 5 |
-| Toast | ok | 311 | 6 |
+| Toast | ok | 310 | 6 |
 | Trustpilot | ok | 39 | 0 |
 | Twilio | ok | 110 | 0 |
 | Uber | ok |  |  |
 | Visa | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Wealthsimple | ok | 24 | 1 |
-| Wise | ok | 263 | 8 |
-| Wolt | ok | 185 | 2 |
+| Wise | ok | 256 | 7 |
+| Wolt | ok | 186 | 2 |
 | Xendit | ok | 16 | 4 |
 | Zalando | ok |  |  |
 | Zego | ok | 9 | 2 |
 | Zendesk | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
-| Zip | ok | 110 | 3 |
-| Zscaler | ok | 323 | 2 |
+| Zip | ok | 111 | 3 |
+| Zscaler | ok | 320 | 2 |
 | eBay | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | loveholidays | ok | 14 | 3 |
 | n8n | ok | 76 | 5 |
