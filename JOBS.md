@@ -1,6 +1,6 @@
 # SPM Job Radar
 
-_Updated 2026-12-24 03:24 UTC · 404 open matches · 8 new in the last 24h · 88/98 sources healthy_
+_Updated 2026-12-24 11:38 UTC · 405 open matches · 9 new in the last 24h · 88/98 sources healthy_
 
 Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa/relocation signal (±10) + freshness (10) + required experience (±) + domain fit with your background (up to 12). ⭐ = Tier-1 big tech. Full data: [`data/jobs.json`](data/jobs.json). How to use it: [PLAYBOOK.md](PLAYBOOK.md).
 
@@ -15,6 +15,7 @@ Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa
 | 91 | 1Password | [Senior Product Manager](https://jobs.ashbyhq.com/1password/bc596750-1822-40d6-98d1-8c4ed926027c) | Remote (United States / Canada); Remote |  | 2026-12-23 |
 | 91 | Ebury | [Senior Product Manager - Money Flows](https://job-boards.eu.greenhouse.io/ebury/jobs/5087940101) | Singapore |  | 2026-12-23 |
 | 86 | Wise | [Senior Product Manager - APAC Expansion](https://jobs.smartrecruiters.com/Wise/744000168670534) | Singapore, , Singapore |  | 2026-12-23 |
+| 68 | Meesho | [Product Manager II - Mall](https://jobs.lever.co/meesho/e7f700a1-9d17-4cd5-ba42-1a6c3a8dbe3a) | Bangalore, Karnataka |  | 2026-12-24 |
 | 58 | Meesho | [Product Manager II - Ranking](https://jobs.lever.co/meesho/9205b29b-1f94-46b9-93b9-585cb0aebcd9) | Bangalore, Karnataka |  | 2026-12-16 |
 
 ## UK — 82 open
@@ -209,7 +210,7 @@ _…and 49 more in data/jobs.json_
 | 48 | Airwallex | [Staff/Senior Product Manager (0-1 Billing)](https://jobs.ashbyhq.com/airwallex/2a471f31-9cc8-4ab5-9f6c-921fc1f137d6) | SG - Singapore; Singapore |  | 2026-01-28 |
 | 42 | Visa | [Director, Product Manager AI and Innovation, Asia Pacific](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/SG---Singapore/Director--Innovation--Asia-Pacific_REF087222W-1) | SG - Singapore |  | 2026-11-27 |
 
-## India — 117 open
+## India — 118 open
 
 | Score | Company | Role | Location | Visa | Posted |
 |---:|---|---|---|---|---|
@@ -274,7 +275,7 @@ _…and 49 more in data/jobs.json_
 | 77 | Toast | [Senior Product Manager, New Ventures](https://careers.toasttab.com/jobs?gh_jid=8428702) | Bengaluru |  | 2026-12-11 |
 | 77 | Visa | [Sr Product Manager](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Sr-Product-Manager_REF090037W-1) | IN - Bengaluru, India |  | 2026-11-18 |
 
-_…and 57 more in data/jobs.json_
+_…and 58 more in data/jobs.json_
 
 <details><summary>Source health</summary>
 
@@ -282,12 +283,12 @@ _…and 57 more in data/jobs.json_
 |---|---|---:|---:|
 | 1Password | ok | 61 | 2 |
 | Adobe | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
-| Adyen | ok | 196 | 2 |
+| Adyen | ok | 194 | 1 |
 | Affirm | ok | 203 | 5 |
-| Agoda | ok | 301 | 8 |
+| Agoda | ok | 296 | 8 |
 | Airbnb | ok | 198 | 0 |
-| Airwallex | ok | 522 | 6 |
-| Amazon | ok | 178 | 92 |
+| Airwallex | ok | 527 | 6 |
+| Amazon | ok | 179 | 92 |
 | Anthropic | ok | 736 | 0 |
 | Apple | ok |  |  |
 | Asana | ok | 118 | 7 |
@@ -295,86 +296,86 @@ _…and 57 more in data/jobs.json_
 | Bitpanda | ok | 18 | 3 |
 | Booking.com | ⚠️ URLError: <urlopen error [Errno -2] Name or service not known> (LinkedIn fallback queued) |  |  |
 | Brex | ok | 278 | 0 |
-| Canva | ok | 35 | 0 |
+| Canva | ok | 29 | 0 |
 | Celonis | ok | 249 | 1 |
 | Cloudflare | ok | 544 | 2 |
 | Cohere | ok | 139 | 2 |
 | Cresta | ok | 57 | 0 |
 | Datadog | ok | 379 | 2 |
 | Decagon | ok | 86 | 0 |
-| Deliveroo | ok | 185 | 11 |
-| Delivery Hero | ok | 597 | 12 |
+| Deliveroo | ok | 182 | 11 |
+| Delivery Hero | ok | 600 | 12 |
 | Deputy | ok | 1 | 0 |
 | Doctolib | ⚠️ HTTPError: HTTP Error 404: Not Found |  |  |
-| Ebury | ok | 181 | 8 |
-| Elastic | ok | 315 | 19 |
+| Ebury | ok | 182 | 8 |
+| Elastic | ok | 316 | 19 |
 | ElevenLabs | ok | 70 | 0 |
-| Expedia Group | ok | 57 | 8 |
-| Fivetran | ok | 172 | 0 |
+| Expedia Group | ok | 55 | 8 |
+| Fivetran | ok | 171 | 0 |
 | Genesys | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Geotab | ok | 59 | 8 |
 | GetYourGuide | ⚠️ HTTPError: HTTP Error 404: Not Found |  |  |
-| GitLab | ok | 242 | 4 |
+| GitLab | ok | 245 | 4 |
 | GoCardless | ok | 27 | 0 |
 | Google | ok | 52 | 18 |
-| Grab | ok | 406 | 9 |
+| Grab | ok | 407 | 9 |
 | Grafana Labs | ok | 97 | 6 |
 | Intercom | ok | 166 | 7 |
 | JetBrains | ok | 6 | 0 |
 | Klarna | ok |  |  |
 | LINE MAN Wongnai | ok |  |  |
-| LinkedIn | ok | 176 | 0 |
+| LinkedIn | ok | 174 | 0 |
 | LinkedIn (all companies) | ok | 0 |  |
 | Lovable | ok | 71 | 4 |
 | Mastercard | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
-| Meesho | ok | 63 | 4 |
+| Meesho | ok | 63 | 5 |
 | Mentimeter | ok | 17 | 1 |
 | Meta | ok |  |  |
-| Microsoft | ok | 74 | 9 |
+| Microsoft | ok | 74 | 8 |
 | Moneybox | ok | 10 | 1 |
-| MongoDB | ok | 445 | 8 |
-| Monzo | ok | 62 | 1 |
-| N26 | ok | 19 | 0 |
+| MongoDB | ok | 444 | 8 |
+| Monzo | ok | 63 | 1 |
+| N26 | ok | 17 | 0 |
 | Netflix | ok | 166 | 1 |
-| New Relic | ok | 39 | 0 |
+| New Relic | ok | 36 | 0 |
 | Nium | ok | 39 | 4 |
-| Okta | ok | 327 | 4 |
+| Okta | ok | 323 | 3 |
 | OpenAI | ok | 885 | 0 |
 | Oyster | ok | 15 | 1 |
 | Paddle | ok | 12 | 1 |
-| Parloa | ok | 28 | 1 |
+| Parloa | ok | 26 | 1 |
 | PayPal | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
-| Payoneer | ok | 104 | 0 |
-| Pennylane | ok | 197 | 2 |
+| Payoneer | ok | 103 | 0 |
+| Pennylane | ok | 196 | 2 |
 | Qonto | ok | 53 | 3 |
-| Razorpay | ok | 23 | 8 |
+| Razorpay | ok | 21 | 8 |
 | Revolut | ok |  |  |
-| Rubrik | ok | 235 | 1 |
-| Salesforce | ok | 300 | 1 |
-| Scale AI | ok | 147 | 4 |
+| Rubrik | ok | 236 | 1 |
+| Salesforce | ok | 301 | 1 |
+| Scale AI | ok | 145 | 4 |
 | ServiceNow | ok | 1 | 0 |
 | Shopee | ok |  |  |
 | Sierra | ok | 195 | 6 |
 | Snyk | ok | 38 | 1 |
 | Spotify | ok | 0 | 0 |
-| Stripe | ok | 726 | 17 |
+| Stripe | ok | 725 | 17 |
 | SumUp | ok | 312 | 2 |
 | Synthesia | ok | 14 | 0 |
-| Tide | ok | 89 | 5 |
-| Toast | ok | 310 | 6 |
-| Trustpilot | ok | 39 | 0 |
+| Tide | ok | 84 | 5 |
+| Toast | ok | 306 | 6 |
+| Trustpilot | ok | 37 | 0 |
 | Twilio | ok | 110 | 0 |
 | Uber | ok |  |  |
 | Visa | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Wealthsimple | ok | 24 | 1 |
-| Wise | ok | 255 | 7 |
-| Wolt | ok | 186 | 2 |
+| Wise | ok | 254 | 7 |
+| Wolt | ok | 190 | 2 |
 | Xendit | ok | 17 | 4 |
 | Zalando | ok |  |  |
 | Zego | ok | 9 | 2 |
 | Zendesk | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Zip | ok | 111 | 3 |
-| Zscaler | ok | 320 | 2 |
+| Zscaler | ok | 321 | 2 |
 | eBay | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | loveholidays | ok | 14 | 3 |
 | n8n | ok | 76 | 5 |
