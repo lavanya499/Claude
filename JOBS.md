@@ -1,6 +1,6 @@
 # SPM Job Radar
 
-_Updated 2026-12-24 11:38 UTC · 405 open matches · 9 new in the last 24h · 88/98 sources healthy_
+_Updated 2026-12-24 18:52 UTC · 407 open matches · 11 new in the last 24h · 87/98 sources healthy_
 
 Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa/relocation signal (±10) + freshness (10) + required experience (±) + domain fit with your background (up to 12). ⭐ = Tier-1 big tech. Full data: [`data/jobs.json`](data/jobs.json). How to use it: [PLAYBOOK.md](PLAYBOOK.md).
 
@@ -15,6 +15,8 @@ Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa
 | 91 | 1Password | [Senior Product Manager](https://jobs.ashbyhq.com/1password/bc596750-1822-40d6-98d1-8c4ed926027c) | Remote (United States / Canada); Remote |  | 2026-12-23 |
 | 91 | Ebury | [Senior Product Manager - Money Flows](https://job-boards.eu.greenhouse.io/ebury/jobs/5087940101) | Singapore |  | 2026-12-23 |
 | 86 | Wise | [Senior Product Manager - APAC Expansion](https://jobs.smartrecruiters.com/Wise/744000168670534) | Singapore, , Singapore |  | 2026-12-23 |
+| 73 | Intercom | [Staff Forward Deployed Product Manager](https://job-boards.greenhouse.io/intercom/jobs/8508873) | Sydney, Australia |  | 2026-12-24 |
+| 71 | Pennylane | [Group Product Manager 🇫🇷](https://jobs.ashbyhq.com/pennylane/5887bbb6-42fe-4405-8775-67dfa4f21407) | All France (remote); France; Remote |  | 2026-12-22 |
 | 68 | Meesho | [Product Manager II - Mall](https://jobs.lever.co/meesho/e7f700a1-9d17-4cd5-ba42-1a6c3a8dbe3a) | Bangalore, Karnataka |  | 2026-12-24 |
 | 58 | Meesho | [Product Manager II - Ranking](https://jobs.lever.co/meesho/9205b29b-1f94-46b9-93b9-585cb0aebcd9) | Bangalore, Karnataka |  | 2026-12-16 |
 
@@ -85,7 +87,7 @@ Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa
 
 _…and 22 more in data/jobs.json_
 
-## Europe — 109 open
+## Europe — 110 open
 
 | Score | Company | Role | Location | Visa | Posted |
 |---:|---|---|---|---|---|
@@ -150,15 +152,16 @@ _…and 22 more in data/jobs.json_
 | 77 | Ebury | [Senior FX Product Manager - Hedging Conversion](https://job-boards.eu.greenhouse.io/ebury/jobs/5017220101) | Madrid |  | 2026-10-27 |
 | 77 | Geotab | [Senior Product Manager, Vehicle Data (Regional Growth) – EMEA](https://job-boards.greenhouse.io/geotab/jobs/5369444008) | Berlin, Germany - Germany |  | 2026-10-21 |
 
-_…and 49 more in data/jobs.json_
+_…and 50 more in data/jobs.json_
 
-## Australia — 4 open
+## Australia — 5 open
 
 | Score | Company | Role | Location | Visa | Posted |
 |---:|---|---|---|---|---|
 | 92 | ⭐ Google | [Regional Product Lead, YouTube](https://www.google.com/about/careers/applications/jobs/results/131563478262391494-regional-product-lead-youtube) | Sydney NSW, Australia |  | 2026-12-21 |
 | 91 | ⭐ Amazon | [Sr Product Manager, Technical, AWS Forward Deployed Engineering (FDE)](https://www.amazon.jobs/en/jobs/10606807/sr-product-manager-technical-aws-forward-deployed-engineering-fde) | Melbourne, Victoria, AUS |  | 2026-11-19 |
 | 84 | Ebury | [Senior Product Manager - API](https://job-boards.eu.greenhouse.io/ebury/jobs/5078949101) | Sydney |  | 2026-12-18 |
+| 73 | Intercom | [Staff Forward Deployed Product Manager](https://job-boards.greenhouse.io/intercom/jobs/8508873) | Sydney, Australia |  | 2026-12-24 |
 | 68 | Airwallex | [Staff Product Manager, Yield](https://jobs.ashbyhq.com/airwallex/a4c847b0-1867-4154-ab61-4dfe9a1ddaec) | AU - Sydney; Australia; Remote |  | 2026-04-09 |
 
 ## Thailand — 9 open
@@ -284,10 +287,10 @@ _…and 58 more in data/jobs.json_
 | 1Password | ok | 61 | 2 |
 | Adobe | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Adyen | ok | 194 | 1 |
-| Affirm | ok | 203 | 5 |
+| Affirm | ok | 202 | 5 |
 | Agoda | ok | 296 | 8 |
 | Airbnb | ok | 198 | 0 |
-| Airwallex | ok | 527 | 6 |
+| Airwallex | ok | 526 | 6 |
 | Amazon | ok | 179 | 92 |
 | Anthropic | ok | 736 | 0 |
 | Apple | ok |  |  |
@@ -295,89 +298,89 @@ _…and 58 more in data/jobs.json_
 | Atlassian | ok | 0 | 0 |
 | Bitpanda | ok | 18 | 3 |
 | Booking.com | ⚠️ URLError: <urlopen error [Errno -2] Name or service not known> (LinkedIn fallback queued) |  |  |
-| Brex | ok | 278 | 0 |
+| Brex | ok | 282 | 0 |
 | Canva | ok | 29 | 0 |
 | Celonis | ok | 249 | 1 |
-| Cloudflare | ok | 544 | 2 |
-| Cohere | ok | 139 | 2 |
+| Cloudflare | ok | 543 | 2 |
+| Cohere | ok | 140 | 2 |
 | Cresta | ok | 57 | 0 |
-| Datadog | ok | 379 | 2 |
-| Decagon | ok | 86 | 0 |
+| Datadog | ok | 378 | 2 |
+| Decagon | ok | 87 | 0 |
 | Deliveroo | ok | 182 | 11 |
-| Delivery Hero | ok | 600 | 12 |
+| Delivery Hero | ok | 599 | 12 |
 | Deputy | ok | 1 | 0 |
 | Doctolib | ⚠️ HTTPError: HTTP Error 404: Not Found |  |  |
-| Ebury | ok | 182 | 8 |
+| Ebury | ok | 185 | 8 |
 | Elastic | ok | 316 | 19 |
-| ElevenLabs | ok | 70 | 0 |
+| ElevenLabs | ok | 69 | 0 |
 | Expedia Group | ok | 55 | 8 |
-| Fivetran | ok | 171 | 0 |
+| Fivetran | ok | 170 | 0 |
 | Genesys | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
-| Geotab | ok | 59 | 8 |
+| Geotab | ok | 63 | 8 |
 | GetYourGuide | ⚠️ HTTPError: HTTP Error 404: Not Found |  |  |
-| GitLab | ok | 245 | 4 |
+| GitLab | ok | 246 | 4 |
 | GoCardless | ok | 27 | 0 |
-| Google | ok | 52 | 18 |
+| Google | ok | 51 | 18 |
 | Grab | ok | 407 | 9 |
 | Grafana Labs | ok | 97 | 6 |
-| Intercom | ok | 166 | 7 |
+| Intercom | ok | 168 | 8 |
 | JetBrains | ok | 6 | 0 |
 | Klarna | ok |  |  |
 | LINE MAN Wongnai | ok |  |  |
-| LinkedIn | ok | 174 | 0 |
+| LinkedIn | ok | 173 | 0 |
 | LinkedIn (all companies) | ok | 0 |  |
-| Lovable | ok | 71 | 4 |
+| Lovable | ok | 72 | 4 |
 | Mastercard | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Meesho | ok | 63 | 5 |
 | Mentimeter | ok | 17 | 1 |
 | Meta | ok |  |  |
 | Microsoft | ok | 74 | 8 |
 | Moneybox | ok | 10 | 1 |
-| MongoDB | ok | 444 | 8 |
+| MongoDB | ok | 441 | 8 |
 | Monzo | ok | 63 | 1 |
 | N26 | ok | 17 | 0 |
 | Netflix | ok | 166 | 1 |
-| New Relic | ok | 36 | 0 |
+| New Relic | ok | 35 | 0 |
 | Nium | ok | 39 | 4 |
-| Okta | ok | 323 | 3 |
-| OpenAI | ok | 885 | 0 |
+| Okta | ok | 318 | 3 |
+| OpenAI | ok | 877 | 0 |
 | Oyster | ok | 15 | 1 |
 | Paddle | ok | 12 | 1 |
 | Parloa | ok | 26 | 1 |
 | PayPal | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
-| Payoneer | ok | 103 | 0 |
-| Pennylane | ok | 196 | 2 |
-| Qonto | ok | 53 | 3 |
-| Razorpay | ok | 21 | 8 |
+| Payoneer | ok | 107 | 0 |
+| Pennylane | ok | 200 | 3 |
+| Qonto | ok | 52 | 3 |
+| Razorpay | ok | 20 | 8 |
 | Revolut | ok |  |  |
-| Rubrik | ok | 236 | 1 |
-| Salesforce | ok | 301 | 1 |
+| Rubrik | ok | 234 | 1 |
+| Salesforce | ⚠️ URLError: <urlopen error [Errno 104] Connection reset by peer> |  |  |
 | Scale AI | ok | 145 | 4 |
 | ServiceNow | ok | 1 | 0 |
 | Shopee | ok |  |  |
 | Sierra | ok | 195 | 6 |
 | Snyk | ok | 38 | 1 |
 | Spotify | ok | 0 | 0 |
-| Stripe | ok | 725 | 17 |
+| Stripe | ok | 724 | 17 |
 | SumUp | ok | 312 | 2 |
 | Synthesia | ok | 14 | 0 |
 | Tide | ok | 84 | 5 |
-| Toast | ok | 306 | 6 |
+| Toast | ok | 307 | 6 |
 | Trustpilot | ok | 37 | 0 |
-| Twilio | ok | 110 | 0 |
+| Twilio | ok | 111 | 0 |
 | Uber | ok |  |  |
 | Visa | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Wealthsimple | ok | 24 | 1 |
-| Wise | ok | 254 | 7 |
+| Wise | ok | 253 | 7 |
 | Wolt | ok | 190 | 2 |
 | Xendit | ok | 17 | 4 |
 | Zalando | ok |  |  |
 | Zego | ok | 9 | 2 |
 | Zendesk | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
-| Zip | ok | 111 | 3 |
-| Zscaler | ok | 321 | 2 |
+| Zip | ok | 112 | 3 |
+| Zscaler | ok | 320 | 2 |
 | eBay | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | loveholidays | ok | 14 | 3 |
-| n8n | ok | 76 | 5 |
+| n8n | ok | 75 | 5 |
 
 </details>
