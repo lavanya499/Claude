@@ -1,16 +1,34 @@
 {
-"blocked_until": "2026-12-23T22:51Z",
+"blocked_until": "2026-12-24T03:14Z",
 "health": {
-"calls": 5,
-"cards": 40,
+"calls": 9,
+"cards": 75,
 "errors": 1,
 "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-"new": 22,
+"new": 41,
 "rate_limited": true,
-"requests": 5,
+"requests": 9,
 "window_min": 1440
 },
 "jobs": {
+"4098519687": {
+"company": "LogiNext",
+"dup": false,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4098519687",
+"level": "senior",
+"location": "Mumbai, Maharashtra, India",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T05:35Z",
+"regions": [
+"India"
+],
+"score": 63,
+"tier": 3,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4098519687/",
+"visa": ""
+},
 "4242475871": {
 "company": "Fever",
 "dup": false,
@@ -227,6 +245,24 @@
 "tier": 3,
 "title": "Product Manager Payroll Integrations",
 "url": "https://www.linkedin.com/jobs/view/4401721803/",
+"visa": ""
+},
+"4406589461": {
+"company": "Hopper",
+"dup": false,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4406589461",
+"level": "reach",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T11:35Z",
+"regions": [
+"Canada"
+],
+"score": 55,
+"tier": 3,
+"title": "Principal Product Manager, HTS API Marketplace",
+"url": "https://www.linkedin.com/jobs/view/4406589461/",
 "visa": ""
 },
 "4408775770": {
@@ -842,6 +878,24 @@
 "url": "https://www.linkedin.com/jobs/view/4451117643/",
 "visa": ""
 },
+"4451261770": {
+"company": "Okta",
+"dup": true,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4451261770",
+"level": "senior",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T15:35Z",
+"regions": [
+"Canada"
+],
+"score": 87,
+"tier": 1,
+"title": "Senior Product Manager, Auth0 AI and Identity Products (Auth0)",
+"url": "https://www.linkedin.com/jobs/view/4451261770/",
+"visa": ""
+},
 "4452393629": {
 "company": "BizAway",
 "dup": false,
@@ -1001,6 +1055,24 @@
 "tier": 3,
 "title": "Talent Product Owner - Skills - Associate Director",
 "url": "https://www.linkedin.com/jobs/view/4459971122/",
+"visa": ""
+},
+"4460462855": {
+"company": "ByteDance",
+"dup": false,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4460462855",
+"level": "senior",
+"location": "Dubai, Dubai, United Arab Emirates",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T07:34Z",
+"regions": [
+"Gulf"
+],
+"score": 70,
+"tier": 3,
+"title": "Corporate Information Systems - AI Vertical Team - Senior Product Manager - CIS",
+"url": "https://www.linkedin.com/jobs/view/4460462855/",
 "visa": ""
 },
 "4461182747": {
@@ -1450,6 +1522,24 @@
 "tier": 3,
 "title": "Payments - Regional Receivables & Country Product Manager - Vice President",
 "url": "https://www.linkedin.com/jobs/view/4471690189/",
+"visa": ""
+},
+"4471720894": {
+"company": "Radiometer",
+"dup": false,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4471720894",
+"level": "unlevelled",
+"location": "Dubai, Dubai, United Arab Emirates",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T17:34Z",
+"regions": [
+"Gulf"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager — Blood Gas & Immunoassay, MENA",
+"url": "https://www.linkedin.com/jobs/view/4471720894/",
 "visa": ""
 },
 "4472071957": {
@@ -2663,6 +2753,24 @@
 "url": "https://www.linkedin.com/jobs/view/4487435386/",
 "visa": ""
 },
+"4487496929": {
+"company": "Clarios",
+"dup": false,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4487496929",
+"level": "senior",
+"location": "Riyadh, Saudi Arabia",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T13:35Z",
+"regions": [
+"Gulf"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager META",
+"url": "https://www.linkedin.com/jobs/view/4487496929/",
+"visa": ""
+},
 "4487504082": {
 "company": "Fin",
 "dup": false,
@@ -3237,6 +3345,24 @@
 "tier": 3,
 "title": "Senior Technical Product Manager - Core Data Platform",
 "url": "https://www.linkedin.com/jobs/view/4493465248/",
+"visa": ""
+},
+"4493635156": {
+"company": "U.S. Bank",
+"dup": false,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4493635156",
+"level": "unlevelled",
+"location": "Chennai, Tamil Nadu, India",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T10:35Z",
+"regions": [
+"India"
+],
+"score": 47,
+"tier": 3,
+"title": "Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4493635156/",
 "visa": ""
 },
 "4493823747": {
@@ -3850,6 +3976,42 @@
 "tier": 3,
 "title": "Senior Product Owner - Server Infrastructuur en Dataopslag",
 "url": "https://www.linkedin.com/jobs/view/4495099251/",
+"visa": ""
+},
+"4495128401": {
+"company": "OpenText",
+"dup": false,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4495128401",
+"level": "senior",
+"location": "Waterloo, Ontario, Canada",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T16:35Z",
+"regions": [
+"Canada"
+],
+"score": 67,
+"tier": 3,
+"title": "Sr. Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4495128401/",
+"visa": ""
+},
+"4495155861": {
+"company": "Delivery Hero",
+"dup": true,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4495155861",
+"level": "reach",
+"location": "Dubai, Dubai, United Arab Emirates",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T13:34Z",
+"regions": [
+"Gulf"
+],
+"score": 67,
+"tier": 2,
+"title": "Principal Product Manager - Network & Supply Chain",
+"url": "https://www.linkedin.com/jobs/view/4495155861/",
 "visa": ""
 },
 "4495233088": {
@@ -4519,6 +4681,24 @@
 "url": "https://www.linkedin.com/jobs/view/4496627858/",
 "visa": ""
 },
+"4496673512": {
+"company": "Autodesk",
+"dup": false,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4496673512",
+"level": "senior",
+"location": "Ontario, Canada",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T09:35Z",
+"regions": [
+"Canada"
+],
+"score": 67,
+"tier": 3,
+"title": "Senior Product Manager, AI/ML Platform",
+"url": "https://www.linkedin.com/jobs/view/4496673512/",
+"visa": ""
+},
 "4496697689": {
 "company": "Veeva Systems",
 "dup": false,
@@ -4607,6 +4787,60 @@
 "tier": 3,
 "title": "Product Owner Surface Automation",
 "url": "https://www.linkedin.com/jobs/view/4496924035/",
+"visa": ""
+},
+"4497007099": {
+"company": "Johnson & Johnson MedTech",
+"dup": false,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4497007099",
+"level": "unlevelled",
+"location": "Dubai, Dubai, United Arab Emirates",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T13:34Z",
+"regions": [
+"Gulf"
+],
+"score": 54,
+"tier": 3,
+"title": "J&J Electrophysiology - Field Product Manager, Emerging Markets",
+"url": "https://www.linkedin.com/jobs/view/4497007099/",
+"visa": ""
+},
+"4497038532": {
+"company": "Myntra",
+"dup": false,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4497038532",
+"level": "unlevelled",
+"location": "Bengaluru, Karnataka, India",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T18:35Z",
+"regions": [
+"India"
+],
+"score": 47,
+"tier": 3,
+"title": "Product Manager 3",
+"url": "https://www.linkedin.com/jobs/view/4497038532/",
+"visa": ""
+},
+"4497266433": {
+"company": "Warner Music Group",
+"dup": false,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4497266433",
+"level": "unlevelled",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T17:35Z",
+"regions": [
+"Canada"
+],
+"score": 55,
+"tier": 3,
+"title": "Product Manager, Finance Platform & Automation",
+"url": "https://www.linkedin.com/jobs/view/4497266433/",
 "visa": ""
 },
 "4497299883": {
@@ -4699,6 +4933,24 @@
 "url": "https://www.linkedin.com/jobs/view/4497608755/",
 "visa": ""
 },
+"4497608765": {
+"company": "Payward",
+"dup": false,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4497608765",
+"level": "mid",
+"location": "United Arab Emirates",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T13:34Z",
+"regions": [
+"Gulf"
+],
+"score": 62,
+"tier": 3,
+"title": "Product Manager II - Financial Crime Operations",
+"url": "https://www.linkedin.com/jobs/view/4497608765/",
+"visa": ""
+},
 "4497609731": {
 "company": "Payward",
 "dup": false,
@@ -4733,6 +4985,24 @@
 "tier": 3,
 "title": "Product Manager II - Financial Crime Operations",
 "url": "https://www.linkedin.com/jobs/view/4497612535/",
+"visa": ""
+},
+"4497616373": {
+"company": "Payward",
+"dup": false,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4497616373",
+"level": "senior",
+"location": "United Arab Emirates",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T11:34Z",
+"regions": [
+"Gulf"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager - Social Networking",
+"url": "https://www.linkedin.com/jobs/view/4497616373/",
 "visa": ""
 },
 "4497678594": {
@@ -7262,6 +7532,42 @@
 "url": "https://www.linkedin.com/jobs/view/4503562840/",
 "visa": ""
 },
+"4503563980": {
+"company": "dnata Travel Group",
+"dup": false,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4503563980",
+"level": "unlevelled",
+"location": "Dubai, Dubai, United Arab Emirates",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T08:34Z",
+"regions": [
+"Gulf"
+],
+"score": 54,
+"tier": 3,
+"title": "Technical Product Manager - dnata Travel",
+"url": "https://www.linkedin.com/jobs/view/4503563980/",
+"visa": ""
+},
+"4503593956": {
+"company": "Al Maryah Community Bank",
+"dup": false,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4503593956",
+"level": "unlevelled",
+"location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T12:34Z",
+"regions": [
+"Gulf"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager – Corporate Banking",
+"url": "https://www.linkedin.com/jobs/view/4503593956/",
+"visa": ""
+},
 "4503614963": {
 "company": "OneMD",
 "dup": false,
@@ -7625,6 +7931,24 @@
 "url": "https://www.linkedin.com/jobs/view/4503800405/",
 "visa": ""
 },
+"4503812390": {
+"company": "Grexa AI",
+"dup": false,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4503812390",
+"level": "unlevelled",
+"location": "Navi Mumbai, Maharashtra, India",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T13:35Z",
+"regions": [
+"India"
+],
+"score": 47,
+"tier": 3,
+"title": "Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4503812390/",
+"visa": ""
+},
 "4503818939": {
 "company": "QSR Brands",
 "dup": false,
@@ -7660,6 +7984,60 @@
 "tier": 3,
 "title": "[IPD] Product Manager - Power Quality, UPS & Busduct System",
 "url": "https://www.linkedin.com/jobs/view/4503825635/",
+"visa": ""
+},
+"4503847579": {
+"company": "Mumzworld.com",
+"dup": false,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4503847579",
+"level": "senior",
+"location": "Bengaluru, Karnataka, India",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T22:35Z",
+"regions": [
+"India"
+],
+"score": 63,
+"tier": 3,
+"title": "Senior Product Manager – Data",
+"url": "https://www.linkedin.com/jobs/view/4503847579/",
+"visa": ""
+},
+"4503871020": {
+"company": "Google",
+"dup": true,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4503871020",
+"level": "senior",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T23:35Z",
+"regions": [
+"Canada"
+],
+"score": 87,
+"tier": 1,
+"title": "Senior Product Manager, Google Workspace",
+"url": "https://www.linkedin.com/jobs/view/4503871020/",
+"visa": ""
+},
+"4503874072": {
+"company": "nesto",
+"dup": false,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4503874072",
+"level": "senior",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-24T00:35Z",
+"regions": [
+"Canada"
+],
+"score": 67,
+"tier": 3,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4503874072/",
 "visa": ""
 },
 "4503924744": {
@@ -9992,6 +10370,24 @@
 "url": "https://www.linkedin.com/jobs/view/4504635384/",
 "visa": ""
 },
+"4504635825": {
+"company": "Autodesk",
+"dup": false,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4504635825",
+"level": "senior",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T05:35Z",
+"regions": [
+"Canada"
+],
+"score": 67,
+"tier": 3,
+"title": "Senior Product Manager, Trusted AI",
+"url": "https://www.linkedin.com/jobs/view/4504635825/",
+"visa": ""
+},
 "4504641289": {
 "company": "Certis",
 "dup": false,
@@ -10029,6 +10425,24 @@
 "url": "https://www.linkedin.com/jobs/view/4504644408/",
 "visa": ""
 },
+"4504644505": {
+"company": "Autodesk",
+"dup": false,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4504644505",
+"level": "senior",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T05:35Z",
+"regions": [
+"Canada"
+],
+"score": 67,
+"tier": 3,
+"title": "Senior Product Manager, Trusted AI",
+"url": "https://www.linkedin.com/jobs/view/4504644505/",
+"visa": ""
+},
 "4504647750": {
 "company": "Stanbroke",
 "dup": false,
@@ -10045,6 +10459,42 @@
 "tier": 3,
 "title": "Software Product Owner",
 "url": "https://www.linkedin.com/jobs/view/4504647750/",
+"visa": ""
+},
+"4504656198": {
+"company": "Responsive",
+"dup": false,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4504656198",
+"level": "senior",
+"location": "Bengaluru, Karnataka, India",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T06:35Z",
+"regions": [
+"India"
+],
+"score": 63,
+"tier": 3,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4504656198/",
+"visa": ""
+},
+"4504656243": {
+"company": "JiBe ERP",
+"dup": false,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4504656243",
+"level": "unlevelled",
+"location": "Mumbai, Maharashtra, India",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T06:35Z",
+"regions": [
+"India"
+],
+"score": 47,
+"tier": 3,
+"title": "Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4504656243/",
 "visa": ""
 },
 "4504657027": {
@@ -10153,6 +10603,42 @@
 "tier": 3,
 "title": "Product Manager Tech & AI",
 "url": "https://www.linkedin.com/jobs/view/4504667300/",
+"visa": ""
+},
+"4504670518": {
+"company": "Backbase",
+"dup": false,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4504670518",
+"level": "senior",
+"location": "Hyderabad, Telangana, India",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T11:35Z",
+"regions": [
+"India"
+],
+"score": 63,
+"tier": 3,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4504670518/",
+"visa": ""
+},
+"4504674215": {
+"company": "Oracle",
+"dup": false,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4504674215",
+"level": "senior",
+"location": "Hyderabad, Telangana, India",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T10:35Z",
+"regions": [
+"India"
+],
+"score": 63,
+"tier": 3,
+"title": "Senior Product Manager (ERP-Manufacturing)",
+"url": "https://www.linkedin.com/jobs/view/4504674215/",
 "visa": ""
 },
 "4504677497": {
@@ -10523,7 +11009,7 @@
 "id": "4504898297",
 "level": "senior",
 "location": "Markham, Ontario, Canada",
-"posted": "2026-12-21",
+"posted": "2026-12-23",
 "posted_ts": "2026-12-21T22:31Z",
 "regions": [
 "Canada"
@@ -10570,6 +11056,42 @@
 "url": "https://www.linkedin.com/jobs/view/4504901548/",
 "visa": ""
 },
+"4504905748": {
+"company": "Teradata",
+"dup": false,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4504905748",
+"level": "reach",
+"location": "Hyderabad, Telangana, India",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T18:35Z",
+"regions": [
+"India"
+],
+"score": 47,
+"tier": 3,
+"title": "Senior Staff Product Manager, AI Infrastructure",
+"url": "https://www.linkedin.com/jobs/view/4504905748/",
+"visa": ""
+},
+"4504919151": {
+"company": "Teradata",
+"dup": false,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4504919151",
+"level": "reach",
+"location": "Pune/Pimpri-Chinchwad Area",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T18:35Z",
+"regions": [
+"India"
+],
+"score": 47,
+"tier": 3,
+"title": "Senior Staff Product Manager, AI Infrastructure",
+"url": "https://www.linkedin.com/jobs/view/4504919151/",
+"visa": ""
+},
 "4504930324": {
 "company": "affix",
 "dup": false,
@@ -10586,6 +11108,24 @@
 "tier": 3,
 "title": "Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4504930324/",
+"visa": ""
+},
+"4504934771": {
+"company": "New Zealand Customs Service",
+"dup": false,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4504934771",
+"level": "unlevelled",
+"location": "Wellington, Wellington, New Zealand",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T23:35Z",
+"regions": [
+"New Zealand"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Owner Digital Workplace Systems",
+"url": "https://www.linkedin.com/jobs/view/4504934771/",
 "visa": ""
 },
 "4505120488": {
@@ -11435,6 +11975,24 @@
 "url": "https://www.linkedin.com/jobs/view/4505613242/",
 "visa": ""
 },
+"4505617320": {
+"company": "Foodhub",
+"dup": false,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4505617320",
+"level": "unlevelled",
+"location": "Chennai, Tamil Nadu, India",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T03:35Z",
+"regions": [
+"India"
+],
+"score": 47,
+"tier": 3,
+"title": "Product Manager - POS & Restaurant Tech (AI-First)",
+"url": "https://www.linkedin.com/jobs/view/4505617320/",
+"visa": ""
+},
 "4505690818": {
 "company": "Commonwealth Bank",
 "dup": false,
@@ -11470,6 +12028,78 @@
 "tier": 3,
 "title": "Senior Product Manager - Motors",
 "url": "https://www.linkedin.com/jobs/view/4505920933/",
+"visa": ""
+},
+"4505928840": {
+"company": "Meesho",
+"dup": true,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4505928840",
+"level": "mid",
+"location": "Bengaluru, Karnataka, India",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T12:35Z",
+"regions": [
+"India"
+],
+"score": 64,
+"tier": 2,
+"title": "Product Manager II - Ranking",
+"url": "https://www.linkedin.com/jobs/view/4505928840/",
+"visa": ""
+},
+"4505933519": {
+"company": "McKesson",
+"dup": false,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4505933519",
+"level": "senior",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T12:35Z",
+"regions": [
+"Canada"
+],
+"score": 67,
+"tier": 3,
+"title": "Sr. Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4505933519/",
+"visa": ""
+},
+"4505933867": {
+"company": "Dozee",
+"dup": false,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4505933867",
+"level": "senior",
+"location": "Bengaluru, Karnataka, India",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T13:35Z",
+"regions": [
+"India"
+],
+"score": 63,
+"tier": 3,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4505933867/",
+"visa": ""
+},
+"4505936582": {
+"company": "Visa",
+"dup": true,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4505936582",
+"level": "senior",
+"location": "Bengaluru, Karnataka, India",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T12:35Z",
+"regions": [
+"India"
+],
+"score": 76,
+"tier": 2,
+"title": "Sr. Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4505936582/",
 "visa": ""
 },
 "4505953934": {
@@ -11524,6 +12154,24 @@
 "tier": 3,
 "title": "Senior Product Manager - Purchase Experience (Real Estate)",
 "url": "https://www.linkedin.com/jobs/view/4505957872/",
+"visa": ""
+},
+"4505959490": {
+"company": "Weekday AI (YC W21)",
+"dup": false,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4505959490",
+"level": "unlevelled",
+"location": "Pune Division, Maharashtra, India",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T15:35Z",
+"regions": [
+"India"
+],
+"score": 47,
+"tier": 3,
+"title": "Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4505959490/",
 "visa": ""
 },
 "4505960744": {
@@ -11688,6 +12336,24 @@
 "url": "https://www.linkedin.com/jobs/view/4505979571/",
 "visa": ""
 },
+"4505994265": {
+"company": "Amazon",
+"dup": true,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4505994265",
+"level": "senior",
+"location": "Bengaluru, Karnataka, India",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T19:35Z",
+"regions": [
+"India"
+],
+"score": 83,
+"tier": 1,
+"title": "Sr. Product Manager - Tech, Sponsored Ads (Emerging Markets)",
+"url": "https://www.linkedin.com/jobs/view/4505994265/",
+"visa": ""
+},
 "4505995430": {
 "company": "Stripe",
 "dup": true,
@@ -11704,6 +12370,62 @@
 "tier": 1,
 "title": "Product Manager, Global Self-Serve Product",
 "url": "https://www.linkedin.com/jobs/view/4505995430/",
+"visa": ""
+},
+"4506100388": {
+"company": "Stripe",
+"dup": true,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4506100388",
+"level": "unlevelled",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T20:35Z",
+"regions": [
+"Canada"
+],
+"score": 81,
+"tier": 1,
+"title": "Product Manager, Stripe Business Network",
+"url": "https://www.linkedin.com/jobs/view/4506100388/",
+"visa": ""
+},
+"4506103285": {
+"alerted": true,
+"company": "Stripe",
+"dup": false,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4506103285",
+"level": "unlevelled",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T20:35Z",
+"regions": [
+"Canada"
+],
+"score": 81,
+"tier": 1,
+"title": "Product Manager, Connect Growth & Monetization",
+"url": "https://www.linkedin.com/jobs/view/4506103285/",
+"visa": ""
+},
+"4506106211": {
+"alerted": true,
+"company": "Stripe",
+"dup": false,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4506106211",
+"level": "reach",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"posted_ts": "2026-12-23T19:35Z",
+"regions": [
+"Canada"
+],
+"score": 71,
+"tier": 1,
+"title": "Staff Product Manager, Connect",
+"url": "https://www.linkedin.com/jobs/view/4506106211/",
 "visa": ""
 },
 "4506107185": {
@@ -11723,10 +12445,28 @@
 "title": "Product Manager, Card Networks",
 "url": "https://www.linkedin.com/jobs/view/4506107185/",
 "visa": ""
+},
+"4506114464": {
+"company": "Referment",
+"dup": false,
+"first_seen_at": "2026-12-24T02:34Z",
+"id": "4506114464",
+"level": "senior",
+"location": "Dubai, Dubai, United Arab Emirates",
+"posted": "2026-12-24",
+"posted_ts": "2026-12-24T01:34Z",
+"regions": [
+"Gulf"
+],
+"score": 70,
+"tier": 3,
+"title": "AI Product Lead (1AB9211)",
+"url": "https://www.linkedin.com/jobs/view/4506114464/",
+"visa": ""
 }
 },
-"last_block_ping": "2026-12-23T17:40Z",
-"last_rollup": "2026-12-23T17:40Z",
+"last_block_ping": "2026-12-24T02:34Z",
+"last_rollup": "2026-12-24T02:34Z",
 "last_scan": "2026-11-17T22:05Z",
-"updated": "2026-12-23T22:11Z"
+"updated": "2026-12-24T02:34Z"
 }
