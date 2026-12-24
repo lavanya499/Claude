@@ -1,13 +1,13 @@
 {
-"blocked_until": "2026-12-24T03:14Z",
+"blocked_until": "2026-12-24T10:00Z",
 "health": {
-"calls": 9,
-"cards": 75,
+"calls": 1,
+"cards": 0,
 "errors": 1,
 "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-"new": 41,
+"new": 0,
 "rate_limited": true,
-"requests": 9,
+"requests": 1,
 "window_min": 1440
 },
 "jobs": {
@@ -211,24 +211,6 @@
 "url": "https://www.linkedin.com/jobs/view/4394787731/",
 "visa": ""
 },
-"4395154145": {
-"company": "WisdomAI",
-"dup": false,
-"first_seen_at": "2026-12-17T02:37Z",
-"id": "4395154145",
-"level": "unlevelled",
-"location": "Bengaluru, Karnataka, India",
-"posted": "2026-12-16",
-"posted_ts": "2026-12-16T12:37Z",
-"regions": [
-"India"
-],
-"score": 47,
-"tier": 3,
-"title": "Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4395154145/",
-"visa": ""
-},
 "4401721803": {
 "company": "Bedrijfsfitness Nederland by Epassi",
 "dup": false,
@@ -407,24 +389,6 @@
 "tier": 3,
 "title": "Product Owner DIGIBOT F/H",
 "url": "https://www.linkedin.com/jobs/view/4426342008/",
-"visa": ""
-},
-"4433889750": {
-"company": "Rubrik",
-"dup": true,
-"first_seen_at": "2026-12-17T02:37Z",
-"id": "4433889750",
-"level": "senior",
-"location": "Bengaluru, Karnataka, India",
-"posted": "2026-12-16",
-"posted_ts": "2026-12-16T16:37Z",
-"regions": [
-"India"
-],
-"score": 76,
-"tier": 2,
-"title": "Senior Product Manager-Identity Resilience",
-"url": "https://www.linkedin.com/jobs/view/4433889750/",
 "visa": ""
 },
 "4433899095": {
@@ -822,24 +786,6 @@
 "tier": 2,
 "title": "Senior Product Manager, 1: Many Merchant Growth",
 "url": "https://www.linkedin.com/jobs/view/4450996978/",
-"visa": ""
-},
-"4451102594": {
-"company": "Affirm",
-"dup": true,
-"first_seen_at": "2026-12-17T08:52Z",
-"id": "4451102594",
-"level": "senior",
-"location": "Regina, Saskatchewan, Canada",
-"posted": "2026-12-16",
-"posted_ts": "2026-12-16T10:52Z",
-"regions": [
-"Canada"
-],
-"score": 80,
-"tier": 2,
-"title": "Senior Product Manager, 1: Many Merchant Growth",
-"url": "https://www.linkedin.com/jobs/view/4451102594/",
 "visa": ""
 },
 "4451108606": {
@@ -1252,24 +1198,6 @@
 "tier": 3,
 "title": "Product Manager H/F",
 "url": "https://www.linkedin.com/jobs/view/4463612653/",
-"visa": ""
-},
-"4466995290": {
-"company": "Aspen Technology",
-"dup": false,
-"first_seen_at": "2026-12-17T02:37Z",
-"id": "4466995290",
-"level": "senior",
-"location": "Pune Division, Maharashtra, India",
-"posted": "2026-12-16",
-"posted_ts": "2026-12-16T18:37Z",
-"regions": [
-"India"
-],
-"score": 63,
-"tier": 3,
-"title": "Sr Product Manager EDR",
-"url": "https://www.linkedin.com/jobs/view/4466995290/",
 "visa": ""
 },
 "4469018473": {
@@ -1720,24 +1648,6 @@
 "tier": 3,
 "title": "AI Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4478284608/",
-"visa": ""
-},
-"4478403894": {
-"company": "Affirm",
-"dup": true,
-"first_seen_at": "2026-12-17T08:52Z",
-"id": "4478403894",
-"level": "reach",
-"location": "Winnipeg, Manitoba, Canada",
-"posted": "2026-12-16",
-"posted_ts": "2026-12-16T10:52Z",
-"regions": [
-"Canada"
-],
-"score": 64,
-"tier": 2,
-"title": "Staff Product Manager, Consumer Growth Loyalty",
-"url": "https://www.linkedin.com/jobs/view/4478403894/",
 "visa": ""
 },
 "4478507588": {
@@ -3257,24 +3167,6 @@
 "url": "https://www.linkedin.com/jobs/view/4492801053/",
 "visa": ""
 },
-"4493087542": {
-"company": "Circle",
-"dup": false,
-"first_seen_at": "2026-12-17T08:52Z",
-"id": "4493087542",
-"level": "reach",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-12-16",
-"posted_ts": "2026-12-16T13:52Z",
-"regions": [
-"Canada"
-],
-"score": 51,
-"tier": 3,
-"title": "Principal Product Manager - Platform",
-"url": "https://www.linkedin.com/jobs/view/4493087542/",
-"visa": ""
-},
 "4493094090": {
 "company": "SleekFlow",
 "dup": false,
@@ -3562,24 +3454,6 @@
 "url": "https://www.linkedin.com/jobs/view/4494320767/",
 "visa": ""
 },
-"4494439089": {
-"company": "Stripe",
-"dup": true,
-"first_seen_at": "2026-12-17T08:52Z",
-"id": "4494439089",
-"level": "unlevelled",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-12-16",
-"posted_ts": "2026-12-16T15:52Z",
-"regions": [
-"Canada"
-],
-"score": 81,
-"tier": 1,
-"title": "Product Manager, Stripe Business Network",
-"url": "https://www.linkedin.com/jobs/view/4494439089/",
-"visa": ""
-},
 "4494561158": {
 "company": "Palo Alto Networks",
 "dup": false,
@@ -3636,24 +3510,6 @@
 "url": "https://www.linkedin.com/jobs/view/4494575291/",
 "visa": ""
 },
-"4494619513": {
-"company": "Blackhawk Network India",
-"dup": false,
-"first_seen_at": "2026-12-17T02:37Z",
-"id": "4494619513",
-"level": "senior",
-"location": "Bengaluru, Karnataka, India",
-"posted": "2026-12-16",
-"posted_ts": "2026-12-16T15:37Z",
-"regions": [
-"India"
-],
-"score": 63,
-"tier": 3,
-"title": "Sr. Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4494619513/",
-"visa": ""
-},
 "4494659481": {
 "company": "Pigment",
 "dup": false,
@@ -3688,42 +3544,6 @@
 "tier": 3,
 "title": "Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4494697085/",
-"visa": ""
-},
-"4494729723": {
-"company": "Purolator Inc.",
-"dup": false,
-"first_seen_at": "2026-12-17T08:52Z",
-"id": "4494729723",
-"level": "unlevelled",
-"location": "Mississauga, Ontario, Canada",
-"posted": "2026-12-16",
-"posted_ts": "2026-12-16T17:52Z",
-"regions": [
-"Canada"
-],
-"score": 51,
-"tier": 3,
-"title": "Product Manager, Technology",
-"url": "https://www.linkedin.com/jobs/view/4494729723/",
-"visa": ""
-},
-"4494738777": {
-"company": "Toronto Pearson International Airport",
-"dup": false,
-"first_seen_at": "2026-12-17T08:52Z",
-"id": "4494738777",
-"level": "unlevelled",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-12-16",
-"posted_ts": "2026-12-16T10:52Z",
-"regions": [
-"Canada"
-],
-"score": 51,
-"tier": 3,
-"title": "Product Manager, Data & AI (Commercial, Enterprise)",
-"url": "https://www.linkedin.com/jobs/view/4494738777/",
 "visa": ""
 },
 "4494902709": {
@@ -5313,42 +5133,6 @@
 "url": "https://www.linkedin.com/jobs/view/4500876728/",
 "visa": ""
 },
-"4501107997": {
-"company": "HighRadius",
-"dup": false,
-"first_seen_at": "2026-12-17T02:37Z",
-"id": "4501107997",
-"level": "unlevelled",
-"location": "Hyderabad, Telangana, India",
-"posted": "2026-12-16",
-"posted_ts": "2026-12-16T05:37Z",
-"regions": [
-"India"
-],
-"score": 47,
-"tier": 3,
-"title": "Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4501107997/",
-"visa": ""
-},
-"4501139740": {
-"company": "Procol",
-"dup": false,
-"first_seen_at": "2026-12-17T02:37Z",
-"id": "4501139740",
-"level": "senior",
-"location": "Gurugram, Haryana, India",
-"posted": "2026-12-16",
-"posted_ts": "2026-12-16T09:37Z",
-"regions": [
-"India"
-],
-"score": 63,
-"tier": 3,
-"title": "Senior Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4501139740/",
-"visa": ""
-},
 "4501188659": {
 "company": "Cook Medical",
 "dup": false,
@@ -5383,42 +5167,6 @@
 "tier": 3,
 "title": "Product Manager (Expense Management)",
 "url": "https://www.linkedin.com/jobs/view/4501198067/",
-"visa": ""
-},
-"4501631301": {
-"company": "Oracle",
-"dup": false,
-"first_seen_at": "2026-12-17T02:37Z",
-"id": "4501631301",
-"level": "senior",
-"location": "Bengaluru, Karnataka, India",
-"posted": "2026-12-16",
-"posted_ts": "2026-12-17T00:37Z",
-"regions": [
-"India"
-],
-"score": 63,
-"tier": 3,
-"title": "Senior Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4501631301/",
-"visa": ""
-},
-"4501865878": {
-"company": "EdgeVerve",
-"dup": false,
-"first_seen_at": "2026-12-17T02:37Z",
-"id": "4501865878",
-"level": "senior",
-"location": "Bengaluru, Karnataka, India",
-"posted": "2026-12-16",
-"posted_ts": "2026-12-16T05:37Z",
-"regions": [
-"India"
-],
-"score": 63,
-"tier": 3,
-"title": "Senior Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4501865878/",
 "visa": ""
 },
 "4501934253": {
@@ -5637,42 +5385,6 @@
 "url": "https://www.linkedin.com/jobs/view/4502119294/",
 "visa": ""
 },
-"4502143724": {
-"company": "CIRA",
-"dup": false,
-"first_seen_at": "2026-12-17T08:52Z",
-"id": "4502143724",
-"level": "senior",
-"location": "Ottawa, Ontario, Canada",
-"posted": "2026-12-16",
-"posted_ts": "2026-12-16T16:52Z",
-"regions": [
-"Canada"
-],
-"score": 67,
-"tier": 3,
-"title": "Senior Product Manager (Human Security and Security Awareness)",
-"url": "https://www.linkedin.com/jobs/view/4502143724/",
-"visa": ""
-},
-"4502184982": {
-"company": "Scotiabank",
-"dup": false,
-"first_seen_at": "2026-12-17T08:52Z",
-"id": "4502184982",
-"level": "unlevelled",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-12-16",
-"posted_ts": "2026-12-16T22:52Z",
-"regions": [
-"Canada"
-],
-"score": 51,
-"tier": 3,
-"title": "Product Manager, Cloud Security",
-"url": "https://www.linkedin.com/jobs/view/4502184982/",
-"visa": ""
-},
 "4502216834": {
 "company": "Sonar",
 "dup": false,
@@ -5689,24 +5401,6 @@
 "tier": 3,
 "title": "Senior Staff Product Manager - AI Agents",
 "url": "https://www.linkedin.com/jobs/view/4502216834/",
-"visa": ""
-},
-"4502301216": {
-"company": "Haystack",
-"dup": false,
-"first_seen_at": "2026-12-17T08:52Z",
-"id": "4502301216",
-"level": "senior",
-"location": "Canada",
-"posted": "2026-12-16",
-"posted_ts": "2026-12-16T22:52Z",
-"regions": [
-"Canada"
-],
-"score": 67,
-"tier": 3,
-"title": "Senior Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4502301216/",
 "visa": ""
 },
 "4502355870": {
@@ -6769,42 +6463,6 @@
 "tier": 3,
 "title": "Product Manager - Front Systems, Retail",
 "url": "https://www.linkedin.com/jobs/view/4502976172/",
-"visa": ""
-},
-"4503046262": {
-"company": "MantriAI",
-"dup": false,
-"first_seen_at": "2026-12-17T02:37Z",
-"id": "4503046262",
-"level": "senior",
-"location": "Noida, Uttar Pradesh, India",
-"posted": "2026-12-16",
-"posted_ts": "2026-12-16T05:37Z",
-"regions": [
-"India"
-],
-"score": 63,
-"tier": 3,
-"title": "Senior Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4503046262/",
-"visa": ""
-},
-"4503068758": {
-"company": "Alliance Recruitment Agency",
-"dup": false,
-"first_seen_at": "2026-12-17T02:37Z",
-"id": "4503068758",
-"level": "unlevelled",
-"location": "Pune District, Maharashtra, India",
-"posted": "2026-12-16",
-"posted_ts": "2026-12-16T11:37Z",
-"regions": [
-"India"
-],
-"score": 47,
-"tier": 3,
-"title": "Product Manager – Power Systems (SaaS)",
-"url": "https://www.linkedin.com/jobs/view/4503068758/",
 "visa": ""
 },
 "4503093165": {
@@ -12465,8 +12123,8 @@
 "visa": ""
 }
 },
-"last_block_ping": "2026-12-24T02:34Z",
-"last_rollup": "2026-12-24T02:34Z",
+"last_block_ping": "2026-12-24T09:20Z",
+"last_rollup": "2026-12-24T09:20Z",
 "last_scan": "2026-11-17T22:05Z",
-"updated": "2026-12-24T02:34Z"
+"updated": "2026-12-24T09:20Z"
 }

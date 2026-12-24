@@ -1,8 +1,8 @@
 # Live LinkedIn roles (last 48 hours, newest first)
 
-Updated 24 Dec 08:04 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
+Updated 24 Dec 14:50 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
 
-## Target companies (9)
+## Target companies (8)
 
 | Posted (IST) | Company | Role | Where | Level | Score |
 |---|---|---|---|---|---|
@@ -14,9 +14,8 @@ Updated 24 Dec 08:04 IST. Scanned every 15 minutes across 21 countries. A leadin
 | 22 Dec 17:02 | ⭐ Cloudflare | [Senior Product Manager, Agentic Search](https://www.linkedin.com/jobs/view/4487170548/) | Greater London, England, United Kingdom | senior | 94 |
 | 22 Dec 16:09 | ⭐ Cloudflare | [Senior Product Manager, Workers AI](https://www.linkedin.com/jobs/view/4494568597/) | Lisbon, Portugal | senior | 90 |
 | 22 Dec 16:02 | ⭐ Cloudflare | [Senior Product Manager, Workers AI](https://www.linkedin.com/jobs/view/4494575291/) | Greater London, England, United Kingdom | senior | 90 |
-| 22 Dec 09:33 | ⭐ Apple | [Senior Product Manager](https://www.linkedin.com/jobs/view/4504407605/) | Singapore, Singapore | senior | 87 |
 
-## Everyone else, every level except junior (216)
+## Everyone else, every level except junior (215)
 
 | Posted (IST) | Company | Role | Where | Level | Score |
 |---|---|---|---|---|---|
@@ -26,12 +25,12 @@ Updated 24 Dec 08:04 IST. Scanned every 15 minutes across 21 countries. A leadin
 | 24 Dec 04:05 | Mumzworld.com | [Senior Product Manager – Data](https://www.linkedin.com/jobs/view/4503847579/) | Bengaluru, Karnataka, India | senior | 63 |
 | 24 Dec 02:41 | affix | [Product Manager](https://www.linkedin.com/jobs/view/4504930324/) | Brisbane, Queensland, Australia | unlevelled | 54 |
 | 24 Dec 00:05 | Myntra | [Product Manager 3](https://www.linkedin.com/jobs/view/4497038532/) | Bengaluru, Karnataka, India | unlevelled | 47 |
-| 24 Dec 00:05 | Teradata | [Senior Staff Product Manager, AI Infrastructure](https://www.linkedin.com/jobs/view/4504919151/) | Pune/Pimpri-Chinchwad Area | reach | 47 |
 | 24 Dec 00:05 | Teradata | [Senior Staff Product Manager, AI Infrastructure](https://www.linkedin.com/jobs/view/4504905748/) | Hyderabad, Telangana, India | reach | 47 |
+| 24 Dec 00:05 | Teradata | [Senior Staff Product Manager, AI Infrastructure](https://www.linkedin.com/jobs/view/4504919151/) | Pune/Pimpri-Chinchwad Area | reach | 47 |
 | ~23 Dec 23:10 | Verisure | [Product Manager Applications Relation Client H/F/X](https://www.linkedin.com/jobs/view/4493823747/) | Antony, Île-de-France, France | unlevelled | 54 |
 | 23 Dec 23:05 | Warner Music Group | [Product Manager, Finance Platform & Automation](https://www.linkedin.com/jobs/view/4497266433/) | Toronto, Ontario, Canada | unlevelled | 55 |
-| 23 Dec 23:04 | OLX | [Senior Product Manager - Purchase Experience (Real Estate)](https://www.linkedin.com/jobs/view/4505977599/) | Poland | senior | 70 |
 | 23 Dec 23:04 | Radiometer | [Product Manager — Blood Gas & Immunoassay, MENA](https://www.linkedin.com/jobs/view/4471720894/) | Dubai, Dubai, United Arab Emirates | unlevelled | 54 |
+| 23 Dec 23:04 | OLX | [Senior Product Manager - Purchase Experience (Real Estate)](https://www.linkedin.com/jobs/view/4505977599/) | Poland | senior | 70 |
 | 23 Dec 22:41 | QSR Brands | [Manager Digital Product Owner](https://www.linkedin.com/jobs/view/4503818939/) | Petaling Jaya, Selangor, Malaysia | unlevelled | 54 |
 | 23 Dec 22:20 | Philip Morris International | [Sr Tech Product Manager AI - Enterprise AI Products](https://www.linkedin.com/jobs/view/4491584703/) | Albarraque, Lisbon, Portugal | senior | 70 |
 | 23 Dec 22:13 | Tango | [Senior AI Product Manager](https://www.linkedin.com/jobs/view/4497678594/) | Warsaw, Mazowieckie, Poland | senior | 70 |
@@ -99,13 +98,13 @@ Updated 24 Dec 08:04 IST. Scanned every 15 minutes across 21 countries. A leadin
 | 23 Dec 14:04 | dnata Travel Group | [Technical Product Manager - dnata Travel](https://www.linkedin.com/jobs/view/4503563980/) | Dubai, Dubai, United Arab Emirates | unlevelled | 54 |
 | 23 Dec 13:10 | Stanbroke | [Software Product Owner](https://www.linkedin.com/jobs/view/4504647750/) | Brisbane, Queensland, Australia | unlevelled | 54 |
 | 23 Dec 13:04 | ByteDance | [Corporate Information Systems - AI Vertical Team - Senior Product Manager - CIS](https://www.linkedin.com/jobs/view/4460462855/) | Dubai, Dubai, United Arab Emirates | senior | 70 |
-| 23 Dec 12:05 | JiBe ERP | [Product Manager](https://www.linkedin.com/jobs/view/4504656243/) | Mumbai, Maharashtra, India | unlevelled | 47 |
 | 23 Dec 12:05 | Responsive | [Senior Product Manager](https://www.linkedin.com/jobs/view/4504656198/) | Bengaluru, Karnataka, India | senior | 63 |
+| 23 Dec 12:05 | JiBe ERP | [Product Manager](https://www.linkedin.com/jobs/view/4504656243/) | Mumbai, Maharashtra, India | unlevelled | 47 |
 | 23 Dec 11:10 | Free-Work | [Product Manager - Factor](https://www.linkedin.com/jobs/view/4503562840/) | Aubervilliers, Île-de-France, France | unlevelled | 54 |
 | 23 Dec 11:10 | Product Madness 📱🎮 | [Senior Product Manager](https://www.linkedin.com/jobs/view/4504657027/) | Barcelona, Catalonia, Spain | senior | 70 |
+| 23 Dec 11:05 | LogiNext | [Senior Product Manager](https://www.linkedin.com/jobs/view/4098519687/) | Mumbai, Maharashtra, India | senior | 63 |
 | 23 Dec 11:05 | Autodesk | [Senior Product Manager, Trusted AI](https://www.linkedin.com/jobs/view/4504635825/) | Vancouver, British Columbia, Canada | senior | 67 |
 | 23 Dec 11:05 | Autodesk | [Senior Product Manager, Trusted AI](https://www.linkedin.com/jobs/view/4504644505/) | Montreal, Quebec, Canada | senior | 67 |
-| 23 Dec 11:05 | LogiNext | [Senior Product Manager](https://www.linkedin.com/jobs/view/4098519687/) | Mumbai, Maharashtra, India | senior | 63 |
 | 23 Dec 10:41 | Bluefin Resources | [Senior Product Manager](https://www.linkedin.com/jobs/view/4504644408/) | Sydney, New South Wales, Australia | senior | 70 |
 | 23 Dec 09:41 | Certis | [Senior Technical Product Manager (Robotics)](https://www.linkedin.com/jobs/view/4504641289/) | Singapore, Singapore | senior | 67 |
 | 23 Dec 09:05 | Foodhub | [Product Manager - POS & Restaurant Tech (AI-First)](https://www.linkedin.com/jobs/view/4505617320/) | Chennai, Tamil Nadu, India | unlevelled | 47 |
