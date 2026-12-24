@@ -35,9 +35,9 @@
   "via": "greenhouse"
  },
  "Airwallex": {
-  "matched": 7,
+  "matched": 6,
   "ok": true,
-  "total": 524,
+  "total": 522,
   "via": "ashby"
  },
  "Amazon": {
@@ -60,7 +60,7 @@
  "Asana": {
   "matched": 7,
   "ok": true,
-  "total": 115,
+  "total": 118,
   "via": "greenhouse"
  },
  "Atlassian": {
@@ -102,7 +102,7 @@
  "Cloudflare": {
   "matched": 2,
   "ok": true,
-  "total": 543,
+  "total": 544,
   "via": "greenhouse"
  },
  "Cohere": {
@@ -167,13 +167,13 @@
  "ElevenLabs": {
   "matched": 0,
   "ok": true,
-  "total": 72,
+  "total": 70,
   "via": "ashby"
  },
  "Expedia Group": {
   "matched": 8,
   "ok": true,
-  "total": 56,
+  "total": 57,
   "via": "workday"
  },
  "Fivetran": {
@@ -201,7 +201,7 @@
  "GitLab": {
   "matched": 4,
   "ok": true,
-  "total": 241,
+  "total": 242,
   "via": "greenhouse"
  },
  "GoCardless": {
@@ -231,7 +231,7 @@
  "Intercom": {
   "matched": 7,
   "ok": true,
-  "total": 165,
+  "total": 166,
   "via": "greenhouse"
  },
  "JetBrains": {
@@ -253,7 +253,7 @@
  "LinkedIn": {
   "matched": 0,
   "ok": true,
-  "total": 177,
+  "total": 176,
   "via": "smartrecruiters"
  },
  "LinkedIn (all companies)": {
@@ -265,7 +265,7 @@
  "Lovable": {
   "matched": 4,
   "ok": true,
-  "total": 72,
+  "total": 71,
   "via": "ashby"
  },
  "Mastercard": {
@@ -311,7 +311,7 @@
  "Monzo": {
   "matched": 1,
   "ok": true,
-  "total": 63,
+  "total": 62,
   "via": "greenhouse"
  },
  "N26": {
@@ -321,8 +321,9 @@
   "via": "greenhouse"
  },
  "Netflix": {
-  "error": "HTTPError: HTTP Error 429: TOO MANY REQUESTS",
-  "ok": false,
+  "matched": 1,
+  "ok": true,
+  "total": 166,
   "via": "eightfold"
  },
  "New Relic": {
@@ -340,7 +341,7 @@
  "Okta": {
   "matched": 4,
   "ok": true,
-  "total": 326,
+  "total": 327,
   "via": "greenhouse"
  },
  "OpenAI": {
@@ -375,7 +376,7 @@
  "Payoneer": {
   "matched": 0,
   "ok": true,
-  "total": 100,
+  "total": 104,
   "via": "greenhouse"
  },
  "Pennylane": {
@@ -433,7 +434,7 @@
  "Sierra": {
   "matched": 6,
   "ok": true,
-  "total": 194,
+  "total": 195,
   "via": "ashby"
  },
  "Snyk": {
@@ -509,7 +510,7 @@
  "Wise": {
   "matched": 7,
   "ok": true,
-  "total": 256,
+  "total": 255,
   "via": "smartrecruiters"
  },
  "Wolt": {
@@ -521,7 +522,7 @@
  "Xendit": {
   "matched": 4,
   "ok": true,
-  "total": 16,
+  "total": 17,
   "via": "greenhouse"
  },
  "Zalando": {
