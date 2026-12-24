@@ -1,8 +1,8 @@
 # Live LinkedIn roles (last 48 hours, newest first)
 
-Updated 24 Dec 22:11 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
+Updated 25 Dec 03:02 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
 
-## Target companies (8)
+## Target companies (5)
 
 | Posted (IST) | Company | Role | Where | Level | Score |
 |---|---|---|---|---|---|
@@ -10,12 +10,9 @@ Updated 24 Dec 22:11 IST. Scanned every 15 minutes across 21 countries. A leadin
 | 24 Dec 01:05 | ⭐ Stripe | [Staff Product Manager, Connect](https://www.linkedin.com/jobs/view/4506106211/) | Toronto, Ontario, Canada | reach | 71 |
 | 23 Dec 16:10 | ⭐ Cloudflare | [Senior Product Manager, Agentic Search](https://www.linkedin.com/jobs/view/4487160955/) | Lisbon, Portugal | senior | 94 |
 | 22 Dec 19:09 | Revolut | [Lead Product Owner (Fraud)](https://www.linkedin.com/jobs/view/4296081637/) | Portugal | senior | 87 |
-| 22 Dec 19:02 | Revolut | [Lead Product Owner (Fraud)](https://www.linkedin.com/jobs/view/4296079955/) | Greater Dublin | senior | 87 |
-| 22 Dec 17:02 | ⭐ Cloudflare | [Senior Product Manager, Agentic Search](https://www.linkedin.com/jobs/view/4487170548/) | Greater London, England, United Kingdom | senior | 94 |
 | 22 Dec 16:09 | ⭐ Cloudflare | [Senior Product Manager, Workers AI](https://www.linkedin.com/jobs/view/4494568597/) | Lisbon, Portugal | senior | 90 |
-| 22 Dec 16:02 | ⭐ Cloudflare | [Senior Product Manager, Workers AI](https://www.linkedin.com/jobs/view/4494575291/) | Greater London, England, United Kingdom | senior | 90 |
 
-## Everyone else, every level except junior (193)
+## Everyone else, every level except junior (157)
 
 | Posted (IST) | Company | Role | Where | Level | Score |
 |---|---|---|---|---|---|
@@ -125,12 +122,9 @@ Updated 24 Dec 22:11 IST. Scanned every 15 minutes across 21 countries. A leadin
 | 23 Dec 00:08 | Groupe SII | [Product Manager - IA (F/H)](https://www.linkedin.com/jobs/view/4505434463/) | Rennes, Brittany, France | unlevelled | 54 |
 | 23 Dec 00:08 | Lyft | [Senior Product Manager - Invoicing and Partner Payouts (m/f/d)](https://www.linkedin.com/jobs/view/4505435885/) | Barcelona, Catalonia, Spain | senior | 74 |
 | 23 Dec 00:08 | coches.net | [Product Manager Growth](https://www.linkedin.com/jobs/view/4505437521/) | Barcelona, Catalonia, Spain | unlevelled | 54 |
-| 22 Dec 23:58 | SSE Airtricity | [Product Manager - Industry & Regulation](https://www.linkedin.com/jobs/view/4505447430/) | Dublin, County Dublin, Ireland | unlevelled | 54 |
 | 22 Dec 23:09 | Systematic | [Domain Product Manager, Defence Service Development](https://www.linkedin.com/jobs/view/4505187226/) | Aarhus, Central Denmark Region, Denmark | unlevelled | 58 |
 | 22 Dec 23:09 | Sword | [Product Manager, Thrive](https://www.linkedin.com/jobs/view/4505427228/) | Portugal | unlevelled | 54 |
 | 22 Dec 23:08 | Orisha | [Senior Product Manager](https://www.linkedin.com/jobs/view/4505410971/) | Stockholm, Stockholm County, Sweden | senior | 70 |
-| 22 Dec 23:01 | Nutanix | [Senior Product Manager - AI Infrastructure Management](https://www.linkedin.com/jobs/view/4496605692/) | Bengaluru, Karnataka, India | senior | 63 |
-| 22 Dec 23:01 | Amilia | [Senior Product Manager](https://www.linkedin.com/jobs/view/4505427510/) | Montreal, Quebec, Canada | senior | 67 |
 | 22 Dec 22:09 | Systematic | [Product Manager, Collective training - SitaWare Aspire](https://www.linkedin.com/jobs/view/4488893609/) | Aarhus, Central Denmark Region, Denmark | unlevelled | 54 |
 | 22 Dec 22:09 | PandaDoc | [Principal Product Manager, Document Domain](https://www.linkedin.com/jobs/view/4504460815/) | Lisboa, Lisbon, Portugal | reach | 54 |
 | 22 Dec 22:09 | PandaDoc | [Principal Product Manager, Document Domain](https://www.linkedin.com/jobs/view/4504472360/) | Warsaw, Mazowieckie, Poland | reach | 54 |
@@ -139,3 +133,6 @@ Updated 24 Dec 22:11 IST. Scanned every 15 minutes across 21 countries. A leadin
 | 22 Dec 22:08 | BizAway | [Product Manager – Accounting & Payments](https://www.linkedin.com/jobs/view/4496293200/) | Barcelona, Catalonia, Spain | unlevelled | 58 |
 | 22 Dec 22:08 | PandaDoc | [Principal Product Manager, Document Domain](https://www.linkedin.com/jobs/view/4504462736/) | Barcelona, Catalonia, Spain | reach | 54 |
 | 22 Dec 22:08 | Bemsiq Group | [Product Manager Sensors and Connected Devices to Elvaco](https://www.linkedin.com/jobs/view/4504469710/) | Kungsbacka, Halland County, Sweden | unlevelled | 54 |
+| 22 Dec 22:08 | LumApps | [(Senior) Product Manager - Zurich](https://www.linkedin.com/jobs/view/4505418424/) | Zurich, Zurich, Switzerland | senior | 70 |
+| 22 Dec 22:02 | Lockheed Martin | [Product Owner](https://www.linkedin.com/jobs/view/4503519396/) | Mawson Lakes, South Australia, Australia | unlevelled | 54 |
+| 22 Dec 21:09 | Neotalent Conclusion | [IT Product Owner](https://www.linkedin.com/jobs/view/4484053389/) | Lisbon, Portugal | unlevelled | 54 |
