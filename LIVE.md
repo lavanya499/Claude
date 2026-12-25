@@ -1,6 +1,6 @@
 # Live LinkedIn roles (last 48 hours, newest first)
 
-Updated 25 Dec 03:02 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
+Updated 25 Dec 07:17 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
 
 ## Target companies (5)
 
@@ -12,10 +12,17 @@ Updated 25 Dec 03:02 IST. Scanned every 15 minutes across 21 countries. A leadin
 | 22 Dec 19:09 | Revolut | [Lead Product Owner (Fraud)](https://www.linkedin.com/jobs/view/4296081637/) | Portugal | senior | 87 |
 | 22 Dec 16:09 | ⭐ Cloudflare | [Senior Product Manager, Workers AI](https://www.linkedin.com/jobs/view/4494568597/) | Lisbon, Portugal | senior | 90 |
 
-## Everyone else, every level except junior (157)
+## Everyone else, every level except junior (152)
 
 | Posted (IST) | Company | Role | Where | Level | Score |
 |---|---|---|---|---|---|
+| 24 Dec 23:18 | FARFETCH | [Product Manager - B2B Store (Shopify)](https://www.linkedin.com/jobs/view/4506194338/) | Porto, Porto, Portugal | unlevelled | 54 |
+| 24 Dec 20:17 | Dalux | [Product Manager – BIM, 3D and visualization](https://www.linkedin.com/jobs/view/4472003312/) | Copenhagen Municipality, Capital Region of Denmark | unlevelled | 54 |
+| 24 Dec 16:18 | Critical Software | [Senior Product Manager – Space](https://www.linkedin.com/jobs/view/4437408876/) | Lisbon, Lisbon, Portugal | senior | 70 |
+| 24 Dec 16:17 | VELUX | [Technical Product Manager - Accessories External Heat Protection](https://www.linkedin.com/jobs/view/4497669780/) | Skjern, Central Denmark Region, Denmark | unlevelled | 54 |
+| 24 Dec 15:17 | Mediq Danmark A/S | [Commercial Product Manager - Incontinence, Ostomy & Diabetes](https://www.linkedin.com/jobs/view/4497699533/) | Frederiksberg Municipality, Capital Region of Denm | unlevelled | 54 |
+| 24 Dec 12:17 | Jobgether | [Senior Product Manager [f/m/x] (full-time)/ SaaS / Remote within the EU possible (with in-person visits)](https://www.linkedin.com/jobs/view/4504973287/) | Denmark | senior | 70 |
+| 24 Dec 11:18 | Jobgether | [Senior Product Manager - Purchase Experience (Real Estate)](https://www.linkedin.com/jobs/view/4504966385/) | Portugal | senior | 70 |
 | 24 Dec 07:04 | Referment | [AI Product Lead (1AB9211)](https://www.linkedin.com/jobs/view/4506114464/) | Dubai, Dubai, United Arab Emirates | senior | 70 |
 | 24 Dec 06:05 | nesto | [Senior Product Manager](https://www.linkedin.com/jobs/view/4503874072/) | Montreal, Quebec, Canada | senior | 67 |
 | 24 Dec 05:05 | New Zealand Customs Service | [Product Owner Digital Workplace Systems](https://www.linkedin.com/jobs/view/4504934771/) | Wellington, Wellington, New Zealand | unlevelled | 54 |
@@ -114,11 +121,8 @@ Updated 25 Dec 03:02 IST. Scanned every 15 minutes across 21 countries. A leadin
 | 23 Dec 06:10 | IPD Group | [[IPD] Product Manager - Power Quality, UPS & Busduct System](https://www.linkedin.com/jobs/view/4503825635/) | Wetherill Park, New South Wales, Australia | unlevelled | 54 |
 | 23 Dec 05:09 | ABB | [Global Product Manager for RTO](https://www.linkedin.com/jobs/view/4505467939/) | Cracow, Małopolskie, Poland | unlevelled | 54 |
 | 23 Dec 04:24 | SINGU | [Senior Product Manager – Healthcare UK](https://www.linkedin.com/jobs/view/4505487208/) | London, England, United Kingdom | senior | 70 |
-| 23 Dec 04:02 | Mable | [Principal Product Manager](https://www.linkedin.com/jobs/view/4503550307/) | Sydney, New South Wales, Australia | reach | 54 |
 | 23 Dec 03:10 | Akeneo | [Product Manager (PricingHUB)](https://www.linkedin.com/jobs/view/4505174692/) | Barcelona, Catalonia, Spain | unlevelled | 54 |
-| 23 Dec 02:02 | TikTok | [Product Manager - App Ads Signals & Attribution Strategy](https://www.linkedin.com/jobs/view/4504492863/) | Singapore, Singapore | unlevelled | 51 |
 | 23 Dec 01:09 | GPC Asia Pacific | [Product Manager – GPC Asia Pacific - Ingleburn or Rowville](https://www.linkedin.com/jobs/view/4478507588/) | Ingleburn, New South Wales, Australia | unlevelled | 54 |
-| 23 Dec 01:02 | Auto Parts Group | [Catalogue and Product Manager](https://www.linkedin.com/jobs/view/4499339857/) | Brendale, Queensland, Australia | unlevelled | 54 |
 | 23 Dec 00:08 | Groupe SII | [Product Manager - IA (F/H)](https://www.linkedin.com/jobs/view/4505434463/) | Rennes, Brittany, France | unlevelled | 54 |
 | 23 Dec 00:08 | Lyft | [Senior Product Manager - Invoicing and Partner Payouts (m/f/d)](https://www.linkedin.com/jobs/view/4505435885/) | Barcelona, Catalonia, Spain | senior | 74 |
 | 23 Dec 00:08 | coches.net | [Product Manager Growth](https://www.linkedin.com/jobs/view/4505437521/) | Barcelona, Catalonia, Spain | unlevelled | 54 |
@@ -132,7 +136,3 @@ Updated 25 Dec 03:02 IST. Scanned every 15 minutes across 21 countries. A leadin
 | 22 Dec 22:09 | KWS Group | [Product Manager](https://www.linkedin.com/jobs/view/4505408761/) | Vejle, Region of Southern Denmark, Denmark | unlevelled | 54 |
 | 22 Dec 22:08 | BizAway | [Product Manager – Accounting & Payments](https://www.linkedin.com/jobs/view/4496293200/) | Barcelona, Catalonia, Spain | unlevelled | 58 |
 | 22 Dec 22:08 | PandaDoc | [Principal Product Manager, Document Domain](https://www.linkedin.com/jobs/view/4504462736/) | Barcelona, Catalonia, Spain | reach | 54 |
-| 22 Dec 22:08 | Bemsiq Group | [Product Manager Sensors and Connected Devices to Elvaco](https://www.linkedin.com/jobs/view/4504469710/) | Kungsbacka, Halland County, Sweden | unlevelled | 54 |
-| 22 Dec 22:08 | LumApps | [(Senior) Product Manager - Zurich](https://www.linkedin.com/jobs/view/4505418424/) | Zurich, Zurich, Switzerland | senior | 70 |
-| 22 Dec 22:02 | Lockheed Martin | [Product Owner](https://www.linkedin.com/jobs/view/4503519396/) | Mawson Lakes, South Australia, Australia | unlevelled | 54 |
-| 22 Dec 21:09 | Neotalent Conclusion | [IT Product Owner](https://www.linkedin.com/jobs/view/4484053389/) | Lisbon, Portugal | unlevelled | 54 |

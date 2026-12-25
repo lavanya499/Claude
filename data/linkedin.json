@@ -1,13 +1,13 @@
 {
-"blocked_until": "2026-12-24T22:12Z",
+"blocked_until": "2026-12-25T02:27Z",
 "health": {
-"calls": 1,
-"cards": 0,
+"calls": 3,
+"cards": 20,
 "errors": 1,
 "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-"new": 0,
+"new": 7,
 "rate_limited": true,
-"requests": 1,
+"requests": 3,
 "window_min": 1440
 },
 "jobs": {
@@ -551,6 +551,24 @@
 "tier": 3,
 "title": "Senior Product Manager (SWDA)",
 "url": "https://www.linkedin.com/jobs/view/4435739944/",
+"visa": ""
+},
+"4437408876": {
+"company": "Critical Software",
+"dup": false,
+"first_seen_at": "2026-12-25T01:47Z",
+"id": "4437408876",
+"level": "senior",
+"location": "Lisbon, Lisbon, Portugal",
+"posted": "2026-12-24",
+"posted_ts": "2026-12-24T10:48Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager – Space",
+"url": "https://www.linkedin.com/jobs/view/4437408876/",
 "visa": ""
 },
 "4437822886": {
@@ -1450,6 +1468,24 @@
 "tier": 3,
 "title": "Product Manager — Blood Gas & Immunoassay, MENA",
 "url": "https://www.linkedin.com/jobs/view/4471720894/",
+"visa": ""
+},
+"4472003312": {
+"company": "Dalux",
+"dup": false,
+"first_seen_at": "2026-12-25T01:47Z",
+"id": "4472003312",
+"level": "unlevelled",
+"location": "Copenhagen Municipality, Capital Region of Denmark, Denmark",
+"posted": "2026-12-24",
+"posted_ts": "2026-12-24T14:47Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager – BIM, 3D and visualization",
+"url": "https://www.linkedin.com/jobs/view/4472003312/",
 "visa": ""
 },
 "4472071957": {
@@ -4753,6 +4789,24 @@
 "url": "https://www.linkedin.com/jobs/view/4497616373/",
 "visa": ""
 },
+"4497669780": {
+"company": "VELUX",
+"dup": false,
+"first_seen_at": "2026-12-25T01:47Z",
+"id": "4497669780",
+"level": "unlevelled",
+"location": "Skjern, Central Denmark Region, Denmark",
+"posted": "2026-12-24",
+"posted_ts": "2026-12-24T10:47Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Technical Product Manager - Accessories External Heat Protection",
+"url": "https://www.linkedin.com/jobs/view/4497669780/",
+"visa": ""
+},
 "4497678594": {
 "company": "Tango",
 "dup": false,
@@ -4769,6 +4823,24 @@
 "tier": 3,
 "title": "Senior AI Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4497678594/",
+"visa": ""
+},
+"4497699533": {
+"company": "Mediq Danmark A/S",
+"dup": false,
+"first_seen_at": "2026-12-25T01:47Z",
+"id": "4497699533",
+"level": "unlevelled",
+"location": "Frederiksberg Municipality, Capital Region of Denmark, Denmark",
+"posted": "2026-12-24",
+"posted_ts": "2026-12-24T09:47Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Commercial Product Manager - Incontinence, Ostomy & Diabetes",
+"url": "https://www.linkedin.com/jobs/view/4497699533/",
 "visa": ""
 },
 "4498106356": {
@@ -4977,7 +5049,7 @@
 "id": "4499855755",
 "level": "unlevelled",
 "location": "Copenhagen, Capital Region of Denmark, Denmark",
-"posted": "2026-12-21",
+"posted": "2026-12-24",
 "posted_ts": "2026-12-21T12:25Z",
 "regions": [
 "Europe"
@@ -10604,6 +10676,42 @@
 "url": "https://www.linkedin.com/jobs/view/4504934771/",
 "visa": ""
 },
+"4504966385": {
+"company": "Jobgether",
+"dup": false,
+"first_seen_at": "2026-12-25T01:47Z",
+"id": "4504966385",
+"level": "senior",
+"location": "Portugal",
+"posted": "2026-12-24",
+"posted_ts": "2026-12-24T05:48Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager - Purchase Experience (Real Estate)",
+"url": "https://www.linkedin.com/jobs/view/4504966385/",
+"visa": ""
+},
+"4504973287": {
+"company": "Jobgether",
+"dup": false,
+"first_seen_at": "2026-12-25T01:47Z",
+"id": "4504973287",
+"level": "senior",
+"location": "Denmark",
+"posted": "2026-12-24",
+"posted_ts": "2026-12-24T06:47Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager [f/m/x] (full-time)| SaaS | Remote within the EU possible (with in-person visits)",
+"url": "https://www.linkedin.com/jobs/view/4504973287/",
+"visa": ""
+},
 "4505120488": {
 "company": "INNOVAPPTIVE GLOBAL SOLUTIONS PRIVATE LIMITED",
 "dup": false,
@@ -11939,10 +12047,28 @@
 "title": "AI Product Lead (1AB9211)",
 "url": "https://www.linkedin.com/jobs/view/4506114464/",
 "visa": ""
+},
+"4506194338": {
+"company": "FARFETCH",
+"dup": false,
+"first_seen_at": "2026-12-25T01:47Z",
+"id": "4506194338",
+"level": "unlevelled",
+"location": "Porto, Porto, Portugal",
+"posted": "2026-12-24",
+"posted_ts": "2026-12-24T17:48Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager - B2B Store (Shopify)",
+"url": "https://www.linkedin.com/jobs/view/4506194338/",
+"visa": ""
 }
 },
-"last_block_ping": "2026-12-24T16:41Z",
+"last_block_ping": "2026-12-25T01:47Z",
 "last_rollup": "2026-12-24T16:41Z",
 "last_scan": "2026-11-17T22:05Z",
-"updated": "2026-12-24T21:32Z"
+"updated": "2026-12-25T01:47Z"
 }
