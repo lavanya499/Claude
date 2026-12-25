@@ -60,7 +60,7 @@
  "Asana": {
   "matched": 7,
   "ok": true,
-  "total": 118,
+  "total": 117,
   "via": "greenhouse"
  },
  "Atlassian": {
@@ -84,7 +84,7 @@
  "Brex": {
   "matched": 0,
   "ok": true,
-  "total": 282,
+  "total": 283,
   "via": "greenhouse"
  },
  "Canva": {
@@ -102,13 +102,13 @@
  "Cloudflare": {
   "matched": 2,
   "ok": true,
-  "total": 543,
+  "total": 542,
   "via": "greenhouse"
  },
  "Cohere": {
   "matched": 2,
   "ok": true,
-  "total": 140,
+  "total": 141,
   "via": "ashby"
  },
  "Cresta": {
@@ -120,7 +120,7 @@
  "Datadog": {
   "matched": 2,
   "ok": true,
-  "total": 378,
+  "total": 375,
   "via": "greenhouse"
  },
  "Decagon": {
@@ -138,7 +138,7 @@
  "Delivery Hero": {
   "matched": 12,
   "ok": true,
-  "total": 599,
+  "total": 598,
   "via": "smartrecruiters"
  },
  "Deputy": {
@@ -167,7 +167,7 @@
  "ElevenLabs": {
   "matched": 0,
   "ok": true,
-  "total": 69,
+  "total": 68,
   "via": "ashby"
  },
  "Expedia Group": {
@@ -190,7 +190,7 @@
  "Geotab": {
   "matched": 8,
   "ok": true,
-  "total": 63,
+  "total": 65,
   "via": "greenhouse"
  },
  "GetYourGuide": {
@@ -253,7 +253,7 @@
  "LinkedIn": {
   "matched": 0,
   "ok": true,
-  "total": 173,
+  "total": 172,
   "via": "smartrecruiters"
  },
  "LinkedIn (all companies)": {
@@ -323,7 +323,7 @@
  "Netflix": {
   "matched": 1,
   "ok": true,
-  "total": 166,
+  "total": 165,
   "via": "eightfold"
  },
  "New Relic": {
@@ -335,19 +335,19 @@
  "Nium": {
   "matched": 4,
   "ok": true,
-  "total": 39,
+  "total": 40,
   "via": "lever"
  },
  "Okta": {
   "matched": 3,
   "ok": true,
-  "total": 318,
+  "total": 314,
   "via": "greenhouse"
  },
  "OpenAI": {
   "matched": 0,
   "ok": true,
-  "total": 877,
+  "total": 878,
   "via": "ashby"
  },
  "Oyster": {
@@ -409,8 +409,9 @@
   "via": "greenhouse"
  },
  "Salesforce": {
-  "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
-  "ok": false,
+  "matched": 1,
+  "ok": true,
+  "total": 298,
   "via": "workday"
  },
  "Scale AI": {
@@ -451,7 +452,7 @@
  "Stripe": {
   "matched": 17,
   "ok": true,
-  "total": 724,
+  "total": 721,
   "via": "greenhouse"
  },
  "SumUp": {
@@ -503,7 +504,7 @@
  "Wealthsimple": {
   "matched": 1,
   "ok": true,
-  "total": 24,
+  "total": 26,
   "via": "ashby"
  },
  "Wise": {
