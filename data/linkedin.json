@@ -1,13 +1,13 @@
 {
-"blocked_until": "2026-12-26T14:47Z",
+"blocked_until": "2026-12-26T19:29Z",
 "health": {
-"calls": 3,
-"cards": 20,
+"calls": 1,
+"cards": 0,
 "errors": 1,
 "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-"new": 7,
+"new": 0,
 "rate_limited": true,
-"requests": 3,
+"requests": 1,
 "window_min": 1440
 },
 "jobs": {
@@ -645,24 +645,6 @@
 "url": "https://www.linkedin.com/jobs/view/4438072278/",
 "visa": ""
 },
-"4442635105": {
-"company": "GovTech Singapore",
-"dup": false,
-"first_seen_at": "2026-12-19T18:26Z",
-"id": "4442635105",
-"level": "unlevelled",
-"location": "Singapore",
-"posted": "2026-12-19",
-"posted_ts": "2026-12-19T16:27Z",
-"regions": [
-"Singapore"
-],
-"score": 51,
-"tier": 3,
-"title": "Product Manager, Excellence & Performance",
-"url": "https://www.linkedin.com/jobs/view/4442635105/",
-"visa": ""
-},
 "4444337192": {
 "company": "GXBank",
 "dup": false,
@@ -787,25 +769,6 @@
 "tier": 2,
 "title": "Principal Product Manager, AI Enablement",
 "url": "https://www.linkedin.com/jobs/view/4449378057/",
-"visa": ""
-},
-"4450448813": {
-"company": "Medline Australia",
-"dup": false,
-"first_seen_at": "2026-12-19T14:13Z",
-"id": "4450448813",
-"level": "unlevelled",
-"location": "New South Wales, Australia",
-"posted": "2026-12-19",
-"posted_ts": "2026-12-19T13:58Z",
-"regions": [
-"UK",
-"Australia"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager - Cardiac & Interventional Procedure Solutions",
-"url": "https://www.linkedin.com/jobs/view/4450448813/",
 "visa": ""
 },
 "4451117643": {
@@ -1059,24 +1022,6 @@
 "url": "https://www.linkedin.com/jobs/view/4461182747/",
 "visa": ""
 },
-"4461765488": {
-"company": "Klook",
-"dup": false,
-"first_seen_at": "2026-12-19T18:26Z",
-"id": "4461765488",
-"level": "senior",
-"location": "Singapore, Singapore",
-"posted": "2026-12-19",
-"posted_ts": "2026-12-19T13:27Z",
-"regions": [
-"Singapore"
-],
-"score": 67,
-"tier": 3,
-"title": "Senior Product Manager, User Journey",
-"url": "https://www.linkedin.com/jobs/view/4461765488/",
-"visa": ""
-},
 "4461966449": {
 "company": "Richemont",
 "dup": false,
@@ -1110,24 +1055,6 @@
 "tier": 3,
 "title": "Product Manager - Paris",
 "url": "https://www.linkedin.com/jobs/view/4462495006/",
-"visa": ""
-},
-"4462765666": {
-"company": "Voodoo",
-"dup": false,
-"first_seen_at": "2026-12-19T14:13Z",
-"id": "4462765666",
-"level": "senior",
-"location": "Lisbon, Lisbon, Portugal",
-"posted": "2026-12-19",
-"posted_ts": "2026-12-19T12:13Z",
-"regions": [
-"Europe"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager - Paper.io 2",
-"url": "https://www.linkedin.com/jobs/view/4462765666/",
 "visa": ""
 },
 "4462771629": {
@@ -1218,24 +1145,6 @@
 "tier": 3,
 "title": "Product Manager, Open Innovation Platform",
 "url": "https://www.linkedin.com/jobs/view/4464628584/",
-"visa": ""
-},
-"4469018473": {
-"company": "GovTech Singapore",
-"dup": false,
-"first_seen_at": "2026-12-19T18:26Z",
-"id": "4469018473",
-"level": "senior",
-"location": "Singapore",
-"posted": "2026-12-19",
-"posted_ts": "2026-12-19T15:27Z",
-"regions": [
-"Singapore"
-],
-"score": 67,
-"tier": 3,
-"title": "Lead / Senior Product Manager, Ministry of Sustainability and the Environment (MSE)",
-"url": "https://www.linkedin.com/jobs/view/4469018473/",
 "visa": ""
 },
 "4469331120": {
@@ -1398,24 +1307,6 @@
 "tier": 3,
 "title": "Senior Technical Product Manager - Advertising solutions",
 "url": "https://www.linkedin.com/jobs/view/4471667487/",
-"visa": ""
-},
-"4471690189": {
-"company": "JPMorganChase",
-"dup": false,
-"first_seen_at": "2026-12-19T18:26Z",
-"id": "4471690189",
-"level": "stretch",
-"location": "Singapore, Singapore",
-"posted": "2026-12-19",
-"posted_ts": "2026-12-19T10:27Z",
-"regions": [
-"Singapore"
-],
-"score": 49,
-"tier": 3,
-"title": "Payments - Regional Receivables & Country Product Manager - Vice President",
-"url": "https://www.linkedin.com/jobs/view/4471690189/",
 "visa": ""
 },
 "4471720894": {
@@ -1614,24 +1505,6 @@
 "tier": 3,
 "title": "Analytical LCM Product Lead - Biologics",
 "url": "https://www.linkedin.com/jobs/view/4477319001/",
-"visa": ""
-},
-"4477333138": {
-"company": "UST",
-"dup": false,
-"first_seen_at": "2026-12-19T18:26Z",
-"id": "4477333138",
-"level": "senior",
-"location": "Singapore",
-"posted": "2026-12-19",
-"posted_ts": "2026-12-19T10:27Z",
-"regions": [
-"Singapore"
-],
-"score": 67,
-"tier": 3,
-"title": "Artificial Intelligence Governance Product Lead (AI Product Lead)",
-"url": "https://www.linkedin.com/jobs/view/4477333138/",
 "visa": ""
 },
 "4477377447": {
@@ -2304,24 +2177,6 @@
 "url": "https://www.linkedin.com/jobs/view/4485563409/",
 "visa": ""
 },
-"4485849106": {
-"company": "Ideals",
-"dup": false,
-"first_seen_at": "2026-12-19T14:13Z",
-"id": "4485849106",
-"level": "senior",
-"location": "Portugal",
-"posted": "2026-12-18",
-"posted_ts": "2026-12-18T16:13Z",
-"regions": [
-"Europe"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4485849106/",
-"visa": ""
-},
 "4485861923": {
 "company": "Birdeye",
 "dup": false,
@@ -2428,42 +2283,6 @@
 "tier": 3,
 "title": "Sr Product Manager, Contract to Cash",
 "url": "https://www.linkedin.com/jobs/view/4486608666/",
-"visa": ""
-},
-"4486781030": {
-"company": "Saxo Bank",
-"dup": false,
-"first_seen_at": "2026-12-19T18:26Z",
-"id": "4486781030",
-"level": "senior",
-"location": "Copenhagen, Capital Region of Denmark, Denmark",
-"posted": "2026-12-19",
-"posted_ts": "2026-12-19T15:26Z",
-"regions": [
-"Europe"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Pension Product Manager, Danish Pensions",
-"url": "https://www.linkedin.com/jobs/view/4486781030/",
-"visa": ""
-},
-"4486922438": {
-"company": "Citi",
-"dup": false,
-"first_seen_at": "2026-12-19T18:26Z",
-"id": "4486922438",
-"level": "stretch",
-"location": "Singapore, Singapore",
-"posted": "2026-12-19",
-"posted_ts": "2026-12-19T16:27Z",
-"regions": [
-"Singapore"
-],
-"score": 49,
-"tier": 3,
-"title": "Transaction Banking - Cross Border Payments Cluster Product Manager - Asia Cluster (Vice President)",
-"url": "https://www.linkedin.com/jobs/view/4486922438/",
 "visa": ""
 },
 "4487160955": {
@@ -2574,24 +2393,6 @@
 "tier": 3,
 "title": "Senior Product Manager META",
 "url": "https://www.linkedin.com/jobs/view/4487496929/",
-"visa": ""
-},
-"4487596511": {
-"company": "MYOB",
-"dup": false,
-"first_seen_at": "2026-12-19T18:26Z",
-"id": "4487596511",
-"level": "stretch",
-"location": "Melbourne, Victoria, Australia",
-"posted": "2026-12-19",
-"posted_ts": "2026-12-19T13:26Z",
-"regions": [
-"Australia"
-],
-"score": 48,
-"tier": 3,
-"title": "Head of Product, Practice",
-"url": "https://www.linkedin.com/jobs/view/4487596511/",
 "visa": ""
 },
 "4487669434": {
@@ -3368,24 +3169,6 @@
 "url": "https://www.linkedin.com/jobs/view/4494129033/",
 "visa": ""
 },
-"4494212622": {
-"company": "n8n",
-"dup": true,
-"first_seen_at": "2026-12-19T18:26Z",
-"id": "4494212622",
-"level": "reach",
-"location": "Portugal",
-"posted": "2026-12-19",
-"posted_ts": "2026-12-19T15:26Z",
-"regions": [
-"Europe"
-],
-"score": 67,
-"tier": 2,
-"title": "Group Product Manager - AI Experience",
-"url": "https://www.linkedin.com/jobs/view/4494212622/",
-"visa": ""
-},
 "4494561158": {
 "company": "Palo Alto Networks",
 "dup": false,
@@ -3458,24 +3241,6 @@
 "tier": 3,
 "title": "Technical Product Owner – IA y desarrollo de software",
 "url": "https://www.linkedin.com/jobs/view/4494902709/",
-"visa": ""
-},
-"4495045123": {
-"company": "emagine",
-"dup": false,
-"first_seen_at": "2026-12-19T14:13Z",
-"id": "4495045123",
-"level": "unlevelled",
-"location": "Lisbon, Lisbon, Portugal",
-"posted": "2026-12-18",
-"posted_ts": "2026-12-18T15:13Z",
-"regions": [
-"Europe"
-],
-"score": 54,
-"tier": 3,
-"title": "Júnior | Mid Product Owner - Lisbon - Hybrid Remote",
-"url": "https://www.linkedin.com/jobs/view/4495045123/",
 "visa": ""
 },
 "4495098751": {
@@ -3602,42 +3367,6 @@
 "tier": 3,
 "title": "Senior Product Manager- Core HR",
 "url": "https://www.linkedin.com/jobs/view/4495518169/",
-"visa": ""
-},
-"4495587401": {
-"company": "StarHub",
-"dup": false,
-"first_seen_at": "2026-12-19T18:26Z",
-"id": "4495587401",
-"level": "unlevelled",
-"location": "Singapore, Singapore",
-"posted": "2026-12-19",
-"posted_ts": "2026-12-19T10:27Z",
-"regions": [
-"Singapore"
-],
-"score": 51,
-"tier": 3,
-"title": "Product Manager, Enterprise Mobile",
-"url": "https://www.linkedin.com/jobs/view/4495587401/",
-"visa": ""
-},
-"4495597315": {
-"company": "Traveloka",
-"dup": false,
-"first_seen_at": "2026-12-19T18:26Z",
-"id": "4495597315",
-"level": "senior",
-"location": "Singapore, Singapore",
-"posted": "2026-12-19",
-"posted_ts": "2026-12-19T09:27Z",
-"regions": [
-"Singapore"
-],
-"score": 67,
-"tier": 3,
-"title": "Senior Technical Product Manager, Accommodation",
-"url": "https://www.linkedin.com/jobs/view/4495597315/",
 "visa": ""
 },
 "4495819909": {
@@ -5084,24 +4813,6 @@
 "url": "https://www.linkedin.com/jobs/view/4502482279/",
 "visa": ""
 },
-"4502582732": {
-"company": "Satair",
-"dup": false,
-"first_seen_at": "2026-12-19T18:26Z",
-"id": "4502582732",
-"level": "unlevelled",
-"location": "Copenhagen Metropolitan Area",
-"posted": "2026-12-19",
-"posted_ts": "2026-12-19T16:26Z",
-"regions": [
-"Europe"
-],
-"score": 54,
-"tier": 3,
-"title": "A220 Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4502582732/",
-"visa": ""
-},
 "4502592971": {
 "company": "Zakat, Tax and Customs Authority",
 "dup": false,
@@ -5371,24 +5082,6 @@
 "tier": 3,
 "title": "(Senior) Product Manager (m/w/d) – B2B-Produkte Insurtech & AI",
 "url": "https://www.linkedin.com/jobs/view/4502877014/",
-"visa": ""
-},
-"4502957817": {
-"company": "Fundraise Up",
-"dup": false,
-"first_seen_at": "2026-12-19T14:13Z",
-"id": "4502957817",
-"level": "senior",
-"location": "Portugal",
-"posted": "2026-12-18",
-"posted_ts": "2026-12-18T18:13Z",
-"regions": [
-"Europe"
-],
-"score": 70,
-"tier": 3,
-"title": "Lead Product Manager, Online Donations",
-"url": "https://www.linkedin.com/jobs/view/4502957817/",
 "visa": ""
 },
 "4503093165": {
@@ -5679,25 +5372,6 @@
 "url": "https://www.linkedin.com/jobs/view/4503311015/",
 "visa": ""
 },
-"4503320997": {
-"company": "Crimson Education",
-"dup": false,
-"first_seen_at": "2026-12-19T14:13Z",
-"id": "4503320997",
-"level": "senior",
-"location": "Sydney, New South Wales, Australia",
-"posted": "2026-12-19",
-"posted_ts": "2026-12-19T05:14Z",
-"regions": [
-"UK",
-"Australia"
-],
-"score": 70,
-"tier": 3,
-"title": "Product Lead, Focus (Executive Function Program)",
-"url": "https://www.linkedin.com/jobs/view/4503320997/",
-"visa": ""
-},
 "4503324938": {
 "company": "Crimson Education",
 "dup": false,
@@ -5714,24 +5388,6 @@
 "tier": 3,
 "title": "Product Lead, Focus (Executive Function Program)",
 "url": "https://www.linkedin.com/jobs/view/4503324938/",
-"visa": ""
-},
-"4503344085": {
-"company": "Crimson Education",
-"dup": false,
-"first_seen_at": "2026-12-19T14:13Z",
-"id": "4503344085",
-"level": "senior",
-"location": "Melbourne, Victoria, Australia",
-"posted": "2026-12-19",
-"posted_ts": "2026-12-19T05:14Z",
-"regions": [
-"Australia"
-],
-"score": 70,
-"tier": 3,
-"title": "Product Lead, Focus (Executive Function Program)",
-"url": "https://www.linkedin.com/jobs/view/4503344085/",
 "visa": ""
 },
 "4503344549": {
@@ -6839,25 +6495,6 @@
 "url": "https://www.linkedin.com/jobs/view/4504099573/",
 "visa": ""
 },
-"4504141383": {
-"company": "HelloFresh",
-"dup": false,
-"first_seen_at": "2026-12-19T14:13Z",
-"id": "4504141383",
-"level": "stretch",
-"location": "Sydney, New South Wales, Australia",
-"posted": "2026-12-18",
-"posted_ts": "2026-12-18T19:13Z",
-"regions": [
-"UK",
-"Australia"
-],
-"score": 48,
-"tier": 3,
-"title": "Director of Product Development & Strategy",
-"url": "https://www.linkedin.com/jobs/view/4504141383/",
-"visa": ""
-},
 "4504182329": {
 "company": "Agilent Technologies",
 "dup": false,
@@ -6874,24 +6511,6 @@
 "tier": 3,
 "title": "Product Manager – Vacuum Products Division (VPD)",
 "url": "https://www.linkedin.com/jobs/view/4504182329/",
-"visa": ""
-},
-"4504195287": {
-"company": "Malwarebytes",
-"dup": false,
-"first_seen_at": "2026-12-19T14:13Z",
-"id": "4504195287",
-"level": "unlevelled",
-"location": "Portugal",
-"posted": "2026-12-19",
-"posted_ts": "2026-12-19T00:13Z",
-"regions": [
-"Europe"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager, Platform Growth",
-"url": "https://www.linkedin.com/jobs/view/4504195287/",
 "visa": ""
 },
 "4504287635": {
@@ -6948,42 +6567,6 @@
 "url": "https://www.linkedin.com/jobs/view/4504299103/",
 "visa": ""
 },
-"4504310501": {
-"company": "ByteDance",
-"dup": false,
-"first_seen_at": "2026-12-19T18:26Z",
-"id": "4504310501",
-"level": "unlevelled",
-"location": "Singapore, Singapore",
-"posted": "2026-12-19",
-"posted_ts": "2026-12-19T04:27Z",
-"regions": [
-"Singapore"
-],
-"score": 51,
-"tier": 3,
-"title": "Consumer Financing Product Manager, ROW Markets - Global Payment - Global Payment",
-"url": "https://www.linkedin.com/jobs/view/4504310501/",
-"visa": ""
-},
-"4504335322": {
-"company": "Land Transport Authority (LTA) Singapore",
-"dup": false,
-"first_seen_at": "2026-12-19T18:26Z",
-"id": "4504335322",
-"level": "senior",
-"location": "Singapore, Singapore",
-"posted": "2026-12-19",
-"posted_ts": "2026-12-19T08:27Z",
-"regions": [
-"Singapore"
-],
-"score": 67,
-"tier": 3,
-"title": "[LTA-TRO] PRODUCT LEAD (SENSOR SYSTEMS), TRAFFIC LIGHT MGMT & SENSORS",
-"url": "https://www.linkedin.com/jobs/view/4504335322/",
-"visa": ""
-},
 "4504358024": {
 "company": "McKesson",
 "dup": false,
@@ -7000,24 +6583,6 @@
 "tier": 3,
 "title": "Sr. AI Technical Product Owner",
 "url": "https://www.linkedin.com/jobs/view/4504358024/",
-"visa": ""
-},
-"4504367577": {
-"company": "HelloFresh",
-"dup": false,
-"first_seen_at": "2026-12-19T18:26Z",
-"id": "4504367577",
-"level": "unlevelled",
-"location": "Copenhagen Municipality, Capital Region of Denmark, Denmark",
-"posted": "2026-12-19",
-"posted_ts": "2026-12-19T18:21Z",
-"regions": [
-"Europe"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager, Commercial Strategy and Campaign Management (all genders)",
-"url": "https://www.linkedin.com/jobs/view/4504367577/",
 "visa": ""
 },
 "4504380415": {
@@ -10400,5 +9965,5 @@
 "last_block_ping": "2026-12-26T14:07Z",
 "last_rollup": "2026-12-26T14:07Z",
 "last_scan": "2026-11-17T22:05Z",
-"updated": "2026-12-26T14:07Z"
+"updated": "2026-12-26T18:49Z"
 }

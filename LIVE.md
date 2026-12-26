@@ -1,6 +1,6 @@
 # Live LinkedIn roles (last 48 hours, newest first)
 
-Updated 26 Dec 19:37 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
+Updated 27 Dec 00:19 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
 
 ## Target companies (1)
 
@@ -13,8 +13,8 @@ Updated 26 Dec 19:37 IST. Scanned every 15 minutes across 21 countries. A leadin
 | Posted (IST) | Company | Role | Where | Level | Score |
 |---|---|---|---|---|---|
 | 26 Dec 18:37 | Kraken | [Sr Product Manager - Virality, Referrals & KOL](https://www.linkedin.com/jobs/view/4489295834/) | Switzerland | senior | 70 |
-| 26 Dec 17:37 | Brugg Cables / Terna Energy Solutions | [Product Manager](https://www.linkedin.com/jobs/view/4497803678/) | Brugg, Aargau, Switzerland | unlevelled | 54 |
 | 26 Dec 17:37 | Kraken | [Sr Product Manager - Virality, Referrals & KOL](https://www.linkedin.com/jobs/view/4489293985/) | Sweden | senior | 70 |
+| 26 Dec 17:37 | Brugg Cables / Terna Energy Solutions | [Product Manager](https://www.linkedin.com/jobs/view/4497803678/) | Brugg, Aargau, Switzerland | unlevelled | 54 |
 | 26 Dec 16:37 | Teva Pharmaceuticals | [(Senior) Product Manager Ix & Specialty Care (m/w/d) 80-100%](https://www.linkedin.com/jobs/view/4472719696/) | Basel, Switzerland | senior | 70 |
 | 26 Dec 16:37 | ABB | [Global Product Manager for RTO](https://www.linkedin.com/jobs/view/4504296561/) | Malmo, Skåne County, Sweden | unlevelled | 54 |
 | 26 Dec 12:26 | Academia United | [Product Manager / International Higher Education (MENA)](https://www.linkedin.com/jobs/view/4504287635/) | Dubai, United Arab Emirates | unlevelled | 54 |
