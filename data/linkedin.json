@@ -1,13 +1,13 @@
 {
-"blocked_until": "2026-12-25T21:40Z",
+"blocked_until": "2026-12-26T01:39Z",
 "health": {
-"calls": 2,
-"cards": 10,
+"calls": 7,
+"cards": 60,
 "errors": 1,
 "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-"new": 7,
+"new": 26,
 "rate_limited": true,
-"requests": 2,
+"requests": 7,
 "window_min": 1440
 },
 "jobs": {
@@ -85,24 +85,6 @@
 "url": "https://www.linkedin.com/jobs/view/4296081637/",
 "visa": ""
 },
-"4336821317": {
-"company": "Scale",
-"dup": false,
-"first_seen_at": "2026-12-18T23:21Z",
-"id": "4336821317",
-"level": "unlevelled",
-"location": "Dubai, Dubai, United Arab Emirates",
-"posted": "2026-12-18",
-"posted_ts": "2026-12-18T15:21Z",
-"regions": [
-"Gulf"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager of AI Applications, Global Public Sector",
-"url": "https://www.linkedin.com/jobs/view/4336821317/",
-"visa": ""
-},
 "4354414680": {
 "company": "Tactiq",
 "dup": false,
@@ -120,24 +102,6 @@
 "tier": 3,
 "title": "Principal Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4354414680/",
-"visa": ""
-},
-"4363534320": {
-"company": "Scale",
-"dup": false,
-"first_seen_at": "2026-12-18T23:21Z",
-"id": "4363534320",
-"level": "unlevelled",
-"location": "Riyadh, Riyadh, Saudi Arabia",
-"posted": "2026-12-18",
-"posted_ts": "2026-12-18T14:21Z",
-"regions": [
-"Gulf"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager of AI Applications, Global Public Sector",
-"url": "https://www.linkedin.com/jobs/view/4363534320/",
 "visa": ""
 },
 "4366446032": {
@@ -229,6 +193,24 @@
 "tier": 2,
 "title": "Staff Product Manager, Yield",
 "url": "https://www.linkedin.com/jobs/view/4386653961/",
+"visa": ""
+},
+"4387105358": {
+"company": "Cohere",
+"dup": true,
+"first_seen_at": "2026-12-26T00:59Z",
+"id": "4387105358",
+"level": "unlevelled",
+"location": "London, England, United Kingdom",
+"posted": "2026-12-25",
+"posted_ts": "2026-12-25T13:59Z",
+"regions": [
+"UK"
+],
+"score": 88,
+"tier": 1,
+"title": "Product Manager, Agent Harness & Modelling",
+"url": "https://www.linkedin.com/jobs/view/4387105358/",
 "visa": ""
 },
 "4394787731": {
@@ -483,24 +465,6 @@
 "url": "https://www.linkedin.com/jobs/view/4434171164/",
 "visa": ""
 },
-"4434187540": {
-"company": "Affirm",
-"dup": true,
-"first_seen_at": "2026-12-18T23:21Z",
-"id": "4434187540",
-"level": "senior",
-"location": "Winnipeg, Manitoba, Canada",
-"posted": "2026-12-18",
-"posted_ts": "2026-12-18T10:21Z",
-"regions": [
-"Canada"
-],
-"score": 80,
-"tier": 2,
-"title": "Senior Product Manager, Credit & Pricing",
-"url": "https://www.linkedin.com/jobs/view/4434187540/",
-"visa": ""
-},
 "4434192386": {
 "company": "Affirm",
 "dup": true,
@@ -717,6 +681,24 @@
 "url": "https://www.linkedin.com/jobs/view/4437852814/",
 "visa": ""
 },
+"4438072278": {
+"company": "JioStar",
+"dup": false,
+"first_seen_at": "2026-12-26T00:59Z",
+"id": "4438072278",
+"level": "unlevelled",
+"location": "Greater Bengaluru Area",
+"posted": "2026-12-25",
+"posted_ts": "2026-12-25T11:59Z",
+"regions": [
+"India"
+],
+"score": 47,
+"tier": 3,
+"title": "Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4438072278/",
+"visa": ""
+},
 "4440440726": {
 "company": "Mendix",
 "dup": false,
@@ -861,6 +843,24 @@
 "url": "https://www.linkedin.com/jobs/view/4444934435/",
 "visa": ""
 },
+"4447204023": {
+"company": "Entrust",
+"dup": false,
+"first_seen_at": "2026-12-26T00:59Z",
+"id": "4447204023",
+"level": "senior",
+"location": "London, England, United Kingdom",
+"posted": "2026-12-25",
+"posted_ts": "2026-12-25T22:59Z",
+"regions": [
+"UK"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager, Document Understanding",
+"url": "https://www.linkedin.com/jobs/view/4447204023/",
+"visa": ""
+},
 "4449378057": {
 "company": "Grab",
 "dup": true,
@@ -914,24 +914,6 @@
 "tier": 2,
 "title": "Senior Product Manager, 1: Many Merchant Growth",
 "url": "https://www.linkedin.com/jobs/view/4450996978/",
-"visa": ""
-},
-"4451108606": {
-"company": "Affirm",
-"dup": true,
-"first_seen_at": "2026-12-18T23:21Z",
-"id": "4451108606",
-"level": "senior",
-"location": "Edmonton, Alberta, Canada",
-"posted": "2026-12-18",
-"posted_ts": "2026-12-18T10:21Z",
-"regions": [
-"Canada"
-],
-"score": 80,
-"tier": 2,
-"title": "Senior Product Manager, 1: Many Merchant Growth",
-"url": "https://www.linkedin.com/jobs/view/4451108606/",
 "visa": ""
 },
 "4451117643": {
@@ -1364,24 +1346,6 @@
 "url": "https://www.linkedin.com/jobs/view/4469018473/",
 "visa": ""
 },
-"4469190584": {
-"company": "Property Finder",
-"dup": false,
-"first_seen_at": "2026-12-18T23:21Z",
-"id": "4469190584",
-"level": "senior",
-"location": "Dubai, United Arab Emirates",
-"posted": "2026-12-18",
-"posted_ts": "2026-12-18T15:21Z",
-"regions": [
-"Gulf"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager - Growth",
-"url": "https://www.linkedin.com/jobs/view/4469190584/",
-"visa": ""
-},
 "4469301431": {
 "company": "Horizon Quantum",
 "dup": false,
@@ -1706,6 +1670,42 @@
 "url": "https://www.linkedin.com/jobs/view/4473075275/",
 "visa": ""
 },
+"4473282929": {
+"company": "Forbes Advisor",
+"dup": false,
+"first_seen_at": "2026-12-26T00:59Z",
+"id": "4473282929",
+"level": "senior",
+"location": "London, England, United Kingdom",
+"posted": "2026-12-25",
+"posted_ts": "2026-12-25T13:59Z",
+"regions": [
+"UK"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager, Formations (Remote)",
+"url": "https://www.linkedin.com/jobs/view/4473282929/",
+"visa": ""
+},
+"4473781497": {
+"company": "QAD",
+"dup": false,
+"first_seen_at": "2026-12-26T00:59Z",
+"id": "4473781497",
+"level": "unlevelled",
+"location": "Pune/Pimpri-Chinchwad Area",
+"posted": "2026-12-25",
+"posted_ts": "2026-12-25T13:59Z",
+"regions": [
+"India"
+],
+"score": 47,
+"tier": 3,
+"title": "Product Manager (Direct Procurement)",
+"url": "https://www.linkedin.com/jobs/view/4473781497/",
+"visa": ""
+},
 "4477033231": {
 "company": "Altana",
 "dup": false,
@@ -1722,6 +1722,24 @@
 "tier": 3,
 "title": "Senior Agent Product Manager, LSP (Amsterdam)",
 "url": "https://www.linkedin.com/jobs/view/4477033231/",
+"visa": ""
+},
+"4477310393": {
+"company": "SiteMinder",
+"dup": false,
+"first_seen_at": "2026-12-26T00:59Z",
+"id": "4477310393",
+"level": "unlevelled",
+"location": "Pune Division, Maharashtra, India",
+"posted": "2026-12-25",
+"posted_ts": "2026-12-25T09:59Z",
+"regions": [
+"India"
+],
+"score": 47,
+"tier": 3,
+"title": "Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4477310393/",
 "visa": ""
 },
 "4477319001": {
@@ -1888,24 +1906,6 @@
 "url": "https://www.linkedin.com/jobs/view/4478659831/",
 "visa": ""
 },
-"4478853744": {
-"company": "Veeva Systems",
-"dup": false,
-"first_seen_at": "2026-12-18T23:21Z",
-"id": "4478853744",
-"level": "senior",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-12-18",
-"posted_ts": "2026-12-18T15:21Z",
-"regions": [
-"Canada"
-],
-"score": 67,
-"tier": 3,
-"title": "Senior Product Manager - PromoMats",
-"url": "https://www.linkedin.com/jobs/view/4478853744/",
-"visa": ""
-},
 "4478905939": {
 "company": "Kpler",
 "dup": false,
@@ -1922,6 +1922,42 @@
 "tier": 3,
 "title": "Senior Product Manager - Containers & Automotive Intelligence",
 "url": "https://www.linkedin.com/jobs/view/4478905939/",
+"visa": ""
+},
+"4478912574": {
+"company": "Kpler",
+"dup": false,
+"first_seen_at": "2026-12-26T00:59Z",
+"id": "4478912574",
+"level": "senior",
+"location": "London Area, United Kingdom",
+"posted": "2026-12-25",
+"posted_ts": "2026-12-25T13:59Z",
+"regions": [
+"UK"
+],
+"score": 74,
+"tier": 3,
+"title": "Senior Product Manager, Cruise Liners & Port Operations",
+"url": "https://www.linkedin.com/jobs/view/4478912574/",
+"visa": ""
+},
+"4478920345": {
+"company": "Kpler",
+"dup": false,
+"first_seen_at": "2026-12-26T00:59Z",
+"id": "4478920345",
+"level": "senior",
+"location": "London Area, United Kingdom",
+"posted": "2026-12-25",
+"posted_ts": "2026-12-25T13:59Z",
+"regions": [
+"UK"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager - Containers & Automotive Intelligence",
+"url": "https://www.linkedin.com/jobs/view/4478920345/",
 "visa": ""
 },
 "4479111814": {
@@ -2159,6 +2195,24 @@
 "url": "https://www.linkedin.com/jobs/view/4480753608/",
 "visa": ""
 },
+"4480769885": {
+"company": "JFrog",
+"dup": false,
+"first_seen_at": "2026-12-26T00:59Z",
+"id": "4480769885",
+"level": "senior",
+"location": "Bengaluru, Karnataka, India",
+"posted": "2026-12-25",
+"posted_ts": "2026-12-25T11:59Z",
+"regions": [
+"India"
+],
+"score": 63,
+"tier": 3,
+"title": "Senior Product Manager - JFS",
+"url": "https://www.linkedin.com/jobs/view/4480769885/",
+"visa": ""
+},
 "4480798157": {
 "company": "Techary",
 "dup": false,
@@ -2303,6 +2357,24 @@
 "url": "https://www.linkedin.com/jobs/view/4481575120/",
 "visa": ""
 },
+"4481768110": {
+"company": "Productboard",
+"dup": false,
+"first_seen_at": "2026-12-26T00:59Z",
+"id": "4481768110",
+"level": "reach",
+"location": "London, England, United Kingdom",
+"posted": "2026-12-25",
+"posted_ts": "2026-12-25T13:59Z",
+"regions": [
+"UK"
+],
+"score": 54,
+"tier": 3,
+"title": "Staff Product Manager, AI Pipelines (London / Dublin / Prague)",
+"url": "https://www.linkedin.com/jobs/view/4481768110/",
+"visa": ""
+},
 "4482114821": {
 "company": "Heart Mind Talent",
 "dup": false,
@@ -2319,6 +2391,60 @@
 "tier": 3,
 "title": "Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4482114821/",
+"visa": ""
+},
+"4482131726": {
+"company": "Geotab",
+"dup": true,
+"first_seen_at": "2026-12-26T00:59Z",
+"id": "4482131726",
+"level": "senior",
+"location": "Reading, England, United Kingdom",
+"posted": "2026-12-25",
+"posted_ts": "2026-12-25T17:59Z",
+"regions": [
+"UK"
+],
+"score": 83,
+"tier": 2,
+"title": "Senior Product Manager, Vehicle Data (Regional Growth) – EMEA",
+"url": "https://www.linkedin.com/jobs/view/4482131726/",
+"visa": ""
+},
+"4482139164": {
+"company": "Geotab",
+"dup": true,
+"first_seen_at": "2026-12-26T00:59Z",
+"id": "4482139164",
+"level": "senior",
+"location": "London, England, United Kingdom",
+"posted": "2026-12-25",
+"posted_ts": "2026-12-25T17:59Z",
+"regions": [
+"UK"
+],
+"score": 83,
+"tier": 2,
+"title": "Senior Product Manager, Vehicle Data (Regional Growth) – EMEA",
+"url": "https://www.linkedin.com/jobs/view/4482139164/",
+"visa": ""
+},
+"4482160974": {
+"company": "Fundamental",
+"dup": false,
+"first_seen_at": "2026-12-26T00:59Z",
+"id": "4482160974",
+"level": "unlevelled",
+"location": "London Area, United Kingdom",
+"posted": "2026-12-25",
+"posted_ts": "2026-12-25T12:59Z",
+"regions": [
+"UK"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager - Data Science",
+"url": "https://www.linkedin.com/jobs/view/4482160974/",
 "visa": ""
 },
 "4482434391": {
@@ -2418,7 +2544,7 @@
 "id": "4484733295",
 "level": "unlevelled",
 "location": "Brentford, England, United Kingdom",
-"posted": "2026-12-18",
+"posted": "2026-12-25",
 "posted_ts": "2026-12-18T23:15Z",
 "regions": [
 "UK"
@@ -2500,24 +2626,6 @@
 "tier": 3,
 "title": "Senior Product Manager, Voice AI",
 "url": "https://www.linkedin.com/jobs/view/4485861923/",
-"visa": ""
-},
-"4485882030": {
-"company": "Asana",
-"dup": true,
-"first_seen_at": "2026-12-18T23:21Z",
-"id": "4485882030",
-"level": "senior",
-"location": "Vancouver, British Columbia, Canada",
-"posted": "2026-12-18",
-"posted_ts": "2026-12-18T16:21Z",
-"regions": [
-"Canada"
-],
-"score": 87,
-"tier": 1,
-"title": "Lead Product Manager, APIs and MCP",
-"url": "https://www.linkedin.com/jobs/view/4485882030/",
 "visa": ""
 },
 "4486202506": {
@@ -3152,6 +3260,60 @@
 "url": "https://www.linkedin.com/jobs/view/4488893609/",
 "visa": ""
 },
+"4489008422": {
+"company": "Preply",
+"dup": false,
+"first_seen_at": "2026-12-26T00:59Z",
+"id": "4489008422",
+"level": "senior",
+"location": "London, England, United Kingdom",
+"posted": "2026-12-25",
+"posted_ts": "2026-12-25T15:59Z",
+"regions": [
+"UK"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager - Data Products",
+"url": "https://www.linkedin.com/jobs/view/4489008422/",
+"visa": ""
+},
+"4489019132": {
+"company": "Everpure",
+"dup": false,
+"first_seen_at": "2026-12-26T00:59Z",
+"id": "4489019132",
+"level": "senior",
+"location": "Bengaluru, Karnataka, India",
+"posted": "2026-12-25",
+"posted_ts": "2026-12-25T13:59Z",
+"regions": [
+"India"
+],
+"score": 63,
+"tier": 3,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4489019132/",
+"visa": ""
+},
+"4489027390": {
+"company": "9fin",
+"dup": false,
+"first_seen_at": "2026-12-26T00:59Z",
+"id": "4489027390",
+"level": "senior",
+"location": "London Area, United Kingdom",
+"posted": "2026-12-25",
+"posted_ts": "2026-12-25T14:59Z",
+"regions": [
+"UK"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager (Platform & Developer Experience)",
+"url": "https://www.linkedin.com/jobs/view/4489027390/",
+"visa": ""
+},
 "4489059821": {
 "company": "Insignia Financial",
 "dup": false,
@@ -3225,6 +3387,24 @@
 "url": "https://www.linkedin.com/jobs/view/4489154649/",
 "visa": ""
 },
+"4489200668": {
+"company": "Sabre",
+"dup": false,
+"first_seen_at": "2026-12-26T00:59Z",
+"id": "4489200668",
+"level": "senior",
+"location": "Bengaluru, Karnataka, India",
+"posted": "2026-12-25",
+"posted_ts": "2026-12-25T14:59Z",
+"regions": [
+"India"
+],
+"score": 63,
+"tier": 3,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4489200668/",
+"visa": ""
+},
 "4489283028": {
 "company": "TeamSystem",
 "dup": false,
@@ -3261,6 +3441,24 @@
 "url": "https://www.linkedin.com/jobs/view/4489421719/",
 "visa": ""
 },
+"4489506180": {
+"company": "Kraken",
+"dup": false,
+"first_seen_at": "2026-12-26T00:59Z",
+"id": "4489506180",
+"level": "senior",
+"location": "Ireland",
+"posted": "2026-12-25",
+"posted_ts": "2026-12-25T14:00Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Sr Product Manager - Virality, Referrals & KOL",
+"url": "https://www.linkedin.com/jobs/view/4489506180/",
+"visa": ""
+},
 "4489913210": {
 "company": "Supermicro",
 "dup": false,
@@ -3295,6 +3493,42 @@
 "tier": 3,
 "title": "Senior Product Manager (Merchant-side AI)",
 "url": "https://www.linkedin.com/jobs/view/4489937332/",
+"visa": ""
+},
+"4490099137": {
+"company": "Guidewire Software",
+"dup": false,
+"first_seen_at": "2026-12-26T00:59Z",
+"id": "4490099137",
+"level": "unlevelled",
+"location": "Bengaluru, Karnataka, India",
+"posted": "2026-12-25",
+"posted_ts": "2026-12-25T12:59Z",
+"regions": [
+"India"
+],
+"score": 47,
+"tier": 3,
+"title": "Product Manager, Data Platform (Data Access & Integration)",
+"url": "https://www.linkedin.com/jobs/view/4490099137/",
+"visa": ""
+},
+"4490302068": {
+"company": "Guidewire Software",
+"dup": false,
+"first_seen_at": "2026-12-26T00:59Z",
+"id": "4490302068",
+"level": "senior",
+"location": "Bengaluru, Karnataka, India",
+"posted": "2026-12-25",
+"posted_ts": "2026-12-25T12:59Z",
+"regions": [
+"India"
+],
+"score": 63,
+"tier": 3,
+"title": "Senior Product Manager, Data Platform (Data Ingestion, Integration & Access)",
+"url": "https://www.linkedin.com/jobs/view/4490302068/",
 "visa": ""
 },
 "4490357617": {
@@ -3802,24 +4036,6 @@
 "url": "https://www.linkedin.com/jobs/view/4495033878/",
 "visa": ""
 },
-"4495044807": {
-"company": "Hopper",
-"dup": false,
-"first_seen_at": "2026-12-18T23:21Z",
-"id": "4495044807",
-"level": "unlevelled",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-12-18",
-"posted_ts": "2026-12-18T11:21Z",
-"regions": [
-"Canada"
-],
-"score": 51,
-"tier": 3,
-"title": "Growth Product Manager, HTS Media",
-"url": "https://www.linkedin.com/jobs/view/4495044807/",
-"visa": ""
-},
 "4495045123": {
 "company": "emagine",
 "dup": false,
@@ -3836,24 +4052,6 @@
 "tier": 3,
 "title": "Júnior | Mid Product Owner - Lisbon - Hybrid Remote",
 "url": "https://www.linkedin.com/jobs/view/4495045123/",
-"visa": ""
-},
-"4495045216": {
-"company": "Kraken",
-"dup": false,
-"first_seen_at": "2026-12-18T23:21Z",
-"id": "4495045216",
-"level": "senior",
-"location": "United Arab Emirates",
-"posted": "2026-12-18",
-"posted_ts": "2026-12-18T13:21Z",
-"regions": [
-"Gulf"
-],
-"score": 70,
-"tier": 3,
-"title": "Sr Product Manager - Quantitative Growth",
-"url": "https://www.linkedin.com/jobs/view/4495045216/",
 "visa": ""
 },
 "4495047216": {
@@ -3998,24 +4196,6 @@
 "tier": 3,
 "title": "Senior Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4495277618/",
-"visa": ""
-},
-"4495289493": {
-"company": "Al-Futtaim",
-"dup": false,
-"first_seen_at": "2026-12-18T23:21Z",
-"id": "4495289493",
-"level": "unlevelled",
-"location": "Saudi Arabia",
-"posted": "2026-12-18",
-"posted_ts": "2026-12-18T12:21Z",
-"regions": [
-"Gulf"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager - Maxus | Al-Futtaim Automotive | FAMCO",
-"url": "https://www.linkedin.com/jobs/view/4495289493/",
 "visa": ""
 },
 "4495346882": {
@@ -5173,6 +5353,42 @@
 "url": "https://www.linkedin.com/jobs/view/4498135775/",
 "visa": ""
 },
+"4498149233": {
+"company": "JPMorganChase",
+"dup": false,
+"first_seen_at": "2026-12-26T00:59Z",
+"id": "4498149233",
+"level": "stretch",
+"location": "Edinburgh, Scotland, United Kingdom",
+"posted": "2026-12-25",
+"posted_ts": "2026-12-25T09:59Z",
+"regions": [
+"UK"
+],
+"score": 48,
+"tier": 3,
+"title": "IPB - Digital and Data Transformation - Digital Product Manager - Vice President",
+"url": "https://www.linkedin.com/jobs/view/4498149233/",
+"visa": ""
+},
+"4498187009": {
+"company": "Microsoft",
+"dup": true,
+"first_seen_at": "2026-12-26T00:59Z",
+"id": "4498187009",
+"level": "senior",
+"location": "Hyderabad, Telangana, India",
+"posted": "2026-12-25",
+"posted_ts": "2026-12-25T14:59Z",
+"regions": [
+"India"
+],
+"score": 83,
+"tier": 1,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4498187009/",
+"visa": ""
+},
 "4498190061": {
 "company": "Merck Healthcare",
 "dup": false,
@@ -5209,6 +5425,24 @@
 "url": "https://www.linkedin.com/jobs/view/4498228011/",
 "visa": ""
 },
+"4498290665": {
+"company": "Bottomline",
+"dup": false,
+"first_seen_at": "2026-12-26T00:59Z",
+"id": "4498290665",
+"level": "senior",
+"location": "Bengaluru, Karnataka, India",
+"posted": "2026-12-25",
+"posted_ts": "2026-12-25T17:59Z",
+"regions": [
+"India"
+],
+"score": 63,
+"tier": 3,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4498290665/",
+"visa": ""
+},
 "4498390869": {
 "company": "DB Recruitment",
 "dup": false,
@@ -5225,6 +5459,24 @@
 "tier": 3,
 "title": "AI Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4498390869/",
+"visa": ""
+},
+"4498500096": {
+"company": "JPMorganChase",
+"dup": false,
+"first_seen_at": "2026-12-26T00:59Z",
+"id": "4498500096",
+"level": "stretch",
+"location": "Glasgow, Scotland, United Kingdom",
+"posted": "2026-12-25",
+"posted_ts": "2026-12-25T09:59Z",
+"regions": [
+"UK"
+],
+"score": 48,
+"tier": 3,
+"title": "Lead Product Manager - Vice President",
+"url": "https://www.linkedin.com/jobs/view/4498500096/",
 "visa": ""
 },
 "4498507092": {
@@ -5462,24 +5714,6 @@
 "url": "https://www.linkedin.com/jobs/view/4500876728/",
 "visa": ""
 },
-"4502049247": {
-"company": "Remarcable",
-"dup": false,
-"first_seen_at": "2026-12-18T23:21Z",
-"id": "4502049247",
-"level": "unlevelled",
-"location": "Vancouver, British Columbia, Canada",
-"posted": "2026-12-17",
-"posted_ts": "2026-12-18T00:21Z",
-"regions": [
-"Canada"
-],
-"score": 51,
-"tier": 3,
-"title": "Product Manager (Store)",
-"url": "https://www.linkedin.com/jobs/view/4502049247/",
-"visa": ""
-},
 "4502075060": {
 "company": "Talent",
 "dup": false,
@@ -5498,24 +5732,6 @@
 "url": "https://www.linkedin.com/jobs/view/4502075060/",
 "visa": ""
 },
-"4502078456": {
-"company": "Q1 Technologies, Inc.",
-"dup": false,
-"first_seen_at": "2026-12-18T23:21Z",
-"id": "4502078456",
-"level": "unlevelled",
-"location": "Abu Dhabi Emirate, United Arab Emirates",
-"posted": "2026-12-18",
-"posted_ts": "2026-12-18T06:21Z",
-"regions": [
-"Gulf"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Owner – Integration Platform",
-"url": "https://www.linkedin.com/jobs/view/4502078456/",
-"visa": ""
-},
 "4502091942": {
 "company": "TAKT",
 "dup": false,
@@ -5532,24 +5748,6 @@
 "tier": 3,
 "title": "Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4502091942/",
-"visa": ""
-},
-"4502097454": {
-"company": "Gateworth Group",
-"dup": false,
-"first_seen_at": "2026-12-18T23:21Z",
-"id": "4502097454",
-"level": "unlevelled",
-"location": "Dubai, United Arab Emirates",
-"posted": "2026-12-18",
-"posted_ts": "2026-12-18T08:21Z",
-"regions": [
-"Gulf"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4502097454/",
 "visa": ""
 },
 "4502105463": {
@@ -5658,24 +5856,6 @@
 "tier": 3,
 "title": "Product Manager, Safety",
 "url": "https://www.linkedin.com/jobs/view/4502482279/",
-"visa": ""
-},
-"4502501437": {
-"company": "Sav",
-"dup": false,
-"first_seen_at": "2026-12-18T23:21Z",
-"id": "4502501437",
-"level": "senior",
-"location": "Dubai, United Arab Emirates",
-"posted": "2026-12-18",
-"posted_ts": "2026-12-18T09:21Z",
-"regions": [
-"Gulf"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4502501437/",
 "visa": ""
 },
 "4502505178": {
@@ -6254,24 +6434,6 @@
 "url": "https://www.linkedin.com/jobs/view/4502925363/",
 "visa": ""
 },
-"4502926180": {
-"company": "Delivery Hero",
-"dup": true,
-"first_seen_at": "2026-12-18T23:21Z",
-"id": "4502926180",
-"level": "senior",
-"location": "Dubai, Dubai, United Arab Emirates",
-"posted": "2026-12-18",
-"posted_ts": "2026-12-18T11:21Z",
-"regions": [
-"Gulf"
-],
-"score": 87,
-"tier": 2,
-"title": "Sr. Product Manager - Payments",
-"url": "https://www.linkedin.com/jobs/view/4502926180/",
-"visa": ""
-},
 "4502928249": {
 "company": "Zable",
 "dup": false,
@@ -6288,24 +6450,6 @@
 "tier": 3,
 "title": "Senior Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4502928249/",
-"visa": ""
-},
-"4502933158": {
-"company": "Delivery Hero",
-"dup": true,
-"first_seen_at": "2026-12-18T23:21Z",
-"id": "4502933158",
-"level": "unlevelled",
-"location": "Dubai, Dubai, United Arab Emirates",
-"posted": "2026-12-18",
-"posted_ts": "2026-12-18T12:21Z",
-"regions": [
-"Gulf"
-],
-"score": 67,
-"tier": 2,
-"title": "Product Manager - talabat pro (Acquisition)",
-"url": "https://www.linkedin.com/jobs/view/4502933158/",
 "visa": ""
 },
 "4502948801": {
@@ -7031,24 +7175,6 @@
 "url": "https://www.linkedin.com/jobs/view/4503390813/",
 "visa": ""
 },
-"4503400102": {
-"company": "Fours (formerly Suger)",
-"dup": false,
-"first_seen_at": "2026-12-18T23:21Z",
-"id": "4503400102",
-"level": "senior",
-"location": "Vancouver, British Columbia, Canada",
-"posted": "2026-12-17",
-"posted_ts": "2026-12-18T00:21Z",
-"regions": [
-"Canada"
-],
-"score": 67,
-"tier": 3,
-"title": "Senior Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4503400102/",
-"visa": ""
-},
 "4503505424": {
 "company": "Trans.eu Group",
 "dup": false,
@@ -7558,42 +7684,6 @@
 "url": "https://www.linkedin.com/jobs/view/4503874072/",
 "visa": ""
 },
-"4503924744": {
-"company": "Electronic Arts (EA)",
-"dup": false,
-"first_seen_at": "2026-12-18T23:21Z",
-"id": "4503924744",
-"level": "unlevelled",
-"location": "Vancouver, British Columbia, Canada",
-"posted": "2026-12-18",
-"posted_ts": "2026-12-18T07:21Z",
-"regions": [
-"Canada"
-],
-"score": 51,
-"tier": 3,
-"title": "Product Manager - EAX",
-"url": "https://www.linkedin.com/jobs/view/4503924744/",
-"visa": ""
-},
-"4503928572": {
-"company": "Electronic Arts (EA)",
-"dup": false,
-"first_seen_at": "2026-12-18T23:21Z",
-"id": "4503928572",
-"level": "unlevelled",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-12-18",
-"posted_ts": "2026-12-18T07:21Z",
-"regions": [
-"Canada"
-],
-"score": 51,
-"tier": 3,
-"title": "Product Manager - EAX",
-"url": "https://www.linkedin.com/jobs/view/4503928572/",
-"visa": ""
-},
 "4503951108": {
 "alerted": true,
 "company": "Visa",
@@ -7666,24 +7756,6 @@
 "tier": 3,
 "title": "Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4503963859/",
-"visa": ""
-},
-"4503966032": {
-"company": "ORO24 Developments",
-"dup": false,
-"first_seen_at": "2026-12-18T23:21Z",
-"id": "4503966032",
-"level": "unlevelled",
-"location": "Dubai, Dubai, United Arab Emirates",
-"posted": "2026-12-18",
-"posted_ts": "2026-12-18T08:21Z",
-"regions": [
-"Gulf"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4503966032/",
 "visa": ""
 },
 "4503977225": {
@@ -7793,24 +7865,6 @@
 "tier": 1,
 "title": "Senior Product Manager - Tech, Verification Services",
 "url": "https://www.linkedin.com/jobs/view/4503985744/",
-"visa": ""
-},
-"4503989018": {
-"company": "EWOR",
-"dup": false,
-"first_seen_at": "2026-12-18T23:21Z",
-"id": "4503989018",
-"level": "stretch",
-"location": "Doha, Doha, Qatar",
-"posted": "2026-12-18",
-"posted_ts": "2026-12-18T11:21Z",
-"regions": [
-"Gulf"
-],
-"score": 48,
-"tier": 3,
-"title": "AI Research Lab Co-Founder / Head of Product (100 % remote) (m/f/d)",
-"url": "https://www.linkedin.com/jobs/view/4503989018/",
 "visa": ""
 },
 "4503989897": {
@@ -8281,24 +8335,6 @@
 "url": "https://www.linkedin.com/jobs/view/4504099573/",
 "visa": ""
 },
-"4504102163": {
-"company": "Parfums de Marly",
-"dup": false,
-"first_seen_at": "2026-12-18T23:21Z",
-"id": "4504102163",
-"level": "unlevelled",
-"location": "Dubai, United Arab Emirates",
-"posted": "2026-12-18",
-"posted_ts": "2026-12-18T13:21Z",
-"regions": [
-"Gulf"
-],
-"score": 54,
-"tier": 3,
-"title": "E-commerce Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4504102163/",
-"visa": ""
-},
 "4504104393": {
 "company": "Yuno Energy",
 "dup": false,
@@ -8531,24 +8567,6 @@
 "tier": 3,
 "title": "Principal Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4504127825/",
-"visa": ""
-},
-"4504128341": {
-"company": "NDT Global",
-"dup": false,
-"first_seen_at": "2026-12-18T23:21Z",
-"id": "4504128341",
-"level": "senior",
-"location": "Calgary, Alberta, Canada",
-"posted": "2026-12-18",
-"posted_ts": "2026-12-18T17:21Z",
-"regions": [
-"Canada"
-],
-"score": 67,
-"tier": 3,
-"title": "Senior Product Manager – Digital Products (Oil & Gas)",
-"url": "https://www.linkedin.com/jobs/view/4504128341/",
 "visa": ""
 },
 "4504134993": {
@@ -11150,6 +11168,24 @@
 "url": "https://www.linkedin.com/jobs/view/4505232413/",
 "visa": ""
 },
+"4505248389": {
+"company": "Fam",
+"dup": false,
+"first_seen_at": "2026-12-26T00:59Z",
+"id": "4505248389",
+"level": "unlevelled",
+"location": "Bengaluru, Karnataka, India",
+"posted": "2026-12-25",
+"posted_ts": "2026-12-25T12:59Z",
+"regions": [
+"India"
+],
+"score": 47,
+"tier": 3,
+"title": "Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4505248389/",
+"visa": ""
+},
 "4505405815": {
 "company": "Uplers",
 "dup": false,
@@ -12071,10 +12107,28 @@
 "title": "Product Owner - Secured or Unsecured Lending",
 "url": "https://www.linkedin.com/jobs/view/4506333317/",
 "visa": ""
+},
+"4506333720": {
+"company": "Archer",
+"dup": false,
+"first_seen_at": "2026-12-26T00:59Z",
+"id": "4506333720",
+"level": "senior",
+"location": "London, England, United Kingdom",
+"posted": "2026-12-25",
+"posted_ts": "2026-12-25T06:59Z",
+"regions": [
+"UK"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager II",
+"url": "https://www.linkedin.com/jobs/view/4506333720/",
+"visa": ""
 }
 },
-"last_block_ping": "2026-12-25T15:53Z",
+"last_block_ping": "2026-12-26T00:59Z",
 "last_rollup": "2026-12-25T15:53Z",
 "last_scan": "2026-11-17T22:05Z",
-"updated": "2026-12-25T21:00Z"
+"updated": "2026-12-26T00:59Z"
 }
