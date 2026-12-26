@@ -1,6 +1,6 @@
 # Live LinkedIn roles (last 48 hours, newest first)
 
-Updated 26 Dec 12:31 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
+Updated 26 Dec 19:37 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
 
 ## Target companies (1)
 
@@ -8,19 +8,26 @@ Updated 26 Dec 12:31 IST. Scanned every 15 minutes across 21 countries. A leadin
 |---|---|---|---|---|---|
 | 24 Dec 16:51 | Visa | [Sr. Product Manager, Digital Solutions Australia, New Zealand and Pacific Islands](https://www.linkedin.com/jobs/view/4497875280/) | Melbourne, Victoria, Australia | senior | 83 |
 
-## Everyone else, every level except junior (71)
+## Everyone else, every level except junior (78)
 
 | Posted (IST) | Company | Role | Where | Level | Score |
 |---|---|---|---|---|---|
+| 26 Dec 18:37 | Kraken | [Sr Product Manager - Virality, Referrals & KOL](https://www.linkedin.com/jobs/view/4489295834/) | Switzerland | senior | 70 |
+| 26 Dec 17:37 | Brugg Cables / Terna Energy Solutions | [Product Manager](https://www.linkedin.com/jobs/view/4497803678/) | Brugg, Aargau, Switzerland | unlevelled | 54 |
+| 26 Dec 17:37 | Kraken | [Sr Product Manager - Virality, Referrals & KOL](https://www.linkedin.com/jobs/view/4489293985/) | Sweden | senior | 70 |
+| 26 Dec 16:37 | Teva Pharmaceuticals | [(Senior) Product Manager Ix & Specialty Care (m/w/d) 80-100%](https://www.linkedin.com/jobs/view/4472719696/) | Basel, Switzerland | senior | 70 |
+| 26 Dec 16:37 | ABB | [Global Product Manager for RTO](https://www.linkedin.com/jobs/view/4504296561/) | Malmo, Skåne County, Sweden | unlevelled | 54 |
 | 26 Dec 12:26 | Academia United | [Product Manager / International Higher Education (MENA)](https://www.linkedin.com/jobs/view/4504287635/) | Dubai, United Arab Emirates | unlevelled | 54 |
 | 26 Dec 11:34 | ITExcellence | [Product Owner](https://www.linkedin.com/jobs/view/4504299103/) | Dubai, United Arab Emirates | unlevelled | 54 |
 | 26 Dec 04:31 | Ounass | [Product Manager (Catalog)](https://www.linkedin.com/jobs/view/4505267445/) | Dubai, Dubai, United Arab Emirates | unlevelled | 54 |
 | 26 Dec 04:29 | Entrust | [Senior Product Manager, Document Understanding](https://www.linkedin.com/jobs/view/4447204023/) | London, England, United Kingdom | senior | 70 |
 | 25 Dec 23:29 | Bottomline | [Senior Product Manager](https://www.linkedin.com/jobs/view/4498290665/) | Bengaluru, Karnataka, India | senior | 63 |
+| 25 Dec 21:37 | Verifone | [Senior Product Manager – Merchant Onboarding, Nordics](https://www.linkedin.com/jobs/view/4497502848/) | Stockholm, Stockholm County, Sweden | senior | 70 |
 | 25 Dec 21:30 | Merck Healthcare | [Senior Product Owner - Data & AI](https://www.linkedin.com/jobs/view/4498190061/) | Warsaw, Mazowieckie, Poland | senior | 70 |
 | 25 Dec 21:29 | Preply | [Senior Product Manager - Data Products](https://www.linkedin.com/jobs/view/4489008422/) | London, England, United Kingdom | senior | 70 |
 | ~25 Dec 21:23 | GovTech Singapore | [Senior Product Manager, Smart Facilities Management, MOE](https://www.linkedin.com/jobs/view/4497116102/) | Singapore | senior | 67 |
 | ~25 Dec 21:23 | Rosemallow Technologies Pvt Ltd | [Product manager - LED](https://www.linkedin.com/jobs/view/4504994760/) | Selangor, Malaysia | unlevelled | 54 |
+| 25 Dec 20:37 | Ecolab | [Product Manager – Process Analyzers, UPW](https://www.linkedin.com/jobs/view/4482705496/) | Witterswil, Solothurn, Switzerland | unlevelled | 54 |
 | 25 Dec 20:31 | spiderSilk | [Product Manager (AI Products)](https://www.linkedin.com/jobs/view/4417144347/) | Dubai, Dubai, United Arab Emirates | unlevelled | 54 |
 | 25 Dec 20:29 | 9fin | [Senior Product Manager (Platform & Developer Experience)](https://www.linkedin.com/jobs/view/4489027390/) | London Area, United Kingdom | senior | 70 |
 | 25 Dec 20:29 | Sabre | [Senior Product Manager](https://www.linkedin.com/jobs/view/4489200668/) | Bengaluru, Karnataka, India | senior | 63 |
