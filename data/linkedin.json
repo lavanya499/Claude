@@ -1,13 +1,13 @@
 {
-"blocked_until": "2026-12-26T01:39Z",
+"blocked_until": "2026-12-26T07:41Z",
 "health": {
-"calls": 7,
-"cards": 60,
+"calls": 2,
+"cards": 10,
 "errors": 1,
 "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-"new": 26,
+"new": 7,
 "rate_limited": true,
-"requests": 7,
+"requests": 2,
 "window_min": 1440
 },
 "jobs": {
@@ -373,6 +373,24 @@
 "tier": 2,
 "title": "Senior Product Manager 🇫🇷",
 "url": "https://www.linkedin.com/jobs/view/4417090634/",
+"visa": ""
+},
+"4417144347": {
+"company": "spiderSilk",
+"dup": false,
+"first_seen_at": "2026-12-26T07:01Z",
+"id": "4417144347",
+"level": "unlevelled",
+"location": "Dubai, Dubai, United Arab Emirates",
+"posted": "2026-12-25",
+"posted_ts": "2026-12-25T15:01Z",
+"regions": [
+"Gulf"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager (AI Products)",
+"url": "https://www.linkedin.com/jobs/view/4417144347/",
 "visa": ""
 },
 "4417308171": {
@@ -2050,24 +2068,6 @@
 "url": "https://www.linkedin.com/jobs/view/4479557538/",
 "visa": ""
 },
-"4479800927": {
-"company": "Zeller",
-"dup": false,
-"first_seen_at": "2026-12-19T02:25Z",
-"id": "4479800927",
-"level": "unlevelled",
-"location": "Melbourne, Victoria, Australia",
-"posted": "2026-12-18",
-"posted_ts": "2026-12-18T15:25Z",
-"regions": [
-"Australia"
-],
-"score": 54,
-"tier": 3,
-"title": "Mid-Level Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4479800927/",
-"visa": ""
-},
 "4479805999": {
 "company": "Rippling",
 "dup": false,
@@ -2734,24 +2734,6 @@
 "tier": 2,
 "title": "Senior Product Manager, Trust & Safety, Integrity and Fraud",
 "url": "https://www.linkedin.com/jobs/view/4486507364/",
-"visa": ""
-},
-"4486585241": {
-"company": "Electro Optic Systems",
-"dup": false,
-"first_seen_at": "2026-12-19T02:25Z",
-"id": "4486585241",
-"level": "unlevelled",
-"location": "Canberra, Australian Capital Territory, Australia",
-"posted": "2026-12-18",
-"posted_ts": "2026-12-18T15:25Z",
-"regions": [
-"Australia"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4486585241/",
 "visa": ""
 },
 "4486598606": {
@@ -3639,24 +3621,6 @@
 "url": "https://www.linkedin.com/jobs/view/4491584703/",
 "visa": ""
 },
-"4492550411": {
-"company": "Topcon Positioning Systems",
-"dup": false,
-"first_seen_at": "2026-12-19T02:25Z",
-"id": "4492550411",
-"level": "unlevelled",
-"location": "Brisbane, Queensland, Australia",
-"posted": "2026-12-24",
-"posted_ts": "2026-12-18T23:25Z",
-"regions": [
-"Australia"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager – Road Construction Technologies",
-"url": "https://www.linkedin.com/jobs/view/4492550411/",
-"visa": ""
-},
 "4492801053": {
 "company": "respond.io",
 "dup": false,
@@ -4286,24 +4250,6 @@
 "tier": 2,
 "title": "Product Manager II - Commerce (Kirana Club)",
 "url": "https://www.linkedin.com/jobs/view/4495531601/",
-"visa": ""
-},
-"4495549055": {
-"company": "Reap",
-"dup": false,
-"first_seen_at": "2026-12-19T02:25Z",
-"id": "4495549055",
-"level": "senior",
-"location": "Australia",
-"posted": "2026-12-18",
-"posted_ts": "2026-12-18T13:25Z",
-"regions": [
-"Australia"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager - Client Activation (B2B Onboarding)",
-"url": "https://www.linkedin.com/jobs/view/4495549055/",
 "visa": ""
 },
 "4495587401": {
@@ -5714,24 +5660,6 @@
 "url": "https://www.linkedin.com/jobs/view/4500876728/",
 "visa": ""
 },
-"4502075060": {
-"company": "Talent",
-"dup": false,
-"first_seen_at": "2026-12-19T02:25Z",
-"id": "4502075060",
-"level": "unlevelled",
-"location": "Adelaide, South Australia, Australia",
-"posted": "2026-12-18",
-"posted_ts": "2026-12-18T05:25Z",
-"regions": [
-"Australia"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Owner",
-"url": "https://www.linkedin.com/jobs/view/4502075060/",
-"visa": ""
-},
 "4502091942": {
 "company": "TAKT",
 "dup": false,
@@ -6361,41 +6289,6 @@
 "tier": 3,
 "title": "Senior Product Manager (CRM & Growth)",
 "url": "https://www.linkedin.com/jobs/view/4502921647/",
-"visa": ""
-},
-"4502922082": {
-"company": "AMP",
-"dup": false,
-"first_seen_at": "2026-12-19T02:25Z",
-"id": "4502922082",
-"level": "unlevelled",
-"location": "Sydney, New South Wales, Australia",
-"posted": "2026-12-18",
-"regions": [
-"UK",
-"Australia"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager - Managed Portfolios and Investments",
-"url": "https://www.linkedin.com/jobs/view/4502922082/",
-"visa": ""
-},
-"4502923106": {
-"company": "Novus Recruitment Solutions",
-"dup": false,
-"first_seen_at": "2026-12-19T02:25Z",
-"id": "4502923106",
-"level": "unlevelled",
-"location": "Melbourne, Victoria, Australia",
-"posted": "2026-12-18",
-"regions": [
-"Australia"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager (Product-Led Growth)",
-"url": "https://www.linkedin.com/jobs/view/4502923106/",
 "visa": ""
 },
 "4502924840": {
@@ -7703,25 +7596,6 @@
 "url": "https://www.linkedin.com/jobs/view/4503951108/",
 "visa": ""
 },
-"4503958046": {
-"company": "Commonwealth Bank",
-"dup": false,
-"first_seen_at": "2026-12-19T02:25Z",
-"id": "4503958046",
-"level": "senior",
-"location": "Sydney, New South Wales, Australia",
-"posted": "2026-12-18",
-"posted_ts": "2026-12-18T07:25Z",
-"regions": [
-"UK",
-"Australia"
-],
-"score": 70,
-"tier": 3,
-"title": "Product Lead - Inward Clearing",
-"url": "https://www.linkedin.com/jobs/view/4503958046/",
-"visa": ""
-},
 "4503960935": {
 "company": "Donaldson",
 "dup": false,
@@ -7810,25 +7684,6 @@
 "tier": 3,
 "title": "Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4503979304/",
-"visa": ""
-},
-"4503982560": {
-"company": "Ebury",
-"dup": true,
-"first_seen_at": "2026-12-19T02:25Z",
-"id": "4503982560",
-"level": "senior",
-"location": "Sydney, New South Wales, Australia",
-"posted": "2026-12-18",
-"posted_ts": "2026-12-18T12:25Z",
-"regions": [
-"UK",
-"Australia"
-],
-"score": 83,
-"tier": 2,
-"title": "Senior Product Manager - API",
-"url": "https://www.linkedin.com/jobs/view/4503982560/",
 "visa": ""
 },
 "4503983437": {
@@ -8712,6 +8567,42 @@
 "tier": 3,
 "title": "Product Manager, Platform Growth",
 "url": "https://www.linkedin.com/jobs/view/4504195287/",
+"visa": ""
+},
+"4504287635": {
+"company": "Academia United",
+"dup": false,
+"first_seen_at": "2026-12-26T07:01Z",
+"id": "4504287635",
+"level": "unlevelled",
+"location": "Dubai, United Arab Emirates",
+"posted": "2026-12-26",
+"posted_ts": "2026-12-26T06:56Z",
+"regions": [
+"Gulf"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager / International Higher Education (MENA)",
+"url": "https://www.linkedin.com/jobs/view/4504287635/",
+"visa": ""
+},
+"4504299103": {
+"company": "ITExcellence",
+"dup": false,
+"first_seen_at": "2026-12-26T07:01Z",
+"id": "4504299103",
+"level": "unlevelled",
+"location": "Dubai, United Arab Emirates",
+"posted": "2026-12-26",
+"posted_ts": "2026-12-26T06:04Z",
+"regions": [
+"Gulf"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Owner",
+"url": "https://www.linkedin.com/jobs/view/4504299103/",
 "visa": ""
 },
 "4504307870": {
@@ -11186,6 +11077,42 @@
 "url": "https://www.linkedin.com/jobs/view/4505248389/",
 "visa": ""
 },
+"4505259060": {
+"company": "Seddiqi Holding",
+"dup": false,
+"first_seen_at": "2026-12-26T07:01Z",
+"id": "4505259060",
+"level": "unlevelled",
+"location": "Dubai, Dubai, United Arab Emirates",
+"posted": "2026-12-25",
+"posted_ts": "2026-12-25T14:01Z",
+"regions": [
+"Gulf"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4505259060/",
+"visa": ""
+},
+"4505267445": {
+"company": "Ounass",
+"dup": false,
+"first_seen_at": "2026-12-26T07:01Z",
+"id": "4505267445",
+"level": "unlevelled",
+"location": "Dubai, Dubai, United Arab Emirates",
+"posted": "2026-12-25",
+"posted_ts": "2026-12-25T23:01Z",
+"regions": [
+"Gulf"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager (Catalog)",
+"url": "https://www.linkedin.com/jobs/view/4505267445/",
+"visa": ""
+},
 "4505405815": {
 "company": "Uplers",
 "dup": false,
@@ -12125,10 +12052,46 @@
 "title": "Senior Product Manager II",
 "url": "https://www.linkedin.com/jobs/view/4506333720/",
 "visa": ""
+},
+"4506334883": {
+"company": "Unison Group",
+"dup": false,
+"first_seen_at": "2026-12-26T07:01Z",
+"id": "4506334883",
+"level": "unlevelled",
+"location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+"posted": "2026-12-25",
+"posted_ts": "2026-12-25T10:01Z",
+"regions": [
+"Gulf"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4506334883/",
+"visa": ""
+},
+"4506345697": {
+"company": "Omnix International",
+"dup": false,
+"first_seen_at": "2026-12-26T07:01Z",
+"id": "4506345697",
+"level": "unlevelled",
+"location": "Abu Dhabi Emirate, United Arab Emirates",
+"posted": "2026-12-25",
+"posted_ts": "2026-12-25T12:01Z",
+"regions": [
+"Gulf"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4506345697/",
+"visa": ""
 }
 },
-"last_block_ping": "2026-12-26T00:59Z",
-"last_rollup": "2026-12-25T15:53Z",
+"last_block_ping": "2026-12-26T07:01Z",
+"last_rollup": "2026-12-26T07:01Z",
 "last_scan": "2026-11-17T22:05Z",
-"updated": "2026-12-26T00:59Z"
+"updated": "2026-12-26T07:01Z"
 }
