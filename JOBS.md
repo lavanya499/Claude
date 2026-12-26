@@ -1,6 +1,6 @@
 # SPM Job Radar
 
-_Updated 2026-12-26 00:10 UTC · 404 open matches · 0 new in the last 24h · 88/98 sources healthy_
+_Updated 2026-12-26 13:20 UTC · 405 open matches · 1 new in the last 24h · 87/98 sources healthy_
 
 Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa/relocation signal (±10) + freshness (10) + required experience (±) + domain fit with your background (up to 12). ⭐ = Tier-1 big tech. Full data: [`data/jobs.json`](data/jobs.json). How to use it: [PLAYBOOK.md](PLAYBOOK.md).
 
@@ -8,7 +8,7 @@ Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa
 
 | Score | Company | Role | Location | Visa | Posted |
 |---:|---|---|---|---|---|
-| – | – | nothing new yet | – | – | – |
+| 89 | ⭐ Amazon | [Senior Product Manager, Technical](https://www.amazon.jobs/en/jobs/10637633/senior-product-manager-technical) | Bengaluru, Karnataka, IND |  | 2026-12-26 |
 
 ## UK — 81 open
 
@@ -203,11 +203,12 @@ _…and 49 more in data/jobs.json_
 | 48 | Airwallex | [Staff/Senior Product Manager (0-1 Billing)](https://jobs.ashbyhq.com/airwallex/2a471f31-9cc8-4ab5-9f6c-921fc1f137d6) | SG - Singapore; Singapore |  | 2026-01-28 |
 | 42 | Visa | [Director, Product Manager AI and Innovation, Asia Pacific](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/SG---Singapore/Director--Innovation--Asia-Pacific_REF087222W-1) | SG - Singapore |  | 2026-11-27 |
 
-## India — 117 open
+## India — 118 open
 
 | Score | Company | Role | Location | Visa | Posted |
 |---:|---|---|---|---|---|
 | 89 | ⭐ Amazon | [Sr. Product Manager - Tech, Sponsored Ads (Emerging Markets)](https://www.amazon.jobs/en/jobs/10635033/sr-product-manager-tech-sponsored-ads-emerging-markets) | Bengaluru, Karnataka, IND |  | 2026-12-23 |
+| 89 | ⭐ Amazon | [Senior Product Manager, Technical](https://www.amazon.jobs/en/jobs/10637633/senior-product-manager-technical) | Bengaluru, Karnataka, IND |  | 2026-12-26 |
 | 89 | ⭐ Google | [Product Manager, Agentic, Customer Engagement](https://www.google.com/about/careers/applications/jobs/results/74246624301195974-product-manager-agentic-customer-engagement) | Hyderabad, Telangana, India |  | 2026-12-22 |
 | 88 | Xendit | [Senior Product Manager - Payments Acceptance (Merchant of Record)](https://job-boards.greenhouse.io/xendit/jobs/8204621003) | Bangalore, India ; Jakarta, Indonesia; Kuala Lumpur, Malaysi |  | 2026-11-16 |
 | 87 | ⭐ Google | [Product Manager, Payments Risk Management](https://www.google.com/about/careers/applications/jobs/results/97298435333333702-product-manager-payments-risk-management) | Hyderabad, Telangana, India |  | 2026-12-21 |
@@ -266,9 +267,8 @@ _…and 49 more in data/jobs.json_
 | 77 | Mastercard | [Senior Specialist Product Manager](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Senior-Specialist-Product-Manager_R-290092) | Pune, India |  | 2026-10-08 |
 | 77 | Toast | [Senior Product Manager, New Ventures](https://careers.toasttab.com/jobs?gh_jid=8428702) | Bengaluru |  | 2026-12-11 |
 | 77 | Visa | [Sr Product Manager](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Sr-Product-Manager_REF090037W-1) | IN - Bengaluru, India |  | 2026-11-18 |
-| 77 | Zendesk | [Senior Product Manager](https://zendesk.wd1.myworkdayjobs.com/en-US/zendesk/job/Pune-India/Senior-Product-Manager_R34220) | Pune, India |  | 2026-09-29 |
 
-_…and 57 more in data/jobs.json_
+_…and 58 more in data/jobs.json_
 
 <details><summary>Source health</summary>
 
@@ -276,12 +276,12 @@ _…and 57 more in data/jobs.json_
 |---|---|---:|---:|
 | 1Password | ok | 61 | 2 |
 | Adobe | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
-| Adyen | ok | 194 | 1 |
+| Adyen | ok | 193 | 1 |
 | Affirm | ok | 202 | 5 |
-| Agoda | ok | 296 | 8 |
+| Agoda | ok | 295 | 8 |
 | Airbnb | ok | 198 | 0 |
 | Airwallex | ok | 526 | 6 |
-| Amazon | ok | 180 | 92 |
+| Amazon | ok | 180 | 93 |
 | Anthropic | ok | 736 | 0 |
 | Apple | ok |  |  |
 | Asana | ok | 117 | 7 |
@@ -297,7 +297,7 @@ _…and 57 more in data/jobs.json_
 | Datadog | ok | 375 | 2 |
 | Decagon | ok | 87 | 0 |
 | Deliveroo | ok | 182 | 11 |
-| Delivery Hero | ok | 596 | 12 |
+| Delivery Hero | ok | 595 | 12 |
 | Deputy | ok | 1 | 0 |
 | Doctolib | ⚠️ HTTPError: HTTP Error 404: Not Found |  |  |
 | Ebury | ok | 185 | 8 |
@@ -329,7 +329,7 @@ _…and 57 more in data/jobs.json_
 | MongoDB | ok | 441 | 8 |
 | Monzo | ok | 63 | 1 |
 | N26 | ok | 17 | 0 |
-| Netflix | ok | 165 | 1 |
+| Netflix | ⚠️ HTTPError: HTTP Error 429: TOO MANY REQUESTS |  |  |
 | New Relic | ok | 34 | 0 |
 | Nium | ok | 40 | 4 |
 | Okta | ok | 314 | 3 |

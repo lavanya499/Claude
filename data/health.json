@@ -13,7 +13,7 @@
  "Adyen": {
   "matched": 1,
   "ok": true,
-  "total": 194,
+  "total": 193,
   "via": "greenhouse"
  },
  "Affirm": {
@@ -25,7 +25,7 @@
  "Agoda": {
   "matched": 8,
   "ok": true,
-  "total": 296,
+  "total": 295,
   "via": "greenhouse"
  },
  "Airbnb": {
@@ -41,7 +41,7 @@
   "via": "ashby"
  },
  "Amazon": {
-  "matched": 92,
+  "matched": 93,
   "ok": true,
   "total": 180,
   "via": "amazon"
@@ -138,7 +138,7 @@
  "Delivery Hero": {
   "matched": 12,
   "ok": true,
-  "total": 596,
+  "total": 595,
   "via": "smartrecruiters"
  },
  "Deputy": {
@@ -321,9 +321,8 @@
   "via": "greenhouse"
  },
  "Netflix": {
-  "matched": 1,
-  "ok": true,
-  "total": 165,
+  "error": "HTTPError: HTTP Error 429: TOO MANY REQUESTS",
+  "ok": false,
   "via": "eightfold"
  },
  "New Relic": {
