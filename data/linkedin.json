@@ -1,13 +1,13 @@
 {
-"blocked_until": "2026-12-27T15:47Z",
+"blocked_until": "2026-12-27T20:20Z",
 "health": {
-"calls": 2,
-"cards": 10,
+"calls": 1,
+"cards": 0,
 "errors": 1,
 "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-"new": 8,
+"new": 0,
 "rate_limited": true,
-"requests": 2,
+"requests": 1,
 "window_min": 1440
 },
 "jobs": {
@@ -27,24 +27,6 @@
 "tier": 3,
 "title": "Senior Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4098519687/",
-"visa": ""
-},
-"4242475871": {
-"company": "Fever",
-"dup": false,
-"first_seen_at": "2026-12-20T15:44Z",
-"id": "4242475871",
-"level": "senior",
-"location": "Madrid, Community of Madrid, Spain",
-"posted": "2026-12-20",
-"posted_ts": "2026-12-20T14:44Z",
-"regions": [
-"Europe"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4242475871/",
 "visa": ""
 },
 "4296079955": {
@@ -102,60 +84,6 @@
 "tier": 3,
 "title": "Principal Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4354414680/",
-"visa": ""
-},
-"4366446032": {
-"company": "Devoteam",
-"dup": false,
-"first_seen_at": "2026-12-20T15:44Z",
-"id": "4366446032",
-"level": "senior",
-"location": "Levallois-Perret, Île-de-France, France",
-"posted": "2026-12-19",
-"posted_ts": "2026-12-19T16:44Z",
-"regions": [
-"Europe"
-],
-"score": 70,
-"tier": 3,
-"title": "Lead Product Owner / Product Manager - Banque & Assurance - H/F",
-"url": "https://www.linkedin.com/jobs/view/4366446032/",
-"visa": ""
-},
-"4385577427": {
-"company": "Proton",
-"dup": false,
-"first_seen_at": "2026-12-20T15:44Z",
-"id": "4385577427",
-"level": "senior",
-"location": "Barcelona, Catalonia, Spain",
-"posted": "2026-12-20",
-"posted_ts": "2026-12-20T14:44Z",
-"regions": [
-"Europe"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager (Pass)",
-"url": "https://www.linkedin.com/jobs/view/4385577427/",
-"visa": ""
-},
-"4385578372": {
-"company": "Proton",
-"dup": false,
-"first_seen_at": "2026-12-20T15:44Z",
-"id": "4385578372",
-"level": "senior",
-"location": "Paris, Île-de-France, France",
-"posted": "2026-12-20",
-"posted_ts": "2026-12-20T14:44Z",
-"regions": [
-"Europe"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager (Pass)",
-"url": "https://www.linkedin.com/jobs/view/4385578372/",
 "visa": ""
 },
 "4386653961": {
@@ -303,24 +231,6 @@
 "url": "https://www.linkedin.com/jobs/view/4416141892/",
 "visa": ""
 },
-"4416287006": {
-"company": "Proton",
-"dup": false,
-"first_seen_at": "2026-12-20T15:44Z",
-"id": "4416287006",
-"level": "senior",
-"location": "Paris, Île-de-France, France",
-"posted": "2026-12-20",
-"posted_ts": "2026-12-20T14:44Z",
-"regions": [
-"Europe"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4416287006/",
-"visa": ""
-},
 "4417084772": {
 "company": "Pennylane",
 "dup": true,
@@ -393,24 +303,6 @@
 "url": "https://www.linkedin.com/jobs/view/4417308171/",
 "visa": ""
 },
-"4426342008": {
-"company": "Bpifrance",
-"dup": false,
-"first_seen_at": "2026-12-20T15:44Z",
-"id": "4426342008",
-"level": "unlevelled",
-"location": "Maisons-Alfort, Île-de-France, France",
-"posted": "2026-12-20",
-"posted_ts": "2026-12-20T12:44Z",
-"regions": [
-"Europe"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Owner DIGIBOT F/H",
-"url": "https://www.linkedin.com/jobs/view/4426342008/",
-"visa": ""
-},
 "4426992911": {
 "company": "VREY",
 "dup": false,
@@ -463,24 +355,6 @@
 "tier": 3,
 "title": "Senior Product Manager - CDI Paris - Theodo",
 "url": "https://www.linkedin.com/jobs/view/4434460279/",
-"visa": ""
-},
-"4434460574": {
-"company": "Impala Terminals",
-"dup": false,
-"first_seen_at": "2026-12-20T15:44Z",
-"id": "4434460574",
-"level": "unlevelled",
-"location": "Madrid, Community of Madrid, Spain",
-"posted": "2026-12-20",
-"posted_ts": "2026-12-20T11:44Z",
-"regions": [
-"Europe"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Owner D365",
-"url": "https://www.linkedin.com/jobs/view/4434460574/",
 "visa": ""
 },
 "4435739944": {
@@ -661,24 +535,6 @@
 "tier": 3,
 "title": "Regional Lead Product Manager, CoreX & Loyalty",
 "url": "https://www.linkedin.com/jobs/view/4444337192/",
-"visa": ""
-},
-"4444452884": {
-"company": "BETWEEN Group",
-"dup": false,
-"first_seen_at": "2026-12-20T15:44Z",
-"id": "4444452884",
-"level": "unlevelled",
-"location": "Barcelona, Catalonia, Spain",
-"posted": "2026-12-20",
-"posted_ts": "2026-12-20T11:44Z",
-"regions": [
-"Europe"
-],
-"score": 54,
-"tier": 3,
-"title": "Technical Product Owner (APIs como Producto / API First)",
-"url": "https://www.linkedin.com/jobs/view/4444452884/",
 "visa": ""
 },
 "4444917928": {
@@ -1004,42 +860,6 @@
 "url": "https://www.linkedin.com/jobs/view/4461182747/",
 "visa": ""
 },
-"4461966449": {
-"company": "Richemont",
-"dup": false,
-"first_seen_at": "2026-12-20T15:44Z",
-"id": "4461966449",
-"level": "unlevelled",
-"location": "Meyrin, Geneva, Switzerland",
-"posted": "2026-12-20",
-"posted_ts": "2026-12-20T13:44Z",
-"regions": [
-"Europe"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Development Product Owner",
-"url": "https://www.linkedin.com/jobs/view/4461966449/",
-"visa": ""
-},
-"4462773626": {
-"company": "Voodoo",
-"dup": false,
-"first_seen_at": "2026-12-20T15:44Z",
-"id": "4462773626",
-"level": "senior",
-"location": "Warsaw, Mazowieckie, Poland",
-"posted": "2026-12-20",
-"posted_ts": "2026-12-20T12:44Z",
-"regions": [
-"Europe"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager - Paper.io 2",
-"url": "https://www.linkedin.com/jobs/view/4462773626/",
-"visa": ""
-},
 "4463421830": {
 "company": "Makro PRO",
 "dup": false,
@@ -1056,24 +876,6 @@
 "tier": 3,
 "title": "Senior Product Owner - POS / Back Office / E-Payment",
 "url": "https://www.linkedin.com/jobs/view/4463421830/",
-"visa": ""
-},
-"4463612653": {
-"company": "LCL",
-"dup": false,
-"first_seen_at": "2026-12-20T15:44Z",
-"id": "4463612653",
-"level": "unlevelled",
-"location": "Paris, Île-de-France, France",
-"posted": "2026-12-20",
-"posted_ts": "2026-12-20T15:21Z",
-"regions": [
-"Europe"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager H/F",
-"url": "https://www.linkedin.com/jobs/view/4463612653/",
 "visa": ""
 },
 "4464628584": {
@@ -1130,24 +932,6 @@
 "url": "https://www.linkedin.com/jobs/view/4469431345/",
 "visa": ""
 },
-"4469753853": {
-"company": "Publicis Sapient",
-"dup": false,
-"first_seen_at": "2026-12-20T19:35Z",
-"id": "4469753853",
-"level": "senior",
-"location": "London, England, United Kingdom",
-"posted": "2026-12-20",
-"posted_ts": "2026-12-20T09:35Z",
-"regions": [
-"UK"
-],
-"score": 70,
-"tier": 3,
-"title": "Product Manager - Senior Associate - Energy & Commodities",
-"url": "https://www.linkedin.com/jobs/view/4469753853/",
-"visa": ""
-},
 "4471307827": {
 "company": "GovTech Singapore",
 "dup": false,
@@ -1182,42 +966,6 @@
 "tier": 3,
 "title": "Product manager Cloud F/H",
 "url": "https://www.linkedin.com/jobs/view/4471424985/",
-"visa": ""
-},
-"4471485719": {
-"company": "AXA Group Operations",
-"dup": false,
-"first_seen_at": "2026-12-20T15:44Z",
-"id": "4471485719",
-"level": "unlevelled",
-"location": "Barcelona, Catalonia, Spain",
-"posted": "2026-12-19",
-"posted_ts": "2026-12-19T16:44Z",
-"regions": [
-"Europe"
-],
-"score": 54,
-"tier": 3,
-"title": "Secure Email Product Owner",
-"url": "https://www.linkedin.com/jobs/view/4471485719/",
-"visa": ""
-},
-"4471667487": {
-"company": "Voodoo",
-"dup": false,
-"first_seen_at": "2026-12-20T15:44Z",
-"id": "4471667487",
-"level": "senior",
-"location": "Paris, Île-de-France, France",
-"posted": "2026-12-20",
-"posted_ts": "2026-12-20T12:44Z",
-"regions": [
-"Europe"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Technical Product Manager - Advertising solutions",
-"url": "https://www.linkedin.com/jobs/view/4471667487/",
 "visa": ""
 },
 "4471720894": {
@@ -1508,42 +1256,6 @@
 "url": "https://www.linkedin.com/jobs/view/4477310393/",
 "visa": ""
 },
-"4477319001": {
-"company": "Takeda",
-"dup": false,
-"first_seen_at": "2026-12-20T15:44Z",
-"id": "4477319001",
-"level": "senior",
-"location": "Neuchâtel, Neuchâtel, Switzerland",
-"posted": "2026-12-19",
-"posted_ts": "2026-12-19T18:44Z",
-"regions": [
-"Europe"
-],
-"score": 70,
-"tier": 3,
-"title": "Analytical LCM Product Lead - Biologics",
-"url": "https://www.linkedin.com/jobs/view/4477319001/",
-"visa": ""
-},
-"4477377447": {
-"company": "Clearwater Analytics",
-"dup": false,
-"first_seen_at": "2026-12-20T19:35Z",
-"id": "4477377447",
-"level": "senior",
-"location": "London, England, United Kingdom",
-"posted": "2026-12-20",
-"posted_ts": "2026-12-20T09:35Z",
-"regions": [
-"UK"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager - Regulatory Reporting",
-"url": "https://www.linkedin.com/jobs/view/4477377447/",
-"visa": ""
-},
 "4478284608": {
 "company": "Air Apps",
 "dup": false,
@@ -1672,24 +1384,6 @@
 "url": "https://www.linkedin.com/jobs/view/4478920345/",
 "visa": ""
 },
-"4479179197": {
-"company": "Deliveroo",
-"dup": true,
-"first_seen_at": "2026-12-20T19:35Z",
-"id": "4479179197",
-"level": "senior",
-"location": "London, England, United Kingdom",
-"posted": "2026-12-20",
-"posted_ts": "2026-12-20T12:35Z",
-"regions": [
-"UK"
-],
-"score": 83,
-"tier": 2,
-"title": "Senior Product Manager, Retail",
-"url": "https://www.linkedin.com/jobs/view/4479179197/",
-"visa": ""
-},
 "4479945802": {
 "company": "Eucalyptus",
 "dup": false,
@@ -1743,42 +1437,6 @@
 "tier": 3,
 "title": "Staff Product Manager, Canada Expansion",
 "url": "https://www.linkedin.com/jobs/view/4480076398/",
-"visa": ""
-},
-"4480115886": {
-"company": "loveholidays",
-"dup": true,
-"first_seen_at": "2026-12-20T19:35Z",
-"id": "4480115886",
-"level": "senior",
-"location": "London Area, United Kingdom",
-"posted": "2026-12-20",
-"posted_ts": "2026-12-20T15:35Z",
-"regions": [
-"UK"
-],
-"score": 83,
-"tier": 2,
-"title": "Senior Product Manager - Direct Hotels",
-"url": "https://www.linkedin.com/jobs/view/4480115886/",
-"visa": ""
-},
-"4480554002": {
-"company": "Capital One",
-"dup": false,
-"first_seen_at": "2026-12-20T19:35Z",
-"id": "4480554002",
-"level": "senior",
-"location": "Nottingham, England, United Kingdom",
-"posted": "2026-12-20",
-"posted_ts": "2026-12-20T18:35Z",
-"regions": [
-"UK"
-],
-"score": 70,
-"tier": 3,
-"title": "Lead Digital Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4480554002/",
 "visa": ""
 },
 "4480646737": {
@@ -1869,24 +1527,6 @@
 "tier": 3,
 "title": "Product Manager (MDM)",
 "url": "https://www.linkedin.com/jobs/view/4480948228/",
-"visa": ""
-},
-"4480964568": {
-"company": "Universität St.Gallen (HSG)",
-"dup": false,
-"first_seen_at": "2026-12-20T15:44Z",
-"id": "4480964568",
-"level": "unlevelled",
-"location": "St Gallen, St Gallen, Switzerland",
-"posted": "2026-12-20",
-"posted_ts": "2026-12-20T12:44Z",
-"regions": [
-"Europe"
-],
-"score": 54,
-"tier": 3,
-"title": "M365 Digital Product Owner – Information Protection & Copilot Readiness (m/w/d)",
-"url": "https://www.linkedin.com/jobs/view/4480964568/",
 "visa": ""
 },
 "4480990524": {
@@ -2031,24 +1671,6 @@
 "tier": 3,
 "title": "Product Owner / Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4481911410/",
-"visa": ""
-},
-"4482114821": {
-"company": "Heart Mind Talent",
-"dup": false,
-"first_seen_at": "2026-12-20T19:35Z",
-"id": "4482114821",
-"level": "unlevelled",
-"location": "London Area, United Kingdom",
-"posted": "2026-12-20",
-"posted_ts": "2026-12-20T11:35Z",
-"regions": [
-"UK"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4482114821/",
 "visa": ""
 },
 "4482131726": {
@@ -2414,42 +2036,6 @@
 "url": "https://www.linkedin.com/jobs/view/4487285434/",
 "visa": ""
 },
-"4487324659": {
-"company": "Flexera",
-"dup": false,
-"first_seen_at": "2026-12-20T19:35Z",
-"id": "4487324659",
-"level": "senior",
-"location": "United Kingdom",
-"posted": "2026-12-20",
-"posted_ts": "2026-12-20T09:35Z",
-"regions": [
-"UK"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4487324659/",
-"visa": ""
-},
-"4487368113": {
-"company": "MoneyGram",
-"dup": false,
-"first_seen_at": "2026-12-20T19:35Z",
-"id": "4487368113",
-"level": "senior",
-"location": "London, England, United Kingdom",
-"posted": "2026-12-20",
-"posted_ts": "2026-12-20T10:35Z",
-"regions": [
-"UK"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager - Digital Money Transfer",
-"url": "https://www.linkedin.com/jobs/view/4487368113/",
-"visa": ""
-},
 "4487435386": {
 "company": "Asana",
 "dup": true,
@@ -2520,24 +2106,6 @@
 "tier": 3,
 "title": "Sr. Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4487973680/",
-"visa": ""
-},
-"4488178408": {
-"company": "PwC France",
-"dup": false,
-"first_seen_at": "2026-12-20T15:44Z",
-"id": "4488178408",
-"level": "unlevelled",
-"location": "Neuilly-sur-Seine, Île-de-France, France",
-"posted": "2026-12-20",
-"posted_ts": "2026-12-20T10:44Z",
-"regions": [
-"Europe"
-],
-"score": 58,
-"tier": 3,
-"title": "Chef de projet IT / Product Owner - Financial Services - F/H",
-"url": "https://www.linkedin.com/jobs/view/4488178408/",
 "visa": ""
 },
 "4488183247": {
@@ -4181,24 +3749,6 @@
 "url": "https://www.linkedin.com/jobs/view/4496900507/",
 "visa": ""
 },
-"4496918065": {
-"company": "Freenow",
-"dup": false,
-"first_seen_at": "2026-12-20T15:44Z",
-"id": "4496918065",
-"level": "senior",
-"location": "Barcelona, Catalonia, Spain",
-"posted": "2026-12-20",
-"posted_ts": "2026-12-20T12:44Z",
-"regions": [
-"Europe"
-],
-"score": 74,
-"tier": 3,
-"title": "Senior Product Manager - Invoicing & Partner Payouts (m/f/d) - Barcelona",
-"url": "https://www.linkedin.com/jobs/view/4496918065/",
-"visa": ""
-},
 "4496924035": {
 "company": "Epiroc",
 "dup": false,
@@ -5353,60 +4903,6 @@
 "url": "https://www.linkedin.com/jobs/view/4502459370/",
 "visa": ""
 },
-"4502482279": {
-"company": "Pillar",
-"dup": false,
-"first_seen_at": "2026-12-20T15:44Z",
-"id": "4502482279",
-"level": "unlevelled",
-"location": "Barcelona, Catalonia, Spain",
-"posted": "2026-12-19",
-"posted_ts": "2026-12-19T16:44Z",
-"regions": [
-"Europe"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager, Safety",
-"url": "https://www.linkedin.com/jobs/view/4502482279/",
-"visa": ""
-},
-"4502800069": {
-"company": "ABB",
-"dup": false,
-"first_seen_at": "2026-12-20T15:44Z",
-"id": "4502800069",
-"level": "unlevelled",
-"location": "Le Pas-Saint-l’Homer, Normandy, France",
-"posted": "2026-12-19",
-"posted_ts": "2026-12-19T16:44Z",
-"regions": [
-"Europe"
-],
-"score": 58,
-"tier": 3,
-"title": "Global Product Manager- Advisory Services",
-"url": "https://www.linkedin.com/jobs/view/4502800069/",
-"visa": ""
-},
-"4502821905": {
-"company": "Vodafone",
-"dup": false,
-"first_seen_at": "2026-12-20T19:35Z",
-"id": "4502821905",
-"level": "senior",
-"location": "London, England, United Kingdom",
-"posted": "2026-12-20",
-"posted_ts": "2026-12-20T16:36Z",
-"regions": [
-"UK"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior AI Product Owner",
-"url": "https://www.linkedin.com/jobs/view/4502821905/",
-"visa": ""
-},
 "4502835893": {
 "company": "Aspire",
 "dup": false,
@@ -5873,24 +5369,6 @@
 "tier": 3,
 "title": "Product Manager - Interoperability",
 "url": "https://www.linkedin.com/jobs/view/4503311015/",
-"visa": ""
-},
-"4503390813": {
-"company": "Archer",
-"dup": false,
-"first_seen_at": "2026-12-20T19:35Z",
-"id": "4503390813",
-"level": "senior",
-"location": "London, England, United Kingdom",
-"posted": "2026-12-20",
-"posted_ts": "2026-12-20T07:35Z",
-"regions": [
-"UK"
-],
-"score": 74,
-"tier": 3,
-"title": "Senior AI Product Manager - Agent",
-"url": "https://www.linkedin.com/jobs/view/4503390813/",
 "visa": ""
 },
 "4503505424": {
@@ -6888,24 +6366,6 @@
 "url": "https://www.linkedin.com/jobs/view/4504299103/",
 "visa": ""
 },
-"4504393069": {
-"company": "GamblingCareers.com",
-"dup": false,
-"first_seen_at": "2026-12-20T15:44Z",
-"id": "4504393069",
-"level": "unlevelled",
-"location": "Barcelona, Catalonia, Spain",
-"posted": "2026-12-20",
-"posted_ts": "2026-12-20T00:44Z",
-"regions": [
-"Europe"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4504393069/",
-"visa": ""
-},
 "4504407605": {
 "alerted": true,
 "company": "Apple",
@@ -7393,24 +6853,6 @@
 "tier": 3,
 "title": "Product Manager - App Ads Signals & Attribution Strategy",
 "url": "https://www.linkedin.com/jobs/view/4504492863/",
-"visa": ""
-},
-"4504514190": {
-"company": "SimCorp",
-"dup": false,
-"first_seen_at": "2026-12-20T19:35Z",
-"id": "4504514190",
-"level": "reach",
-"location": "London Area, United Kingdom",
-"posted": "2026-12-20",
-"posted_ts": "2026-12-20T11:35Z",
-"regions": [
-"UK"
-],
-"score": 54,
-"tier": 3,
-"title": "Principal Product Manager - Corporate Actions",
-"url": "https://www.linkedin.com/jobs/view/4504514190/",
 "visa": ""
 },
 "4504529837": {
@@ -10430,5 +9872,5 @@
 "last_block_ping": "2026-12-27T15:07Z",
 "last_rollup": "2026-12-27T15:07Z",
 "last_scan": "2026-11-17T22:05Z",
-"updated": "2026-12-27T15:07Z"
+"updated": "2026-12-27T19:40Z"
 }
