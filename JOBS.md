@@ -1,6 +1,6 @@
 # SPM Job Radar
 
-_Updated 2026-12-26 13:20 UTC · 405 open matches · 1 new in the last 24h · 87/98 sources healthy_
+_Updated 2026-12-27 01:38 UTC · 405 open matches · 1 new in the last 24h · 88/98 sources healthy_
 
 Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa/relocation signal (±10) + freshness (10) + required experience (±) + domain fit with your background (up to 12). ⭐ = Tier-1 big tech. Full data: [`data/jobs.json`](data/jobs.json). How to use it: [PLAYBOOK.md](PLAYBOOK.md).
 
@@ -151,8 +151,8 @@ _…and 49 more in data/jobs.json_
 | 92 | ⭐ Google | [Regional Product Lead, YouTube](https://www.google.com/about/careers/applications/jobs/results/131563478262391494-regional-product-lead-youtube) | Sydney NSW, Australia |  | 2026-12-21 |
 | 91 | ⭐ Amazon | [Sr Product Manager, Technical, AWS Forward Deployed Engineering (FDE)](https://www.amazon.jobs/en/jobs/10606807/sr-product-manager-technical-aws-forward-deployed-engineering-fde) | Melbourne, Victoria, AUS |  | 2026-11-19 |
 | 79 | Ebury | [Senior Product Manager - API](https://job-boards.eu.greenhouse.io/ebury/jobs/5078949101) | Sydney |  | 2026-12-18 |
-| 73 | Intercom | [Staff Forward Deployed Product Manager](https://job-boards.greenhouse.io/intercom/jobs/8508873) | Sydney, Australia |  | 2026-12-24 |
 | 68 | Airwallex | [Staff Product Manager, Yield](https://jobs.ashbyhq.com/airwallex/a4c847b0-1867-4154-ab61-4dfe9a1ddaec) | AU - Sydney; Australia; Remote |  | 2026-04-09 |
+| 68 | Intercom | [Staff Forward Deployed Product Manager](https://job-boards.greenhouse.io/intercom/jobs/8508873) | Sydney, Australia |  | 2026-12-24 |
 
 ## Thailand — 9 open
 
@@ -282,7 +282,7 @@ _…and 58 more in data/jobs.json_
 | Airbnb | ok | 198 | 0 |
 | Airwallex | ok | 526 | 6 |
 | Amazon | ok | 180 | 93 |
-| Anthropic | ok | 736 | 0 |
+| Anthropic | ok | 738 | 0 |
 | Apple | ok |  |  |
 | Asana | ok | 117 | 7 |
 | Atlassian | ok | 0 | 0 |
@@ -291,7 +291,7 @@ _…and 58 more in data/jobs.json_
 | Brex | ok | 283 | 0 |
 | Canva | ok | 29 | 0 |
 | Celonis | ok | 249 | 1 |
-| Cloudflare | ok | 542 | 2 |
+| Cloudflare | ok | 541 | 2 |
 | Cohere | ok | 141 | 2 |
 | Cresta | ok | 57 | 0 |
 | Datadog | ok | 375 | 2 |
@@ -317,7 +317,7 @@ _…and 58 more in data/jobs.json_
 | JetBrains | ok | 6 | 0 |
 | Klarna | ok |  |  |
 | LINE MAN Wongnai | ok |  |  |
-| LinkedIn | ok | 172 | 0 |
+| LinkedIn | ok | 173 | 0 |
 | LinkedIn (all companies) | ok | 0 |  |
 | Lovable | ok | 72 | 4 |
 | Mastercard | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
@@ -327,12 +327,12 @@ _…and 58 more in data/jobs.json_
 | Microsoft | ok | 74 | 8 |
 | Moneybox | ok | 10 | 1 |
 | MongoDB | ok | 441 | 8 |
-| Monzo | ok | 63 | 1 |
+| Monzo | ok | 62 | 1 |
 | N26 | ok | 17 | 0 |
-| Netflix | ⚠️ HTTPError: HTTP Error 429: TOO MANY REQUESTS |  |  |
+| Netflix | ok | 165 | 1 |
 | New Relic | ok | 34 | 0 |
 | Nium | ok | 40 | 4 |
-| Okta | ok | 314 | 3 |
+| Okta | ok | 313 | 3 |
 | OpenAI | ok | 878 | 0 |
 | Oyster | ok | 15 | 1 |
 | Paddle | ok | 12 | 1 |
@@ -344,7 +344,7 @@ _…and 58 more in data/jobs.json_
 | Razorpay | ok | 20 | 8 |
 | Revolut | ok |  |  |
 | Rubrik | ok | 234 | 1 |
-| Salesforce | ok | 298 | 1 |
+| Salesforce | ok | 297 | 1 |
 | Scale AI | ok | 145 | 4 |
 | ServiceNow | ok | 1 | 0 |
 | Shopee | ok |  |  |

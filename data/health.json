@@ -49,7 +49,7 @@
  "Anthropic": {
   "matched": 0,
   "ok": true,
-  "total": 736,
+  "total": 738,
   "via": "greenhouse"
  },
  "Apple": {
@@ -102,7 +102,7 @@
  "Cloudflare": {
   "matched": 2,
   "ok": true,
-  "total": 542,
+  "total": 541,
   "via": "greenhouse"
  },
  "Cohere": {
@@ -253,7 +253,7 @@
  "LinkedIn": {
   "matched": 0,
   "ok": true,
-  "total": 172,
+  "total": 173,
   "via": "smartrecruiters"
  },
  "LinkedIn (all companies)": {
@@ -311,7 +311,7 @@
  "Monzo": {
   "matched": 1,
   "ok": true,
-  "total": 63,
+  "total": 62,
   "via": "greenhouse"
  },
  "N26": {
@@ -321,8 +321,9 @@
   "via": "greenhouse"
  },
  "Netflix": {
-  "error": "HTTPError: HTTP Error 429: TOO MANY REQUESTS",
-  "ok": false,
+  "matched": 1,
+  "ok": true,
+  "total": 165,
   "via": "eightfold"
  },
  "New Relic": {
@@ -340,7 +341,7 @@
  "Okta": {
   "matched": 3,
   "ok": true,
-  "total": 314,
+  "total": 313,
   "via": "greenhouse"
  },
  "OpenAI": {
@@ -410,7 +411,7 @@
  "Salesforce": {
   "matched": 1,
   "ok": true,
-  "total": 298,
+  "total": 297,
   "via": "workday"
  },
  "Scale AI": {
