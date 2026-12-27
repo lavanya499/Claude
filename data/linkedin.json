@@ -1,13 +1,13 @@
 {
-"blocked_until": "2026-12-26T23:13Z",
+"blocked_until": "2026-12-27T02:33Z",
 "health": {
-"calls": 1,
-"cards": 0,
+"calls": 5,
+"cards": 40,
 "errors": 1,
 "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-"new": 0,
+"new": 19,
 "rate_limited": true,
-"requests": 1,
+"requests": 5,
 "window_min": 1440
 },
 "jobs": {
@@ -573,6 +573,24 @@
 "url": "https://www.linkedin.com/jobs/view/4436755957/",
 "visa": ""
 },
+"4437408875": {
+"company": "Critical Software",
+"dup": false,
+"first_seen_at": "2026-12-27T01:53Z",
+"id": "4437408875",
+"level": "senior",
+"location": "Munich, Bavaria, Germany",
+"posted": "2026-12-26",
+"posted_ts": "2026-12-26T10:53Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager – Space",
+"url": "https://www.linkedin.com/jobs/view/4437408875/",
+"visa": ""
+},
 "4437408876": {
 "company": "Critical Software",
 "dup": false,
@@ -912,6 +930,42 @@
 "tier": 1,
 "title": "Senior Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4454074669/",
+"visa": ""
+},
+"4454267833": {
+"company": "Kaleris",
+"dup": false,
+"first_seen_at": "2026-12-27T01:53Z",
+"id": "4454267833",
+"level": "unlevelled",
+"location": "Spain",
+"posted": "2026-12-26",
+"posted_ts": "2026-12-26T17:54Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager - Intermodal",
+"url": "https://www.linkedin.com/jobs/view/4454267833/",
+"visa": ""
+},
+"4454431340": {
+"company": "CompuGroup Medical SE & Co. KGaA",
+"dup": false,
+"first_seen_at": "2026-12-27T01:53Z",
+"id": "4454431340",
+"level": "senior",
+"location": "Cologne, North Rhine-Westphalia, Germany",
+"posted": "2026-12-26",
+"posted_ts": "2026-12-26T15:53Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager (m/w/d)",
+"url": "https://www.linkedin.com/jobs/view/4454431340/",
 "visa": ""
 },
 "4454976390": {
@@ -1978,6 +2032,24 @@
 "url": "https://www.linkedin.com/jobs/view/4481768110/",
 "visa": ""
 },
+"4481911410": {
+"company": "Keystone Education Group",
+"dup": false,
+"first_seen_at": "2026-12-27T01:53Z",
+"id": "4481911410",
+"level": "unlevelled",
+"location": "Stockholm, Stockholm County, Sweden",
+"posted": "2026-12-26",
+"posted_ts": "2026-12-26T16:54Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Owner / Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4481911410/",
+"visa": ""
+},
 "4482114821": {
 "company": "Heart Mind Talent",
 "dup": false,
@@ -2012,6 +2084,24 @@
 "tier": 2,
 "title": "Senior Product Manager, Vehicle Data (Regional Growth) – EMEA",
 "url": "https://www.linkedin.com/jobs/view/4482131726/",
+"visa": ""
+},
+"4482132651": {
+"company": "Geotab",
+"dup": true,
+"first_seen_at": "2026-12-27T01:53Z",
+"id": "4482132651",
+"level": "senior",
+"location": "Madrid, Community of Madrid, Spain",
+"posted": "2026-12-26",
+"posted_ts": "2026-12-26T17:54Z",
+"regions": [
+"Europe"
+],
+"score": 83,
+"tier": 2,
+"title": "Senior Product Manager, Vehicle Data (Regional Growth) – EMEA",
+"url": "https://www.linkedin.com/jobs/view/4482132651/",
 "visa": ""
 },
 "4482139164": {
@@ -2086,6 +2176,24 @@
 "url": "https://www.linkedin.com/jobs/view/4482705496/",
 "visa": ""
 },
+"4482713224": {
+"company": "Ecolab",
+"dup": false,
+"first_seen_at": "2026-12-27T01:53Z",
+"id": "4482713224",
+"level": "unlevelled",
+"location": "Witterswil, Solothurn, Switzerland",
+"posted": "2026-12-26",
+"posted_ts": "2026-12-26T17:53Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager – Process Analyzers, UPW",
+"url": "https://www.linkedin.com/jobs/view/4482713224/",
+"visa": ""
+},
 "4482851317": {
 "company": "Theodo",
 "dup": false,
@@ -2102,6 +2210,24 @@
 "tier": 3,
 "title": "Product Manager - CDI Paris - Theodo Healthcare",
 "url": "https://www.linkedin.com/jobs/view/4482851317/",
+"visa": ""
+},
+"4483146796": {
+"company": "Dow Jones",
+"dup": false,
+"first_seen_at": "2026-12-27T01:53Z",
+"id": "4483146796",
+"level": "senior",
+"location": "Barcelona, Catalonia, Spain",
+"posted": "2026-12-26",
+"posted_ts": "2026-12-26T12:54Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager, AI Experience",
+"url": "https://www.linkedin.com/jobs/view/4483146796/",
 "visa": ""
 },
 "4484053389": {
@@ -2774,6 +2900,24 @@
 "url": "https://www.linkedin.com/jobs/view/4489200668/",
 "visa": ""
 },
+"4489254756": {
+"company": "Preply",
+"dup": false,
+"first_seen_at": "2026-12-27T01:53Z",
+"id": "4489254756",
+"level": "reach",
+"location": "Barcelona, Catalonia, Spain",
+"posted": "2026-12-26",
+"posted_ts": "2026-12-26T15:54Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Staff Product Manager - AI Platform",
+"url": "https://www.linkedin.com/jobs/view/4489254756/",
+"visa": ""
+},
 "4489283028": {
 "company": "TeamSystem",
 "dup": false,
@@ -2882,6 +3026,24 @@
 "url": "https://www.linkedin.com/jobs/view/4489913210/",
 "visa": ""
 },
+"4489924771": {
+"company": "LYNX Beleggen",
+"dup": false,
+"first_seen_at": "2026-12-27T01:53Z",
+"id": "4489924771",
+"level": "senior",
+"location": "Berlin, Germany",
+"posted": "2026-12-26",
+"posted_ts": "2026-12-26T14:53Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager Financial Product & Account Administration (M/F/D)",
+"url": "https://www.linkedin.com/jobs/view/4489924771/",
+"visa": ""
+},
 "4489937332": {
 "company": "Klook",
 "dup": false,
@@ -2936,6 +3098,42 @@
 "url": "https://www.linkedin.com/jobs/view/4490302068/",
 "visa": ""
 },
+"4490333314": {
+"company": "Sanofi",
+"dup": false,
+"first_seen_at": "2026-12-27T01:53Z",
+"id": "4490333314",
+"level": "unlevelled",
+"location": "Barcelona, Catalonia, Spain",
+"posted": "2026-12-26",
+"posted_ts": "2026-12-26T09:54Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "AI Solution Product Owner",
+"url": "https://www.linkedin.com/jobs/view/4490333314/",
+"visa": ""
+},
+"4490335205": {
+"company": "Cloover",
+"dup": false,
+"first_seen_at": "2026-12-27T01:53Z",
+"id": "4490335205",
+"level": "reach",
+"location": "Berlin, Berlin, Germany",
+"posted": "2026-12-26",
+"posted_ts": "2026-12-26T12:53Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Staff Product Manager (on-site)",
+"url": "https://www.linkedin.com/jobs/view/4490335205/",
+"visa": ""
+},
 "4490357617": {
 "company": "Global Payments Inc.",
 "dup": false,
@@ -2952,6 +3150,42 @@
 "tier": 3,
 "title": "Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4490357617/",
+"visa": ""
+},
+"4490706029": {
+"company": "Lucanet",
+"dup": false,
+"first_seen_at": "2026-12-27T01:53Z",
+"id": "4490706029",
+"level": "senior",
+"location": "Berlin, Germany",
+"posted": "2026-12-26",
+"posted_ts": "2026-12-26T10:53Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager, xP&A",
+"url": "https://www.linkedin.com/jobs/view/4490706029/",
+"visa": ""
+},
+"4490753558": {
+"company": "Wrike",
+"dup": false,
+"first_seen_at": "2026-12-27T01:53Z",
+"id": "4490753558",
+"level": "senior",
+"location": "Barcelona, Catalonia, Spain",
+"posted": "2026-12-26",
+"posted_ts": "2026-12-26T17:54Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager, AI Platform & Ecosystem",
+"url": "https://www.linkedin.com/jobs/view/4490753558/",
 "visa": ""
 },
 "4490806337": {
@@ -4540,6 +4774,78 @@
 "tier": 3,
 "title": "Product Manager, Aviation Technology",
 "url": "https://www.linkedin.com/jobs/view/4498507092/",
+"visa": ""
+},
+"4498530197": {
+"company": "Emil Frey Gruppe Schweiz",
+"dup": false,
+"first_seen_at": "2026-12-27T01:53Z",
+"id": "4498530197",
+"level": "unlevelled",
+"location": "Zurich, Zurich, Switzerland",
+"posted": "2026-12-26",
+"posted_ts": "2026-12-26T15:53Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4498530197/",
+"visa": ""
+},
+"4498570880": {
+"company": "Acronis",
+"dup": false,
+"first_seen_at": "2026-12-27T01:53Z",
+"id": "4498570880",
+"level": "senior",
+"location": "Germany",
+"posted": "2026-12-26",
+"posted_ts": "2026-12-26T13:53Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager (Backup & Data Protection)",
+"url": "https://www.linkedin.com/jobs/view/4498570880/",
+"visa": ""
+},
+"4498579349": {
+"company": "Acronis",
+"dup": false,
+"first_seen_at": "2026-12-27T01:53Z",
+"id": "4498579349",
+"level": "senior",
+"location": "Spain",
+"posted": "2026-12-26",
+"posted_ts": "2026-12-26T15:54Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager (Backup & Data Protection)",
+"url": "https://www.linkedin.com/jobs/view/4498579349/",
+"visa": ""
+},
+"4498597606": {
+"company": "Geotab",
+"dup": true,
+"first_seen_at": "2026-12-27T01:53Z",
+"id": "4498597606",
+"level": "senior",
+"location": "Berlin, Berlin, Germany",
+"posted": "2026-12-26",
+"posted_ts": "2026-12-26T17:53Z",
+"regions": [
+"Europe"
+],
+"score": 83,
+"tier": 2,
+"title": "Senior Product Manager, Indoor Location (RTLS)",
+"url": "https://www.linkedin.com/jobs/view/4498597606/",
 "visa": ""
 },
 "4498975363": {
@@ -9887,10 +10193,46 @@
 "title": "Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4506345697/",
 "visa": ""
+},
+"4506623641": {
+"company": "GamblingCareers.com",
+"dup": false,
+"first_seen_at": "2026-12-27T01:53Z",
+"id": "4506623641",
+"level": "senior",
+"location": "Barcelona, Catalonia, Spain",
+"posted": "2026-12-27",
+"posted_ts": "2026-12-27T00:54Z",
+"regions": [
+"Europe"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4506623641/",
+"visa": ""
+},
+"4506626206": {
+"company": "ABB",
+"dup": false,
+"first_seen_at": "2026-12-27T01:53Z",
+"id": "4506626206",
+"level": "unlevelled",
+"location": "Greater Barcelona Metropolitan Area",
+"posted": "2026-12-26",
+"posted_ts": "2026-12-26T22:54Z",
+"regions": [
+"Europe"
+],
+"score": 54,
+"tier": 3,
+"title": "Global Product Manager for RTO",
+"url": "https://www.linkedin.com/jobs/view/4506626206/",
+"visa": ""
 }
 },
 "last_block_ping": "2026-12-26T22:33Z",
 "last_rollup": "2026-12-26T14:07Z",
 "last_scan": "2026-11-17T22:05Z",
-"updated": "2026-12-26T22:33Z"
+"updated": "2026-12-27T01:53Z"
 }
