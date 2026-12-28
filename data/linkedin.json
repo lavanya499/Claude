@@ -1,13 +1,13 @@
 {
-"blocked_until": "2026-12-27T23:55Z",
+"blocked_until": "2026-12-28T03:32Z",
 "health": {
-"calls": 6,
-"cards": 50,
+"calls": 7,
+"cards": 60,
 "errors": 1,
 "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-"new": 21,
+"new": 12,
 "rate_limited": true,
-"requests": 6,
+"requests": 7,
 "window_min": 1440
 },
 "jobs": {
@@ -211,6 +211,24 @@
 "tier": 2,
 "title": "Senior Product Manager 🇫🇷",
 "url": "https://www.linkedin.com/jobs/view/4408775770/",
+"visa": ""
+},
+"4410513110": {
+"company": "Xsolla",
+"dup": false,
+"first_seen_at": "2026-12-28T02:52Z",
+"id": "4410513110",
+"level": "senior",
+"location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+"posted": "2026-12-27",
+"posted_ts": "2026-12-27T09:52Z",
+"regions": [
+"Malaysia"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Owner – Xsolla Money Account",
+"url": "https://www.linkedin.com/jobs/view/4410513110/",
 "visa": ""
 },
 "4416141892": {
@@ -429,6 +447,24 @@
 "url": "https://www.linkedin.com/jobs/view/4435739944/",
 "visa": ""
 },
+"4436591692": {
+"company": "GovTech Singapore",
+"dup": false,
+"first_seen_at": "2026-12-28T02:52Z",
+"id": "4436591692",
+"level": "senior",
+"location": "Singapore, Singapore",
+"posted": "2026-12-27",
+"posted_ts": "2026-12-27T13:52Z",
+"regions": [
+"Singapore"
+],
+"score": 67,
+"tier": 3,
+"title": "Lead Product Manager (SWDA)",
+"url": "https://www.linkedin.com/jobs/view/4436591692/",
+"visa": ""
+},
 "4436755957": {
 "company": "Verra Mobility",
 "dup": false,
@@ -553,6 +589,24 @@
 "tier": 3,
 "title": "Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4438072278/",
+"visa": ""
+},
+"4438191354": {
+"company": "Vertiv",
+"dup": false,
+"first_seen_at": "2026-12-28T02:52Z",
+"id": "4438191354",
+"level": "unlevelled",
+"location": "United Arab Emirates",
+"posted": "2026-12-27",
+"posted_ts": "2026-12-27T13:53Z",
+"regions": [
+"Gulf"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager, Busbars",
+"url": "https://www.linkedin.com/jobs/view/4438191354/",
 "visa": ""
 },
 "4440781227": {
@@ -966,6 +1020,24 @@
 "tier": 3,
 "title": "Senior Product Owner - POS / Back Office / E-Payment",
 "url": "https://www.linkedin.com/jobs/view/4463421830/",
+"visa": ""
+},
+"4464185889": {
+"company": "Veeva Systems",
+"dup": false,
+"first_seen_at": "2026-12-28T02:52Z",
+"id": "4464185889",
+"level": "unlevelled",
+"location": "Singapore, Singapore",
+"posted": "2026-12-27",
+"posted_ts": "2026-12-27T14:52Z",
+"regions": [
+"Singapore"
+],
+"score": 51,
+"tier": 3,
+"title": "Product Manager - OpenData Malaysia",
+"url": "https://www.linkedin.com/jobs/view/4464185889/",
 "visa": ""
 },
 "4464628584": {
@@ -1382,6 +1454,42 @@
 "url": "https://www.linkedin.com/jobs/view/4474331129/",
 "visa": ""
 },
+"4474729609": {
+"company": "Rightangled",
+"dup": false,
+"first_seen_at": "2026-12-28T02:52Z",
+"id": "4474729609",
+"level": "unlevelled",
+"location": "Dubai, Dubai, United Arab Emirates",
+"posted": "2026-12-27",
+"posted_ts": "2026-12-27T11:53Z",
+"regions": [
+"Gulf"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4474729609/",
+"visa": ""
+},
+"4474751950": {
+"company": "Singapore Economic Development Board (EDB)",
+"dup": false,
+"first_seen_at": "2026-12-28T02:52Z",
+"id": "4474751950",
+"level": "unlevelled",
+"location": "Singapore, Singapore",
+"posted": "2026-12-27",
+"posted_ts": "2026-12-27T09:52Z",
+"regions": [
+"Singapore"
+],
+"score": 51,
+"tier": 3,
+"title": "Technical Product Manager, Singapore Global Network",
+"url": "https://www.linkedin.com/jobs/view/4474751950/",
+"visa": ""
+},
 "4475305002": {
 "company": "Hager",
 "dup": false,
@@ -1781,6 +1889,24 @@
 "url": "https://www.linkedin.com/jobs/view/4481654077/",
 "visa": ""
 },
+"4481679235": {
+"company": "Agoda",
+"dup": true,
+"first_seen_at": "2026-12-28T02:52Z",
+"id": "4481679235",
+"level": "reach",
+"location": "Bangkok, Bangkok City, Thailand",
+"posted": "2026-12-27",
+"posted_ts": "2026-12-27T18:53Z",
+"regions": [
+"Thailand"
+],
+"score": 67,
+"tier": 2,
+"title": "Principal Product Manager (Bangkok-based)",
+"url": "https://www.linkedin.com/jobs/view/4481679235/",
+"visa": ""
+},
 "4481768110": {
 "company": "Productboard",
 "dup": false,
@@ -2157,6 +2283,24 @@
 "tier": 3,
 "title": "Global Product Manager Mycotoxin Risk Management & Gut Health",
 "url": "https://www.linkedin.com/jobs/view/4484223228/",
+"visa": ""
+},
+"4484653439": {
+"company": "BIT Official",
+"dup": false,
+"first_seen_at": "2026-12-28T02:52Z",
+"id": "4484653439",
+"level": "unlevelled",
+"location": "Singapore, Singapore",
+"posted": "2026-12-28",
+"posted_ts": "2026-12-28T02:43Z",
+"regions": [
+"Singapore"
+],
+"score": 51,
+"tier": 3,
+"title": "Card Issuing Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4484653439/",
 "visa": ""
 },
 "4485563409": {
@@ -9396,6 +9540,24 @@
 "url": "https://www.linkedin.com/jobs/view/4505518454/",
 "visa": ""
 },
+"4505531303": {
+"company": "PaleBlueDot AI",
+"dup": false,
+"first_seen_at": "2026-12-28T02:52Z",
+"id": "4505531303",
+"level": "unlevelled",
+"location": "Singapore, Singapore",
+"posted": "2026-12-27",
+"posted_ts": "2026-12-27T16:52Z",
+"regions": [
+"Singapore"
+],
+"score": 51,
+"tier": 3,
+"title": "Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4505531303/",
+"visa": ""
+},
 "4505602833": {
 "company": "NSS IT Solution Sdn Bhd",
 "dup": false,
@@ -10174,6 +10336,24 @@
 "url": "https://www.linkedin.com/jobs/view/4506626206/",
 "visa": ""
 },
+"4506626831": {
+"company": "FRASSON S.P.A.",
+"dup": false,
+"first_seen_at": "2026-12-28T02:52Z",
+"id": "4506626831",
+"level": "stretch",
+"location": "United Arab Emirates",
+"posted": "2026-12-27",
+"posted_ts": "2026-12-27T07:53Z",
+"regions": [
+"Gulf"
+],
+"score": 48,
+"tier": 3,
+"title": "Product Executive / Product Specialist / Senior Product Manager / Product Director",
+"url": "https://www.linkedin.com/jobs/view/4506626831/",
+"visa": ""
+},
 "4506646452": {
 "company": "Clarivate",
 "dup": false,
@@ -10190,6 +10370,24 @@
 "tier": 3,
 "title": "Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4506646452/",
+"visa": ""
+},
+"4506649227": {
+"company": "State Street",
+"dup": false,
+"first_seen_at": "2026-12-28T02:52Z",
+"id": "4506649227",
+"level": "stretch",
+"location": "Singapore, Singapore",
+"posted": "2026-12-27",
+"posted_ts": "2026-12-27T12:52Z",
+"regions": [
+"Singapore"
+],
+"score": 45,
+"tier": 3,
+"title": "Vice President – Product Manager, Fund Accounting and Fund Administration APAC (FAA)",
+"url": "https://www.linkedin.com/jobs/view/4506649227/",
 "visa": ""
 },
 "4506651247": {
@@ -10227,10 +10425,28 @@
 "title": "Global Product Manager for RTO",
 "url": "https://www.linkedin.com/jobs/view/4506668351/",
 "visa": ""
+},
+"4506677003": {
+"company": "ViewQwest",
+"dup": false,
+"first_seen_at": "2026-12-28T02:52Z",
+"id": "4506677003",
+"level": "unlevelled",
+"location": "WP. Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+"posted": "2026-12-28",
+"posted_ts": "2026-12-28T00:52Z",
+"regions": [
+"Malaysia"
+],
+"score": 54,
+"tier": 3,
+"title": "Product Manager (Fixed Connectivity Product)",
+"url": "https://www.linkedin.com/jobs/view/4506677003/",
+"visa": ""
 }
 },
 "last_block_ping": "2026-12-27T23:15Z",
-"last_rollup": "2026-12-27T15:07Z",
+"last_rollup": "2026-12-28T02:52Z",
 "last_scan": "2026-11-17T22:05Z",
-"updated": "2026-12-27T23:15Z"
+"updated": "2026-12-28T02:52Z"
 }
