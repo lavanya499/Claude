@@ -1,6 +1,6 @@
 # SPM Job Radar
 
-_Updated 2026-12-27 01:38 UTC · 405 open matches · 1 new in the last 24h · 88/98 sources healthy_
+_Updated 2026-12-28 01:16 UTC · 405 open matches · 0 new in the last 24h · 88/98 sources healthy_
 
 Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa/relocation signal (±10) + freshness (10) + required experience (±) + domain fit with your background (up to 12). ⭐ = Tier-1 big tech. Full data: [`data/jobs.json`](data/jobs.json). How to use it: [PLAYBOOK.md](PLAYBOOK.md).
 
@@ -8,7 +8,7 @@ Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa
 
 | Score | Company | Role | Location | Visa | Posted |
 |---:|---|---|---|---|---|
-| 89 | ⭐ Amazon | [Senior Product Manager, Technical](https://www.amazon.jobs/en/jobs/10637633/senior-product-manager-technical) | Bengaluru, Karnataka, IND |  | 2026-12-26 |
+| – | – | nothing new yet | – | – | – |
 
 ## UK — 81 open
 
@@ -221,7 +221,6 @@ _…and 49 more in data/jobs.json_
 | 83 | ⭐ Amazon | [Product Manager-Tech III, Finance Automation](https://www.amazon.jobs/en/jobs/10442269/product-manager-tech-iii-finance-automation) | Bengaluru, Karnataka, IND |  | 2026-06-08 |
 | 83 | ⭐ Amazon | [Sr. Product Manager-Tech, Amazon Supply Chain Services](https://www.amazon.jobs/en/jobs/10611660/sr-product-manager-tech-amazon-supply-chain-services) | Bengaluru, Karnataka, IND |  | 2026-11-25 |
 | 83 | ⭐ Amazon | [Senior Product Manager - Technical, World Wide Operations Security Tech(WWOS Tech)](https://www.amazon.jobs/en/jobs/10626714/senior-product-manager-technical-world-wide-operations-security-tech-wwos-tech) | Bengaluru, Karnataka, IND |  | 2026-12-11 |
-| 81 | Expedia Group | [Senior Product manager-Payments](https://expedia.wd108.myworkdayjobs.com/en-US/search/job/India---Gurgaon/Senior-Product-manager_R-110203) | India - Gurgaon |  | 2026-12-20 |
 | 81 | Genesys | [Sr Product Manager, Cloud Voice and Media](https://genesys.wd1.myworkdayjobs.com/en-US/Genesys/job/Indiana-USA/Sr-Product-Manager--Cloud-Voice-and-Media_JR113132-1) | Indiana, USA; Texas, USA; Georgia, USA; North Carolina, USA |  | 2026-11-20 |
 | 81 | eBay | [Sr. Product Manager, Digital Services AI](https://ebay.wd5.myworkdayjobs.com/en-US/apply/job/Bengaluru-India/Sr-Product-Manager--Digital-Services-AI_R0076494) | Bengaluru, India |  | 2026-10-01 |
 | 80 | ⭐ Google | [Regional Product Lead, Media Effectiveness](https://www.google.com/about/careers/applications/jobs/results/89613364451254982-regional-product-lead-media-effectiveness) | Gurugram, Haryana, India |  | 2026-12-17 |
@@ -267,6 +266,7 @@ _…and 49 more in data/jobs.json_
 | 77 | Mastercard | [Senior Specialist Product Manager](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Senior-Specialist-Product-Manager_R-290092) | Pune, India |  | 2026-10-08 |
 | 77 | Toast | [Senior Product Manager, New Ventures](https://careers.toasttab.com/jobs?gh_jid=8428702) | Bengaluru |  | 2026-12-11 |
 | 77 | Visa | [Sr Product Manager](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Sr-Product-Manager_REF090037W-1) | IN - Bengaluru, India |  | 2026-11-18 |
+| 77 | Zendesk | [Senior Product Manager](https://zendesk.wd1.myworkdayjobs.com/en-US/zendesk/job/Pune-India/Senior-Product-Manager_R34220) | Pune, India |  | 2026-09-29 |
 
 _…and 58 more in data/jobs.json_
 
@@ -278,10 +278,10 @@ _…and 58 more in data/jobs.json_
 | Adobe | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Adyen | ok | 193 | 1 |
 | Affirm | ok | 202 | 5 |
-| Agoda | ok | 295 | 8 |
+| Agoda | ok | 294 | 8 |
 | Airbnb | ok | 198 | 0 |
 | Airwallex | ok | 526 | 6 |
-| Amazon | ok | 180 | 93 |
+| Amazon | ok | 181 | 93 |
 | Anthropic | ok | 738 | 0 |
 | Apple | ok |  |  |
 | Asana | ok | 117 | 7 |
@@ -290,20 +290,20 @@ _…and 58 more in data/jobs.json_
 | Booking.com | ⚠️ URLError: <urlopen error [Errno -2] Name or service not known> (LinkedIn fallback queued) |  |  |
 | Brex | ok | 283 | 0 |
 | Canva | ok | 29 | 0 |
-| Celonis | ok | 249 | 1 |
-| Cloudflare | ok | 541 | 2 |
+| Celonis | ok | 254 | 1 |
+| Cloudflare | ok | 540 | 2 |
 | Cohere | ok | 141 | 2 |
 | Cresta | ok | 57 | 0 |
 | Datadog | ok | 375 | 2 |
 | Decagon | ok | 87 | 0 |
-| Deliveroo | ok | 182 | 11 |
+| Deliveroo | ok | 183 | 11 |
 | Delivery Hero | ok | 595 | 12 |
 | Deputy | ok | 1 | 0 |
 | Doctolib | ⚠️ HTTPError: HTTP Error 404: Not Found |  |  |
 | Ebury | ok | 185 | 8 |
-| Elastic | ok | 316 | 19 |
-| ElevenLabs | ok | 66 | 0 |
-| Expedia Group | ok | 55 | 8 |
+| Elastic | ok | 315 | 19 |
+| ElevenLabs | ok | 64 | 0 |
+| Expedia Group | ok | 53 | 8 |
 | Fivetran | ok | 170 | 0 |
 | Genesys | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Geotab | ok | 65 | 8 |
@@ -313,11 +313,11 @@ _…and 58 more in data/jobs.json_
 | Google | ok | 51 | 18 |
 | Grab | ok | 407 | 9 |
 | Grafana Labs | ok | 97 | 6 |
-| Intercom | ok | 168 | 8 |
+| Intercom | ok | 169 | 8 |
 | JetBrains | ok | 6 | 0 |
 | Klarna | ok |  |  |
 | LINE MAN Wongnai | ok |  |  |
-| LinkedIn | ok | 173 | 0 |
+| LinkedIn | ok | 172 | 0 |
 | LinkedIn (all companies) | ok | 0 |  |
 | Lovable | ok | 72 | 4 |
 | Mastercard | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
@@ -330,45 +330,45 @@ _…and 58 more in data/jobs.json_
 | Monzo | ok | 62 | 1 |
 | N26 | ok | 17 | 0 |
 | Netflix | ok | 165 | 1 |
-| New Relic | ok | 34 | 0 |
-| Nium | ok | 40 | 4 |
-| Okta | ok | 313 | 3 |
-| OpenAI | ok | 878 | 0 |
+| New Relic | ok | 33 | 0 |
+| Nium | ok | 41 | 4 |
+| Okta | ok | 312 | 3 |
+| OpenAI | ok | 877 | 0 |
 | Oyster | ok | 15 | 1 |
 | Paddle | ok | 12 | 1 |
 | Parloa | ok | 26 | 1 |
 | PayPal | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Payoneer | ok | 107 | 0 |
 | Pennylane | ok | 200 | 3 |
-| Qonto | ok | 52 | 3 |
-| Razorpay | ok | 20 | 8 |
+| Qonto | ok | 47 | 3 |
+| Razorpay | ok | 19 | 8 |
 | Revolut | ok |  |  |
 | Rubrik | ok | 234 | 1 |
-| Salesforce | ok | 297 | 1 |
-| Scale AI | ok | 145 | 4 |
+| Salesforce | ok | 295 | 1 |
+| Scale AI | ok | 150 | 4 |
 | ServiceNow | ok | 1 | 0 |
 | Shopee | ok |  |  |
 | Sierra | ok | 195 | 6 |
 | Snyk | ok | 38 | 1 |
 | Spotify | ok | 0 | 0 |
-| Stripe | ok | 721 | 17 |
+| Stripe | ok | 722 | 17 |
 | SumUp | ok | 311 | 2 |
 | Synthesia | ok | 14 | 0 |
 | Tide | ok | 81 | 5 |
-| Toast | ok | 307 | 6 |
+| Toast | ok | 306 | 6 |
 | Trustpilot | ok | 37 | 0 |
 | Twilio | ok | 111 | 0 |
 | Uber | ok |  |  |
 | Visa | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Wealthsimple | ok | 26 | 1 |
 | Wise | ok | 249 | 7 |
-| Wolt | ok | 190 | 2 |
+| Wolt | ok | 187 | 2 |
 | Xendit | ok | 17 | 4 |
 | Zalando | ok |  |  |
 | Zego | ok | 9 | 2 |
 | Zendesk | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Zip | ok | 112 | 3 |
-| Zscaler | ok | 320 | 2 |
+| Zscaler | ok | 319 | 2 |
 | eBay | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | loveholidays | ok | 14 | 3 |
 | n8n | ok | 75 | 5 |
