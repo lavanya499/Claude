@@ -1,13 +1,13 @@
 {
-"blocked_until": "2026-12-30T07:56Z",
+"blocked_until": "2026-12-30T16:03Z",
 "health": {
-"calls": 4,
-"cards": 30,
+"calls": 2,
+"cards": 10,
 "errors": 1,
 "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-"new": 22,
+"new": 10,
 "rate_limited": true,
-"requests": 4,
+"requests": 2,
 "window_min": 1440
 },
 "jobs": {
@@ -2861,6 +2861,24 @@
 "url": "https://www.linkedin.com/jobs/view/4489937332/",
 "visa": ""
 },
+"4489940543": {
+"company": "Aptitude Software",
+"dup": false,
+"first_seen_at": "2026-12-30T15:23Z",
+"id": "4489940543",
+"level": "senior",
+"location": "London Area, United Kingdom",
+"posted": "2026-12-29",
+"posted_ts": "2026-12-29T17:23Z",
+"regions": [
+"UK"
+],
+"score": 70,
+"tier": 3,
+"title": "Aptitude Software - Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4489940543/",
+"visa": ""
+},
 "4490099137": {
 "company": "Guidewire Software",
 "dup": false,
@@ -3059,6 +3077,24 @@
 "url": "https://www.linkedin.com/jobs/view/4490780248/",
 "visa": ""
 },
+"4490867004": {
+"company": "Expedia Group",
+"dup": true,
+"first_seen_at": "2026-12-30T15:23Z",
+"id": "4490867004",
+"level": "senior",
+"location": "London, England, United Kingdom",
+"posted": "2026-12-30",
+"posted_ts": "2026-12-30T09:23Z",
+"regions": [
+"UK"
+],
+"score": 83,
+"tier": 2,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4490867004/",
+"visa": ""
+},
 "4490957246": {
 "company": "Stryker",
 "dup": false,
@@ -3093,6 +3129,24 @@
 "tier": 3,
 "title": "Sr Tech Product Manager AI - Enterprise AI Products",
 "url": "https://www.linkedin.com/jobs/view/4491584703/",
+"visa": ""
+},
+"4491716144": {
+"company": "Sotheby's",
+"dup": false,
+"first_seen_at": "2026-12-30T15:23Z",
+"id": "4491716144",
+"level": "senior",
+"location": "London Area, United Kingdom",
+"posted": "2026-12-30",
+"posted_ts": "2026-12-30T14:41Z",
+"regions": [
+"UK"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4491716144/",
 "visa": ""
 },
 "4492687882": {
@@ -3398,24 +3452,6 @@
 "tier": 3,
 "title": "Confluent - Staff Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4496153186/",
-"visa": ""
-},
-"4496379598": {
-"company": "Quantexa",
-"dup": false,
-"first_seen_at": "2026-12-23T10:54Z",
-"id": "4496379598",
-"level": "senior",
-"location": "London, England, United Kingdom",
-"posted": "2026-12-22",
-"posted_ts": "2026-12-22T11:54Z",
-"regions": [
-"UK"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4496379598/",
 "visa": ""
 },
 "4496406566": {
@@ -4625,6 +4661,24 @@
 "tier": 3,
 "title": "Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4499654080/",
+"visa": ""
+},
+"4500013585": {
+"company": "tonies®",
+"dup": false,
+"first_seen_at": "2026-12-30T15:23Z",
+"id": "4500013585",
+"level": "senior",
+"location": "London, England, United Kingdom",
+"posted": "2026-12-30",
+"posted_ts": "2026-12-30T14:28Z",
+"regions": [
+"UK"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager – Devices",
+"url": "https://www.linkedin.com/jobs/view/4500013585/",
 "visa": ""
 },
 "4500103952": {
@@ -5869,6 +5923,42 @@
 "url": "https://www.linkedin.com/jobs/view/4505291895/",
 "visa": ""
 },
+"4505312803": {
+"company": "Netcompany",
+"dup": false,
+"first_seen_at": "2026-12-30T15:23Z",
+"id": "4505312803",
+"level": "senior",
+"location": "London, England, United Kingdom",
+"posted": "2026-12-29",
+"posted_ts": "2026-12-29T23:23Z",
+"regions": [
+"UK"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4505312803/",
+"visa": ""
+},
+"4505329082": {
+"company": "Netcompany",
+"dup": false,
+"first_seen_at": "2026-12-30T15:23Z",
+"id": "4505329082",
+"level": "senior",
+"location": "Birmingham, England, United Kingdom",
+"posted": "2026-12-29",
+"posted_ts": "2026-12-29T23:23Z",
+"regions": [
+"UK"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4505329082/",
+"visa": ""
+},
 "4505478102": {
 "company": "Government of Nova Scotia",
 "dup": false,
@@ -5885,24 +5975,6 @@
 "tier": 3,
 "title": "Senior Product Lead- RMV Modernization Team",
 "url": "https://www.linkedin.com/jobs/view/4505478102/",
-"visa": ""
-},
-"4505487208": {
-"company": "SINGU",
-"dup": false,
-"first_seen_at": "2026-12-23T10:54Z",
-"id": "4505487208",
-"level": "senior",
-"location": "London, England, United Kingdom",
-"posted": "2026-12-22",
-"posted_ts": "2026-12-22T22:54Z",
-"regions": [
-"UK"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Manager – Healthcare UK",
-"url": "https://www.linkedin.com/jobs/view/4505487208/",
 "visa": ""
 },
 "4505509608": {
@@ -6952,6 +7024,24 @@
 "url": "https://www.linkedin.com/jobs/view/4506243370/",
 "visa": ""
 },
+"4506247897": {
+"company": "Thomson Reuters",
+"dup": false,
+"first_seen_at": "2026-12-30T15:23Z",
+"id": "4506247897",
+"level": "senior",
+"location": "London, England, United Kingdom",
+"posted": "2026-12-29",
+"posted_ts": "2026-12-29T23:23Z",
+"regions": [
+"UK"
+],
+"score": 74,
+"tier": 3,
+"title": "Senior Product Manager, CRM & GTM Systems",
+"url": "https://www.linkedin.com/jobs/view/4506247897/",
+"visa": ""
+},
 "4506291303": {
 "company": "Ant International",
 "dup": false,
@@ -7095,6 +7185,24 @@
 "tier": 3,
 "title": "Senior Product Manager - B2C",
 "url": "https://www.linkedin.com/jobs/view/4506384691/",
+"visa": ""
+},
+"4506501883": {
+"company": "Jobgether",
+"dup": false,
+"first_seen_at": "2026-12-30T15:23Z",
+"id": "4506501883",
+"level": "senior",
+"location": "United Kingdom",
+"posted": "2026-12-30",
+"posted_ts": "2026-12-30T10:23Z",
+"regions": [
+"UK"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4506501883/",
 "visa": ""
 },
 "4506503140": {
@@ -7547,10 +7655,46 @@
 "title": "Senior Product Manager (Product Catalogue)",
 "url": "https://www.linkedin.com/jobs/view/4507043062/",
 "visa": ""
+},
+"4507375031": {
+"company": "InvestEngine",
+"dup": false,
+"first_seen_at": "2026-12-30T15:23Z",
+"id": "4507375031",
+"level": "senior",
+"location": "London, England, United Kingdom",
+"posted": "2026-12-30",
+"posted_ts": "2026-12-30T11:23Z",
+"regions": [
+"UK"
+],
+"score": 74,
+"tier": 3,
+"title": "Senior Product Manager, Payments",
+"url": "https://www.linkedin.com/jobs/view/4507375031/",
+"visa": ""
+},
+"4507377243": {
+"company": "Storio group",
+"dup": false,
+"first_seen_at": "2026-12-30T15:23Z",
+"id": "4507377243",
+"level": "senior",
+"location": "London, England, United Kingdom",
+"posted": "2026-12-30",
+"posted_ts": "2026-12-30T12:23Z",
+"regions": [
+"UK"
+],
+"score": 70,
+"tier": 3,
+"title": "Senior Product Manager (Product Catalogue)",
+"url": "https://www.linkedin.com/jobs/view/4507377243/",
+"visa": ""
 }
 },
-"last_block_ping": "2026-12-30T07:16Z",
-"last_rollup": "2026-12-30T07:16Z",
+"last_block_ping": "2026-12-30T15:23Z",
+"last_rollup": "2026-12-30T15:23Z",
 "last_scan": "2026-11-17T22:05Z",
-"updated": "2026-12-30T07:16Z"
+"updated": "2026-12-30T15:23Z"
 }
