@@ -1,6 +1,6 @@
 # SPM Job Radar
 
-_Updated 2026-12-30 07:59 UTC · 412 open matches · 5 new in the last 24h · 88/98 sources healthy_
+_Updated 2026-12-30 16:14 UTC · 414 open matches · 6 new in the last 24h · 88/98 sources healthy_
 
 Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa/relocation signal (±10) + freshness (10) + required experience (±) + domain fit with your background (up to 12). ⭐ = Tier-1 big tech. Full data: [`data/jobs.json`](data/jobs.json). How to use it: [PLAYBOOK.md](PLAYBOOK.md).
 
@@ -8,17 +8,19 @@ Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa
 
 | Score | Company | Role | Location | Visa | Posted |
 |---:|---|---|---|---|---|
+| 94 | Ebury | [Senior Product Manager ( Anti Money Laundering/Transaction Monitoring)](https://job-boards.eu.greenhouse.io/ebury/jobs/5090617101) | London |  | 2026-12-30 |
 | 89 | ⭐ Amazon | [Senior Product Manager, Amazon Now](https://www.amazon.jobs/en/jobs/10639043/senior-product-manager-amazon-now) | Bengaluru, Karnataka, IND |  | 2026-12-30 |
 | 89 | Ebury | [Senior Product Manager - API](https://job-boards.eu.greenhouse.io/ebury/jobs/5090161101) | Sydney |  | 2026-12-29 |
 | 78 | Ebury | [Product Manager - Money Flows](https://job-boards.eu.greenhouse.io/ebury/jobs/5090043101) | Madrid |  | 2026-12-29 |
 | 70 | Razorpay | [Product Manager II - Rize  ](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767351005) | Bengaluru |  | 2026-12-29 |
 | 68 | ⭐ Google | [Group Product Manager, Commerce, Shopping Core Quality Lead](https://www.google.com/about/careers/applications/jobs/results/78698564061930182-group-product-manager-commerce-shopping-core-quality-lead) | Mountain View, CA, USA; New York, NY, USA; Zürich, Switzerla |  | 2026-12-29 |
 
-## UK — 82 open
+## UK — 83 open
 
 | Score | Company | Role | Location | Visa | Posted |
 |---:|---|---|---|---|---|
 | 95 | ⭐ Elastic | [Senior Product Manager - Self service cloud](https://jobs.elastic.co/jobs?gh_jid=8041210&gh_jid=8041210) | United Kingdom |  | 2026-07-01 |
+| 94 | Ebury | [Senior Product Manager ( Anti Money Laundering/Transaction Monitoring)](https://job-boards.eu.greenhouse.io/ebury/jobs/5090617101) | London |  | 2026-12-30 |
 | 91 | ⭐ Amazon | [Sr Product Manager, Technical, AWS Forward Deployed Engineering (FDE)](https://www.amazon.jobs/en/jobs/10576494/sr-product-manager-technical-aws-forward-deployed-engineering-fde) | London, England, GBR |  | 2026-10-12 |
 | 91 | ⭐ Amazon | [Sr Product Manager, Technical, AWS Forward Deployed Engineering (FDE)](https://www.amazon.jobs/en/jobs/10606798/sr-product-manager-technical-aws-forward-deployed-engineering-fde) | Sydney, New South Wales, AUS |  | 2026-11-19 |
 | 91 | ⭐ Amazon | [Sr Product Manager, Technical, AWS Forward Deployed Engineering](https://www.amazon.jobs/en/jobs/10619744/sr-product-manager-technical-aws-forward-deployed-engineering) | London, England, GBR |  | 2026-12-03 |
@@ -77,9 +79,8 @@ Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa
 | 70 | ⭐ Stripe | [Senior Staff Product Manager, Risk](https://stripe.com/jobs/search?gh_jid=8273741) | London |  | 2026-10-12 |
 | 69 | Wise | [Principal Product Manager - Agentic Support Automation](https://jobs.smartrecruiters.com/Wise/744000165235651) | London, , United Kingdom |  | 2026-12-04 |
 | 68 | Moneybox | [Product Manager ](https://jobs.ashbyhq.com/moneybox/248b29f4-2b81-4655-9914-4364bc914234) | London; Remote |  | 2026-10-15 |
-| 67 | Deliveroo | [Staff Product Manager, Generative AI Platform](https://job-boards.greenhouse.io/deliveroo/jobs/8206345) | London, United Kingdom |  | 2026-10-20 |
 
-_…and 22 more in data/jobs.json_
+_…and 23 more in data/jobs.json_
 
 ## Europe — 111 open
 
@@ -208,7 +209,7 @@ _…and 51 more in data/jobs.json_
 | 48 | Airwallex | [Staff/Senior Product Manager (0-1 Billing)](https://jobs.ashbyhq.com/airwallex/2a471f31-9cc8-4ab5-9f6c-921fc1f137d6) | SG - Singapore; Singapore |  | 2026-01-28 |
 | 42 | Visa | [Director, Product Manager AI and Innovation, Asia Pacific](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/SG---Singapore/Director--Innovation--Asia-Pacific_REF087222W-1) | SG - Singapore |  | 2026-11-27 |
 
-## India — 121 open
+## India — 122 open
 
 | Score | Company | Role | Location | Visa | Posted |
 |---:|---|---|---|---|---|
@@ -273,7 +274,7 @@ _…and 51 more in data/jobs.json_
 | 77 | Mastercard | [Senior Specialist Product Manager](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Senior-Specialist-Product-Manager_R-290092) | Pune, India |  | 2026-10-08 |
 | 77 | Toast | [Senior Product Manager, New Ventures](https://careers.toasttab.com/jobs?gh_jid=8428702) | Bengaluru |  | 2026-12-11 |
 
-_…and 61 more in data/jobs.json_
+_…and 62 more in data/jobs.json_
 
 <details><summary>Source health</summary>
 
@@ -282,39 +283,39 @@ _…and 61 more in data/jobs.json_
 | 1Password | ok | 64 | 2 |
 | Adobe | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Adyen | ok | 190 | 4 |
-| Affirm | ok | 199 | 6 |
+| Affirm | ok | 197 | 6 |
 | Agoda | ok | 286 | 9 |
 | Airbnb | ok | 197 | 0 |
-| Airwallex | ok | 520 | 6 |
-| Amazon | ok | 184 | 94 |
+| Airwallex | ok | 518 | 6 |
+| Amazon | ok | 184 | 93 |
 | Anthropic | ok | 735 | 0 |
 | Apple | ok |  |  |
-| Asana | ok | 117 | 7 |
+| Asana | ok | 114 | 7 |
 | Atlassian | ok | 0 | 0 |
-| Bitpanda | ok | 18 | 3 |
+| Bitpanda | ok | 19 | 3 |
 | Booking.com | ⚠️ URLError: <urlopen error [Errno -2] Name or service not known> (LinkedIn fallback queued) |  |  |
 | Brex | ok | 283 | 0 |
 | Canva | ok | 29 | 0 |
-| Celonis | ok | 247 | 1 |
-| Cloudflare | ok | 534 | 2 |
+| Celonis | ok | 242 | 1 |
+| Cloudflare | ok | 535 | 2 |
 | Cohere | ok | 140 | 2 |
 | Cresta | ok | 57 | 0 |
 | Datadog | ok | 373 | 2 |
 | Decagon | ok | 86 | 0 |
 | Deliveroo | ok | 179 | 11 |
-| Delivery Hero | ok | 590 | 11 |
+| Delivery Hero | ok | 595 | 11 |
 | Deputy | ok | 1 | 0 |
 | Doctolib | ⚠️ HTTPError: HTTP Error 404: Not Found |  |  |
-| Ebury | ok | 185 | 6 |
+| Ebury | ok | 190 | 6 |
 | Elastic | ok | 296 | 19 |
 | ElevenLabs | ok | 67 | 0 |
-| Expedia Group | ok | 48 | 8 |
+| Expedia Group | ok | 46 | 8 |
 | Fivetran | ok | 170 | 0 |
 | Genesys | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Geotab | ok | 64 | 8 |
 | GetYourGuide | ⚠️ HTTPError: HTTP Error 404: Not Found |  |  |
 | GitLab | ok | 244 | 4 |
-| GoCardless | ok | 26 | 0 |
+| GoCardless | ok | 25 | 0 |
 | Google | ok | 51 | 19 |
 | Grab | ok | 395 | 9 |
 | Grafana Labs | ok | 92 | 6 |
@@ -329,51 +330,51 @@ _…and 61 more in data/jobs.json_
 | Meesho | ok | 61 | 5 |
 | Mentimeter | ok | 17 | 1 |
 | Meta | ok |  |  |
-| Microsoft | ok | 73 | 7 |
+| Microsoft | ok | 73 | 8 |
 | Moneybox | ok | 10 | 1 |
-| MongoDB | ok | 431 | 8 |
+| MongoDB | ok | 430 | 8 |
 | Monzo | ok | 60 | 1 |
 | N26 | ok | 16 | 0 |
 | Netflix | ok | 165 | 1 |
 | New Relic | ok | 34 | 0 |
 | Nium | ok | 40 | 4 |
-| Okta | ok | 309 | 3 |
+| Okta | ok | 307 | 3 |
 | OpenAI | ok | 875 | 0 |
-| Oyster | ok | 16 | 1 |
-| Paddle | ok | 12 | 1 |
+| Oyster | ok | 15 | 1 |
+| Paddle | ok | 13 | 1 |
 | Parloa | ok | 25 | 1 |
 | PayPal | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Payoneer | ok | 104 | 0 |
-| Pennylane | ok | 199 | 3 |
-| Qonto | ok | 49 | 3 |
-| Razorpay | ok | 24 | 9 |
+| Pennylane | ok | 198 | 3 |
+| Qonto | ok | 52 | 3 |
+| Razorpay | ok | 18 | 5 |
 | Revolut | ok |  |  |
-| Rubrik | ok | 233 | 1 |
-| Salesforce | ok | 286 | 2 |
+| Rubrik | ok | 234 | 1 |
+| Salesforce | ok | 288 | 2 |
 | Scale AI | ok | 151 | 4 |
 | ServiceNow | ok | 1 | 0 |
 | Shopee | ok |  |  |
-| Sierra | ok | 195 | 6 |
-| Snyk | ok | 38 | 1 |
+| Sierra | ok | 196 | 6 |
+| Snyk | ok | 31 | 1 |
 | Spotify | ok | 0 | 0 |
 | Stripe | ok | 720 | 17 |
-| SumUp | ok | 310 | 2 |
+| SumUp | ok | 309 | 2 |
 | Synthesia | ok | 14 | 0 |
-| Tide | ok | 80 | 6 |
-| Toast | ok | 298 | 6 |
+| Tide | ok | 76 | 6 |
+| Toast | ok | 294 | 6 |
 | Trustpilot | ok | 37 | 0 |
 | Twilio | ok | 111 | 0 |
 | Uber | ok |  |  |
 | Visa | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Wealthsimple | ok | 27 | 1 |
-| Wise | ok | 245 | 7 |
-| Wolt | ok | 194 | 2 |
+| Wise | ok | 243 | 6 |
+| Wolt | ok | 193 | 2 |
 | Xendit | ok | 17 | 4 |
 | Zalando | ok |  |  |
 | Zego | ok | 10 | 2 |
 | Zendesk | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
-| Zip | ok | 109 | 3 |
-| Zscaler | ok | 315 | 2 |
+| Zip | ok | 110 | 3 |
+| Zscaler | ok | 312 | 2 |
 | eBay | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | loveholidays | ok | 14 | 3 |
 | n8n | ok | 80 | 5 |
