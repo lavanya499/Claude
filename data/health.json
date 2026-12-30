@@ -13,7 +13,7 @@
  "Adyen": {
   "matched": 4,
   "ok": true,
-  "total": 191,
+  "total": 190,
   "via": "greenhouse"
  },
  "Affirm": {
@@ -25,7 +25,7 @@
  "Agoda": {
   "matched": 9,
   "ok": true,
-  "total": 292,
+  "total": 286,
   "via": "greenhouse"
  },
  "Airbnb": {
@@ -41,15 +41,15 @@
   "via": "ashby"
  },
  "Amazon": {
-  "matched": 93,
+  "matched": 94,
   "ok": true,
-  "total": 183,
+  "total": 184,
   "via": "amazon"
  },
  "Anthropic": {
   "matched": 0,
   "ok": true,
-  "total": 736,
+  "total": 735,
   "via": "greenhouse"
  },
  "Apple": {
@@ -120,7 +120,7 @@
  "Datadog": {
   "matched": 2,
   "ok": true,
-  "total": 374,
+  "total": 373,
   "via": "greenhouse"
  },
  "Decagon": {
@@ -138,7 +138,7 @@
  "Delivery Hero": {
   "matched": 11,
   "ok": true,
-  "total": 595,
+  "total": 590,
   "via": "smartrecruiters"
  },
  "Deputy": {
@@ -253,7 +253,7 @@
  "LinkedIn": {
   "matched": 0,
   "ok": true,
-  "total": 170,
+  "total": 171,
   "via": "smartrecruiters"
  },
  "LinkedIn (all companies)": {
@@ -276,7 +276,7 @@
  "Meesho": {
   "matched": 5,
   "ok": true,
-  "total": 62,
+  "total": 61,
   "via": "lever"
  },
  "Mentimeter": {
@@ -321,8 +321,9 @@
   "via": "greenhouse"
  },
  "Netflix": {
-  "error": "HTTPError: HTTP Error 429: TOO MANY REQUESTS",
-  "ok": false,
+  "matched": 1,
+  "ok": true,
+  "total": 165,
   "via": "eightfold"
  },
  "New Relic": {
@@ -393,7 +394,7 @@
  "Razorpay": {
   "matched": 9,
   "ok": true,
-  "total": 25,
+  "total": 24,
   "via": "greenhouse"
  },
  "Revolut": {
@@ -404,7 +405,7 @@
  "Rubrik": {
   "matched": 1,
   "ok": true,
-  "total": 234,
+  "total": 233,
   "via": "greenhouse"
  },
  "Salesforce": {
@@ -475,7 +476,7 @@
  "Toast": {
   "matched": 6,
   "ok": true,
-  "total": 297,
+  "total": 298,
   "via": "greenhouse"
  },
  "Trustpilot": {
@@ -509,13 +510,13 @@
  "Wise": {
   "matched": 7,
   "ok": true,
-  "total": 246,
+  "total": 245,
   "via": "smartrecruiters"
  },
  "Wolt": {
   "matched": 2,
   "ok": true,
-  "total": 195,
+  "total": 194,
   "via": "greenhouse"
  },
  "Xendit": {
@@ -549,7 +550,7 @@
  "Zscaler": {
   "matched": 2,
   "ok": true,
-  "total": 310,
+  "total": 315,
   "via": "greenhouse"
  },
  "eBay": {
