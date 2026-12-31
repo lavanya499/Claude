@@ -1,6 +1,6 @@
 # Live LinkedIn roles (last 48 hours, newest first)
 
-Updated 31 Dec 22:24 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
+Updated 01 Jan 03:56 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
 
 ## Target companies (2)
 
@@ -9,7 +9,7 @@ Updated 31 Dec 22:24 IST. Scanned every 15 minutes across 21 countries. A leadin
 | 29 Dec 19:46 | Shopee | [AI Transformation Product Manager, People Systems](https://www.linkedin.com/jobs/view/4506133966/) | Singapore, Singapore | unlevelled | 64 |
 | 29 Dec 19:46 | Shopee | [Business Product Manager, Infrastructure](https://www.linkedin.com/jobs/view/4506156057/) | Singapore, Singapore | unlevelled | 64 |
 
-## Everyone else, every level except junior (48)
+## Everyone else, every level except junior (40)
 
 | Posted (IST) | Company | Role | Where | Level | Score |
 |---|---|---|---|---|---|
@@ -40,24 +40,16 @@ Updated 31 Dec 22:24 IST. Scanned every 15 minutes across 21 countries. A leadin
 | 30 Dec 04:53 | Netcompany | [Senior Product Manager](https://www.linkedin.com/jobs/view/4505312803/) | London, England, United Kingdom | senior | 70 |
 | 30 Dec 04:53 | Netcompany | [Senior Product Manager](https://www.linkedin.com/jobs/view/4505329082/) | Birmingham, England, United Kingdom | senior | 70 |
 | 30 Dec 04:53 | Thomson Reuters | [Senior Product Manager, CRM & GTM Systems](https://www.linkedin.com/jobs/view/4506247897/) | London, England, United Kingdom | senior | 74 |
-| 29 Dec 23:56 | Philips | [Senior Product Manager, CT](https://www.linkedin.com/jobs/view/4506243370/) | Best, North Brabant, Netherlands | senior | 70 |
 | 29 Dec 23:46 | Thoughtworks | [Senior Product Manager](https://www.linkedin.com/jobs/view/4499421192/) | Singapore, Singapore | senior | 67 |
 | 29 Dec 22:53 | Aptitude Software | [Aptitude Software - Senior Product Manager](https://www.linkedin.com/jobs/view/4489940543/) | London Area, United Kingdom | senior | 70 |
 | 29 Dec 21:46 | GovTech Singapore | [Lead / Senior Product Manager, AI Programme](https://www.linkedin.com/jobs/view/4437373973/) | Singapore, Singapore | senior | 67 |
-| 29 Dec 21:37 | Center Parcs | [Product Manager (m/f/x)](https://www.linkedin.com/jobs/view/4506236123/) | Capelle aan den IJssel, South Holland, Netherlands | unlevelled | 54 |
 | 29 Dec 19:46 | Klook | [Senior Business Data Product Manager](https://www.linkedin.com/jobs/view/4380928609/) | Singapore, Singapore | senior | 67 |
 | 29 Dec 19:46 | GovTech Singapore | [Product Manager (Cybersecurity)](https://www.linkedin.com/jobs/view/4490246893/) | Singapore, Singapore | unlevelled | 51 |
 | 29 Dec 18:46 | OKX | [Senior Product Manager, Asset (Fund Movement, Deposit & Withdrawal)](https://www.linkedin.com/jobs/view/4474264169/) | Singapore, Singapore | senior | 67 |
-| 29 Dec 18:37 | Jobster | [Product Manager in Gouda - Mokveld](https://www.linkedin.com/jobs/view/4506211075/) | Waddinxveen, South Holland, Netherlands | unlevelled | 54 |
 | 29 Dec 17:46 | IDEMIA Public Security | [Senior Product Manager](https://www.linkedin.com/jobs/view/4483526380/) | Kuala Lumpur, Federal Territory of Kuala Lumpur, M | senior | 70 |
 | 29 Dec 17:46 | Morgan McKinley | [Product Manager](https://www.linkedin.com/jobs/view/4505886153/) | Singapore, Singapore | unlevelled | 51 |
-| 29 Dec 17:37 | Storio group | [Senior Product Manager (Product Catalogue)](https://www.linkedin.com/jobs/view/4507043062/) | Amsterdam, North Holland, Netherlands | senior | 70 |
 | 29 Dec 16:46 | GreenSketch | [Growth Product Manager](https://www.linkedin.com/jobs/view/4505074735/) | Singapore, Singapore | unlevelled | 51 |
 | 29 Dec 16:46 | PolicyStreet | [Product Manager](https://www.linkedin.com/jobs/view/4507035192/) | Kuala Lumpur, Federal Territory of Kuala Lumpur, M | unlevelled | 54 |
-| 29 Dec 16:37 | Supermicro | [Product Manager - Key Components](https://www.linkedin.com/jobs/view/4447594639/) | ’s-Hertogenbosch, North Brabant, Netherlands | unlevelled | 54 |
-| 29 Dec 16:37 | Rijkswaterstaat | [Product owner Omgevingswet](https://www.linkedin.com/jobs/view/4501546333/) | Rijswijk, South Holland, Netherlands | unlevelled | 54 |
-| 29 Dec 16:37 | Monuta | [Product Owner IT Verzekeren](https://www.linkedin.com/jobs/view/4507020510/) | Amersfoort, Utrecht, Netherlands | unlevelled | 54 |
 | 29 Dec 15:46 | SMBC Group | [Director/VP, Product Manager (Liquidity Management & Account Services) Asia Pacific Region](https://www.linkedin.com/jobs/view/4505878231/) | Singapore, Singapore | stretch | 49 |
-| 29 Dec 15:37 | Bakker | [Product Owner HR Applicaties (Workday)](https://www.linkedin.com/jobs/view/4496912662/) | Ridderkerk, South Holland, Netherlands | unlevelled | 54 |
 | 29 Dec 14:46 | Gateway Search | [Senior Product Manager - monetization, dating app](https://www.linkedin.com/jobs/view/4502119294/) | Singapore, Singapore | senior | 67 |
 | 29 Dec 14:46 | DHL Express | [Senior Product Manager, Customs Automation](https://www.linkedin.com/jobs/view/4507018396/) | Singapore, Singapore | senior | 71 |
