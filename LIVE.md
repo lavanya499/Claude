@@ -1,6 +1,6 @@
 # Live LinkedIn roles (last 48 hours, newest first)
 
-Updated 31 Dec 03:01 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
+Updated 31 Dec 07:25 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
 
 ## Target companies (2)
 
@@ -9,14 +9,23 @@ Updated 31 Dec 03:01 IST. Scanned every 15 minutes across 21 countries. A leadin
 | 29 Dec 19:46 | Shopee | [AI Transformation Product Manager, People Systems](https://www.linkedin.com/jobs/view/4506133966/) | Singapore, Singapore | unlevelled | 64 |
 | 29 Dec 19:46 | Shopee | [Business Product Manager, Infrastructure](https://www.linkedin.com/jobs/view/4506156057/) | Singapore, Singapore | unlevelled | 64 |
 
-## Everyone else, every level except junior (38)
+## Everyone else, every level except junior (47)
 
 | Posted (IST) | Company | Role | Where | Level | Score |
 |---|---|---|---|---|---|
+| 31 Dec 04:25 | CreatorIQ | [Product Manager, Messaging](https://www.linkedin.com/jobs/view/4507516796/) | Toronto, Ontario, Canada | unlevelled | 55 |
+| 31 Dec 01:25 | Canadian Bank Note Company, Limited | [Product Manager, Platforms](https://www.linkedin.com/jobs/view/4505385962/) | Ottawa, Ontario, Canada | unlevelled | 51 |
+| 31 Dec 01:25 | OpenText | [Principal Product Manager (OpenText Business Network - Healthcare Solutions)](https://www.linkedin.com/jobs/view/4486776114/) | Richmond Hill, Ontario, Canada | reach | 51 |
+| 31 Dec 00:25 | Electronic Arts (EA) | [Principal Product Manager, AI Platform](https://www.linkedin.com/jobs/view/4435917881/) | Vancouver, British Columbia, Canada | reach | 51 |
+| 31 Dec 00:25 | OpenTable | [Senior Product Manager - Restaurant Product and AI Innovations](https://www.linkedin.com/jobs/view/4500204979/) | Toronto, Ontario, Canada | senior | 67 |
+| 30 Dec 23:25 | Nasdaq | [Product Lead- Collateral](https://www.linkedin.com/jobs/view/4499367111/) | Toronto, Ontario, Canada | senior | 67 |
 | 30 Dec 20:11 | Sotheby's | [Senior Product Manager](https://www.linkedin.com/jobs/view/4491716144/) | London Area, United Kingdom | senior | 70 |
 | 30 Dec 19:58 | tonies® | [Senior Product Manager – Devices](https://www.linkedin.com/jobs/view/4500013585/) | London, England, United Kingdom | senior | 70 |
+| 30 Dec 19:25 | Sonova Group | [Product Manager, Mobile Apps](https://www.linkedin.com/jobs/view/4490905618/) | Kitchener, Ontario, Canada | unlevelled | 51 |
 | 30 Dec 17:53 | Storio group | [Senior Product Manager (Product Catalogue)](https://www.linkedin.com/jobs/view/4507377243/) | London, England, United Kingdom | senior | 70 |
 | 30 Dec 16:53 | InvestEngine | [Senior Product Manager, Payments](https://www.linkedin.com/jobs/view/4507375031/) | London, England, United Kingdom | senior | 74 |
+| 30 Dec 16:25 | Walmart Canada | [Senior Product Manager - Health & Wellness](https://www.linkedin.com/jobs/view/4491765931/) | Mississauga, Ontario, Canada | senior | 67 |
+| 30 Dec 16:25 | Everbridge | [Senior Product Manager](https://www.linkedin.com/jobs/view/4490434261/) | Greater Montreal Metropolitan Area | senior | 67 |
 | 30 Dec 15:53 | Jobgether | [Senior Product Manager](https://www.linkedin.com/jobs/view/4506501883/) | United Kingdom | senior | 70 |
 | 30 Dec 11:46 | Mentaris.Asia | [Product Manager](https://www.linkedin.com/jobs/view/4506297258/) | Federal Territory of Kuala Lumpur, Malaysia | unlevelled | 54 |
 | 30 Dec 10:46 | Fiserv | [Sr Product Manager - Payments](https://www.linkedin.com/jobs/view/4435421936/) | Singapore, Singapore | senior | 71 |
