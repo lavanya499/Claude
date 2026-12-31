@@ -1,6 +1,6 @@
 # Live LinkedIn roles (last 48 hours, newest first)
 
-Updated 31 Dec 14:21 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
+Updated 31 Dec 22:24 IST. Scanned every 15 minutes across 21 countries. A leading `~` means LinkedIn only gave a day, so the time shown is when we first saw it.
 
 ## Target companies (2)
 
@@ -9,10 +9,14 @@ Updated 31 Dec 14:21 IST. Scanned every 15 minutes across 21 countries. A leadin
 | 29 Dec 19:46 | Shopee | [AI Transformation Product Manager, People Systems](https://www.linkedin.com/jobs/view/4506133966/) | Singapore, Singapore | unlevelled | 64 |
 | 29 Dec 19:46 | Shopee | [Business Product Manager, Infrastructure](https://www.linkedin.com/jobs/view/4506156057/) | Singapore, Singapore | unlevelled | 64 |
 
-## Everyone else, every level except junior (44)
+## Everyone else, every level except junior (48)
 
 | Posted (IST) | Company | Role | Where | Level | Score |
 |---|---|---|---|---|---|
+| 31 Dec 21:24 | McKesson | [Product Manager, Gx Programs](https://www.linkedin.com/jobs/view/4500695915/) | Mississauga, Ontario, Canada | unlevelled | 51 |
+| 31 Dec 20:24 | Veeva Systems | [Product Manager - Vault Medical Connections](https://www.linkedin.com/jobs/view/4474694353/) | Toronto, Ontario, Canada | unlevelled | 51 |
+| 31 Dec 20:24 | Veeva Systems | [Senior Technical Product Manager (AI) - Vault Medical](https://www.linkedin.com/jobs/view/4474698260/) | Toronto, Ontario, Canada | senior | 67 |
+| 31 Dec 18:24 | Litera | [Senior Product Manager](https://www.linkedin.com/jobs/view/4482239788/) | Greater Toronto Area, Canada | senior | 67 |
 | 31 Dec 04:25 | CreatorIQ | [Product Manager, Messaging](https://www.linkedin.com/jobs/view/4507516796/) | Toronto, Ontario, Canada | unlevelled | 55 |
 | 31 Dec 01:25 | OpenText | [Principal Product Manager (OpenText Business Network - Healthcare Solutions)](https://www.linkedin.com/jobs/view/4486776114/) | Richmond Hill, Ontario, Canada | reach | 51 |
 | 31 Dec 01:25 | Canadian Bank Note Company, Limited | [Product Manager, Platforms](https://www.linkedin.com/jobs/view/4505385962/) | Ottawa, Ontario, Canada | unlevelled | 51 |

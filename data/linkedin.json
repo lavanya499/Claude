@@ -1,13 +1,13 @@
 {
-"blocked_until": "2026-12-31T09:31Z",
+"blocked_until": "2026-12-31T17:34Z",
 "health": {
-"calls": 1,
-"cards": 0,
+"calls": 2,
+"cards": 10,
 "errors": 1,
 "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-"new": 0,
+"new": 5,
 "rate_limited": true,
-"requests": 1,
+"requests": 2,
 "window_min": 1440
 },
 "jobs": {
@@ -769,6 +769,24 @@
 "url": "https://www.linkedin.com/jobs/view/4454976390/",
 "visa": ""
 },
+"4455915305": {
+"company": "Amazon",
+"dup": true,
+"first_seen_at": "2026-12-31T16:54Z",
+"id": "4455915305",
+"level": "senior",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-31",
+"posted_ts": "2026-12-31T12:54Z",
+"regions": [
+"Canada"
+],
+"score": 87,
+"tier": 1,
+"title": "Senior Product Manager, Serverless Compute",
+"url": "https://www.linkedin.com/jobs/view/4455915305/",
+"visa": ""
+},
 "4455936334": {
 "company": "Comarch",
 "dup": false,
@@ -1345,6 +1363,42 @@
 "url": "https://www.linkedin.com/jobs/view/4474578118/",
 "visa": ""
 },
+"4474694353": {
+"company": "Veeva Systems",
+"dup": false,
+"first_seen_at": "2026-12-31T16:54Z",
+"id": "4474694353",
+"level": "unlevelled",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-31",
+"posted_ts": "2026-12-31T14:54Z",
+"regions": [
+"Canada"
+],
+"score": 51,
+"tier": 3,
+"title": "Product Manager - Vault Medical Connections",
+"url": "https://www.linkedin.com/jobs/view/4474694353/",
+"visa": ""
+},
+"4474698260": {
+"company": "Veeva Systems",
+"dup": false,
+"first_seen_at": "2026-12-31T16:54Z",
+"id": "4474698260",
+"level": "senior",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-31",
+"posted_ts": "2026-12-31T14:54Z",
+"regions": [
+"Canada"
+],
+"score": 67,
+"tier": 3,
+"title": "Senior Technical Product Manager (AI) - Vault Medical",
+"url": "https://www.linkedin.com/jobs/view/4474698260/",
+"visa": ""
+},
 "4474729609": {
 "company": "Rightangled",
 "dup": false,
@@ -1811,6 +1865,24 @@
 "tier": 3,
 "title": "Product Manager - Data Science",
 "url": "https://www.linkedin.com/jobs/view/4482160974/",
+"visa": ""
+},
+"4482239788": {
+"company": "Litera",
+"dup": false,
+"first_seen_at": "2026-12-31T16:54Z",
+"id": "4482239788",
+"level": "senior",
+"location": "Greater Toronto Area, Canada",
+"posted": "2026-12-31",
+"posted_ts": "2026-12-31T12:54Z",
+"regions": [
+"Canada"
+],
+"score": 67,
+"tier": 3,
+"title": "Senior Product Manager",
+"url": "https://www.linkedin.com/jobs/view/4482239788/",
 "visa": ""
 },
 "4482434391": {
@@ -4066,6 +4138,24 @@
 "url": "https://www.linkedin.com/jobs/view/4500496034/",
 "visa": ""
 },
+"4500695915": {
+"company": "McKesson",
+"dup": false,
+"first_seen_at": "2026-12-31T16:54Z",
+"id": "4500695915",
+"level": "unlevelled",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-31",
+"posted_ts": "2026-12-31T15:54Z",
+"regions": [
+"Canada"
+],
+"score": 51,
+"tier": 3,
+"title": "Product Manager, Gx Programs",
+"url": "https://www.linkedin.com/jobs/view/4500695915/",
+"visa": ""
+},
 "4501319023": {
 "company": "Target in India",
 "dup": false,
@@ -5904,8 +5994,8 @@
 "visa": ""
 }
 },
-"last_block_ping": "2026-12-31T08:51Z",
-"last_rollup": "2026-12-31T08:51Z",
+"last_block_ping": "2026-12-31T16:54Z",
+"last_rollup": "2026-12-31T16:54Z",
 "last_scan": "2026-11-17T22:05Z",
-"updated": "2026-12-31T08:51Z"
+"updated": "2026-12-31T16:54Z"
 }
