@@ -25,7 +25,7 @@
  "Agoda": {
   "matched": 9,
   "ok": true,
-  "total": 284,
+  "total": 285,
   "via": "greenhouse"
  },
  "Airbnb": {
@@ -41,9 +41,9 @@
   "via": "ashby"
  },
  "Amazon": {
-  "matched": 94,
+  "matched": 93,
   "ok": true,
-  "total": 184,
+  "total": 183,
   "via": "amazon"
  },
  "Anthropic": {
@@ -138,7 +138,7 @@
  "Delivery Hero": {
   "matched": 11,
   "ok": true,
-  "total": 590,
+  "total": 588,
   "via": "smartrecruiters"
  },
  "Deputy": {
@@ -161,13 +161,13 @@
  "Elastic": {
   "matched": 19,
   "ok": true,
-  "total": 294,
+  "total": 293,
   "via": "greenhouse"
  },
  "ElevenLabs": {
   "matched": 0,
   "ok": true,
-  "total": 64,
+  "total": 63,
   "via": "ashby"
  },
  "Expedia Group": {
@@ -291,9 +291,9 @@
   "via": "linkedin_company"
  },
  "Microsoft": {
-  "matched": 6,
+  "matched": 5,
   "ok": true,
-  "total": 72,
+  "total": 69,
   "via": "microsoft"
  },
  "Moneybox": {
@@ -305,7 +305,7 @@
  "MongoDB": {
   "matched": 8,
   "ok": true,
-  "total": 427,
+  "total": 426,
   "via": "greenhouse"
  },
  "Monzo": {
@@ -321,8 +321,9 @@
   "via": "greenhouse"
  },
  "Netflix": {
-  "error": "HTTPError: HTTP Error 429: TOO MANY REQUESTS",
-  "ok": false,
+  "matched": 1,
+  "ok": true,
+  "total": 164,
   "via": "eightfold"
  },
  "New Relic": {
@@ -457,7 +458,7 @@
  "SumUp": {
   "matched": 2,
   "ok": true,
-  "total": 308,
+  "total": 307,
   "via": "greenhouse"
  },
  "Synthesia": {
@@ -509,7 +510,7 @@
  "Wise": {
   "matched": 6,
   "ok": true,
-  "total": 240,
+  "total": 237,
   "via": "smartrecruiters"
  },
  "Wolt": {

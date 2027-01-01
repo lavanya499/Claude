@@ -1,6 +1,6 @@
 # SPM Job Radar
 
-_Updated 2027-01-01 00:46 UTC · 362 open matches · 1 new in the last 24h · 87/98 sources healthy_
+_Updated 2027-01-01 17:32 UTC · 362 open matches · 1 new in the last 24h · 88/98 sources healthy_
 
 Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa/relocation signal (±10) + freshness (10) + required experience (±) + domain fit with your background (up to 12). ⭐ = Tier-1 big tech. Full data: [`data/jobs.json`](data/jobs.json). How to use it: [PLAYBOOK.md](PLAYBOOK.md).
 
@@ -276,10 +276,10 @@ _…and 34 more in data/jobs.json_
 | Adobe | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Adyen | ok | 190 | 4 |
 | Affirm | ok | 194 | 5 |
-| Agoda | ok | 284 | 9 |
+| Agoda | ok | 285 | 9 |
 | Airbnb | ok | 197 | 0 |
 | Airwallex | ok | 516 | 6 |
-| Amazon | ok | 184 | 94 |
+| Amazon | ok | 183 | 93 |
 | Anthropic | ok | 736 | 0 |
 | Apple | ok |  |  |
 | Asana | ok | 116 | 7 |
@@ -295,12 +295,12 @@ _…and 34 more in data/jobs.json_
 | Datadog | ok | 373 | 2 |
 | Decagon | ok | 86 | 0 |
 | Deliveroo | ok | 180 | 11 |
-| Delivery Hero | ok | 590 | 11 |
+| Delivery Hero | ok | 588 | 11 |
 | Deputy | ok | 1 | 0 |
 | Doctolib | ⚠️ HTTPError: HTTP Error 404: Not Found |  |  |
 | Ebury | ok | 190 | 6 |
-| Elastic | ok | 294 | 19 |
-| ElevenLabs | ok | 64 | 0 |
+| Elastic | ok | 293 | 19 |
+| ElevenLabs | ok | 63 | 0 |
 | Expedia Group | ok | 42 | 7 |
 | Fivetran | ok | 169 | 0 |
 | Genesys | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
@@ -322,12 +322,12 @@ _…and 34 more in data/jobs.json_
 | Meesho | ok | 61 | 5 |
 | Mentimeter | ok | 17 | 1 |
 | Meta | ok |  |  |
-| Microsoft | ok | 72 | 6 |
+| Microsoft | ok | 69 | 5 |
 | Moneybox | ok | 10 | 1 |
-| MongoDB | ok | 427 | 8 |
+| MongoDB | ok | 426 | 8 |
 | Monzo | ok | 60 | 1 |
 | N26 | ok | 17 | 0 |
-| Netflix | ⚠️ HTTPError: HTTP Error 429: TOO MANY REQUESTS |  |  |
+| Netflix | ok | 164 | 1 |
 | New Relic | ok | 35 | 0 |
 | Nium | ok | 40 | 4 |
 | Okta | ok | 306 | 3 |
@@ -350,7 +350,7 @@ _…and 34 more in data/jobs.json_
 | Snyk | ok | 32 | 1 |
 | Spotify | ok | 0 | 0 |
 | Stripe | ok | 717 | 17 |
-| SumUp | ok | 308 | 2 |
+| SumUp | ok | 307 | 2 |
 | Synthesia | ok | 14 | 0 |
 | Tide | ok | 78 | 6 |
 | Toast | ok | 283 | 6 |
@@ -359,7 +359,7 @@ _…and 34 more in data/jobs.json_
 | Uber | ok |  |  |
 | Visa | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Wealthsimple | ok | 28 | 1 |
-| Wise | ok | 240 | 6 |
+| Wise | ok | 237 | 6 |
 | Wolt | ok | 192 | 2 |
 | Xendit | ok | 17 | 4 |
 | Zalando | ok |  |  |
