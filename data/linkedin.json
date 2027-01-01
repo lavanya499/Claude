@@ -1,13 +1,13 @@
 {
-"blocked_until": "2027-01-01T11:27Z",
+"blocked_until": "2027-01-01T19:19Z",
 "health": {
-"calls": 2,
-"cards": 10,
+"calls": 1,
+"cards": 0,
 "errors": 1,
 "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-"new": 7,
+"new": 0,
 "rate_limited": true,
-"requests": 2,
+"requests": 1,
 "window_min": 1440
 },
 "jobs": {
@@ -45,25 +45,6 @@
 "tier": 3,
 "title": "Senior Business Data Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4380928609/",
-"visa": ""
-},
-"4386653961": {
-"company": "Airwallex",
-"dup": true,
-"first_seen_at": "2026-12-25T15:53Z",
-"id": "4386653961",
-"level": "reach",
-"location": "Sydney, New South Wales, Australia",
-"posted": "2026-12-25",
-"posted_ts": "2026-12-25T12:53Z",
-"regions": [
-"UK",
-"Australia"
-],
-"score": 67,
-"tier": 2,
-"title": "Staff Product Manager, Yield",
-"url": "https://www.linkedin.com/jobs/view/4386653961/",
 "visa": ""
 },
 "4387105358": {
@@ -118,24 +99,6 @@
 "tier": 3,
 "title": "Product Manager, Digital & AI (Enterprise Business)",
 "url": "https://www.linkedin.com/jobs/view/4399867018/",
-"visa": ""
-},
-"4405308274": {
-"company": "OKX",
-"dup": false,
-"first_seen_at": "2026-12-25T15:53Z",
-"id": "4405308274",
-"level": "stretch",
-"location": "Singapore, Singapore",
-"posted": "2026-12-25",
-"posted_ts": "2026-12-25T13:53Z",
-"regions": [
-"Singapore"
-],
-"score": 45,
-"tier": 3,
-"title": "Product Manager / Director, Trading Products",
-"url": "https://www.linkedin.com/jobs/view/4405308274/",
 "visa": ""
 },
 "4410513110": {
@@ -262,24 +225,6 @@
 "tier": 3,
 "title": "Product Lead - Portfolio Midcore Games",
 "url": "https://www.linkedin.com/jobs/view/4430904698/",
-"visa": ""
-},
-"4434171164": {
-"company": "OKX",
-"dup": false,
-"first_seen_at": "2026-12-25T15:53Z",
-"id": "4434171164",
-"level": "reach",
-"location": "Singapore, Singapore",
-"posted": "2026-12-25",
-"posted_ts": "2026-12-25T13:53Z",
-"regions": [
-"Singapore"
-],
-"score": 51,
-"tier": 3,
-"title": "Principal / Senior Product Manager, Payment",
-"url": "https://www.linkedin.com/jobs/view/4434171164/",
 "visa": ""
 },
 "4434851630": {
@@ -606,24 +551,6 @@
 "url": "https://www.linkedin.com/jobs/view/4448749500/",
 "visa": ""
 },
-"4449378057": {
-"company": "Grab",
-"dup": true,
-"first_seen_at": "2026-12-25T15:53Z",
-"id": "4449378057",
-"level": "reach",
-"location": "Singapore, Singapore",
-"posted": "2026-12-24",
-"posted_ts": "2026-12-24T16:53Z",
-"regions": [
-"Singapore"
-],
-"score": 64,
-"tier": 2,
-"title": "Principal Product Manager, AI Enablement",
-"url": "https://www.linkedin.com/jobs/view/4449378057/",
-"visa": ""
-},
 "4450715810": {
 "company": "TeamViewer",
 "dup": false,
@@ -732,24 +659,6 @@
 "url": "https://www.linkedin.com/jobs/view/4454658110/",
 "visa": ""
 },
-"4454976390": {
-"company": "OKX",
-"dup": false,
-"first_seen_at": "2026-12-25T15:53Z",
-"id": "4454976390",
-"level": "senior",
-"location": "Singapore, Singapore",
-"posted": "2026-12-25",
-"posted_ts": "2026-12-25T13:53Z",
-"regions": [
-"Singapore"
-],
-"score": 67,
-"tier": 3,
-"title": "Senior Product Manager, AI Risk Strategy (Buy/Sell Crypto)",
-"url": "https://www.linkedin.com/jobs/view/4454976390/",
-"visa": ""
-},
 "4455915305": {
 "company": "Amazon",
 "dup": true,
@@ -802,24 +711,6 @@
 "tier": 3,
 "title": "(Sr.) Solution Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4457021390/",
-"visa": ""
-},
-"4463421830": {
-"company": "Makro PRO",
-"dup": false,
-"first_seen_at": "2026-12-25T15:53Z",
-"id": "4463421830",
-"level": "senior",
-"location": "Bangkok Metropolitan Area",
-"posted": "2026-12-25",
-"posted_ts": "2026-12-25T13:53Z",
-"regions": [
-"Thailand"
-],
-"score": 70,
-"tier": 3,
-"title": "Senior Product Owner - POS / Back Office / E-Payment",
-"url": "https://www.linkedin.com/jobs/view/4463421830/",
 "visa": ""
 },
 "4463428996": {
@@ -910,24 +801,6 @@
 "tier": 3,
 "title": "Lead Product Manager, Real Time, Personalization, and AI",
 "url": "https://www.linkedin.com/jobs/view/4464599893/",
-"visa": ""
-},
-"4464628584": {
-"company": "IMDA",
-"dup": false,
-"first_seen_at": "2026-12-25T15:53Z",
-"id": "4464628584",
-"level": "unlevelled",
-"location": "Singapore",
-"posted": "2026-12-25",
-"posted_ts": "2026-12-25T10:53Z",
-"regions": [
-"Singapore"
-],
-"score": 51,
-"tier": 3,
-"title": "Product Manager, Open Innovation Platform",
-"url": "https://www.linkedin.com/jobs/view/4464628584/",
 "visa": ""
 },
 "4469071842": {
@@ -1578,24 +1451,6 @@
 "url": "https://www.linkedin.com/jobs/view/4480646737/",
 "visa": ""
 },
-"4480753608": {
-"company": "Agoda",
-"dup": true,
-"first_seen_at": "2026-12-25T15:53Z",
-"id": "4480753608",
-"level": "senior",
-"location": "Bangkok, Bangkok City, Thailand",
-"posted": "2026-12-25",
-"posted_ts": "2026-12-25T15:24Z",
-"regions": [
-"Thailand"
-],
-"score": 83,
-"tier": 2,
-"title": "Senior Product Manager (Japanese Speaking, Tokyo or Bangkok based)",
-"url": "https://www.linkedin.com/jobs/view/4480753608/",
-"visa": ""
-},
 "4480769885": {
 "company": "JFrog",
 "dup": false,
@@ -1864,24 +1719,6 @@
 "tier": 3,
 "title": "Senior Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4482239788/",
-"visa": ""
-},
-"4482434391": {
-"company": "Singtel",
-"dup": false,
-"first_seen_at": "2026-12-25T15:53Z",
-"id": "4482434391",
-"level": "unlevelled",
-"location": "Singapore, Singapore",
-"posted": "2026-12-25",
-"posted_ts": "2026-12-25T09:53Z",
-"regions": [
-"Singapore"
-],
-"score": 51,
-"tier": 3,
-"title": "Product Manager (International Connectivity)",
-"url": "https://www.linkedin.com/jobs/view/4482434391/",
 "visa": ""
 },
 "4482705496": {
@@ -2316,25 +2153,6 @@
 "url": "https://www.linkedin.com/jobs/view/4489027390/",
 "visa": ""
 },
-"4489059821": {
-"company": "Insignia Financial",
-"dup": false,
-"first_seen_at": "2026-12-25T15:53Z",
-"id": "4489059821",
-"level": "senior",
-"location": "Sydney, New South Wales, Australia",
-"posted": "2026-12-25",
-"posted_ts": "2026-12-25T10:53Z",
-"regions": [
-"UK",
-"Australia"
-],
-"score": 74,
-"tier": 3,
-"title": "Senior Product Owner - Advice D365 CRM",
-"url": "https://www.linkedin.com/jobs/view/4489059821/",
-"visa": ""
-},
 "4489200668": {
 "company": "Sabre",
 "dup": false,
@@ -2551,24 +2369,6 @@
 "url": "https://www.linkedin.com/jobs/view/4489811887/",
 "visa": ""
 },
-"4489913210": {
-"company": "Supermicro",
-"dup": false,
-"first_seen_at": "2026-12-25T15:53Z",
-"id": "4489913210",
-"level": "unlevelled",
-"location": "Senai, Johore, Malaysia",
-"posted": "2026-12-25",
-"posted_ts": "2026-12-25T10:53Z",
-"regions": [
-"Malaysia"
-],
-"score": 54,
-"tier": 3,
-"title": "System Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4489913210/",
-"visa": ""
-},
 "4489924771": {
 "company": "LYNX Beleggen",
 "dup": false,
@@ -2585,24 +2385,6 @@
 "tier": 3,
 "title": "Senior Product Manager Financial Product & Account Administration (M/F/D)",
 "url": "https://www.linkedin.com/jobs/view/4489924771/",
-"visa": ""
-},
-"4489937332": {
-"company": "Klook",
-"dup": false,
-"first_seen_at": "2026-12-25T15:53Z",
-"id": "4489937332",
-"level": "senior",
-"location": "Singapore, Singapore",
-"posted": "2026-12-25",
-"posted_ts": "2026-12-25T13:53Z",
-"regions": [
-"Singapore"
-],
-"score": 67,
-"tier": 3,
-"title": "Senior Product Manager (Merchant-side AI)",
-"url": "https://www.linkedin.com/jobs/view/4489937332/",
 "visa": ""
 },
 "4489940543": {
@@ -3145,24 +2927,6 @@
 "url": "https://www.linkedin.com/jobs/view/4496406566/",
 "visa": ""
 },
-"4496705502": {
-"company": "AB Food & Beverages (Thailand) Ltd.",
-"dup": false,
-"first_seen_at": "2026-12-25T15:53Z",
-"id": "4496705502",
-"level": "reach",
-"location": "Bangkok, Bangkok City, Thailand",
-"posted": "2026-12-25",
-"posted_ts": "2026-12-25T06:53Z",
-"regions": [
-"Thailand"
-],
-"score": 54,
-"tier": 3,
-"title": "Group Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4496705502/",
-"visa": ""
-},
 "4496912662": {
 "company": "Bakker",
 "dup": false,
@@ -3181,78 +2945,6 @@
 "url": "https://www.linkedin.com/jobs/view/4496912662/",
 "visa": ""
 },
-"4496946282": {
-"company": "Citi",
-"dup": false,
-"first_seen_at": "2026-12-25T15:53Z",
-"id": "4496946282",
-"level": "unlevelled",
-"location": "Singapore, Singapore",
-"posted": "2026-12-24",
-"posted_ts": "2026-12-24T18:53Z",
-"regions": [
-"Singapore"
-],
-"score": 55,
-"tier": 3,
-"title": "Investor Services Foreign Exchange Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4496946282/",
-"visa": ""
-},
-"4497116102": {
-"company": "GovTech Singapore",
-"dup": false,
-"first_seen_at": "2026-12-25T15:53Z",
-"id": "4497116102",
-"level": "senior",
-"location": "Singapore",
-"posted": "2026-12-24",
-"regions": [
-"Singapore"
-],
-"score": 67,
-"tier": 3,
-"title": "Senior Product Manager, Smart Facilities Management, MOE",
-"url": "https://www.linkedin.com/jobs/view/4497116102/",
-"visa": ""
-},
-"4497135906": {
-"company": "Stryker",
-"dup": false,
-"first_seen_at": "2026-12-25T15:53Z",
-"id": "4497135906",
-"level": "unlevelled",
-"location": "Sydney, New South Wales, Australia",
-"posted": "2026-12-25",
-"posted_ts": "2026-12-25T09:53Z",
-"regions": [
-"UK",
-"Australia"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager - Peripheral Vascular",
-"url": "https://www.linkedin.com/jobs/view/4497135906/",
-"visa": ""
-},
-"4497180346": {
-"company": "Lenovo",
-"dup": false,
-"first_seen_at": "2026-12-25T15:53Z",
-"id": "4497180346",
-"level": "unlevelled",
-"location": "Petaling Jaya, Selangor, Malaysia",
-"posted": "2026-12-24",
-"posted_ts": "2026-12-24T17:53Z",
-"regions": [
-"Malaysia"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager, Asia Pacific, Commercial Accessories",
-"url": "https://www.linkedin.com/jobs/view/4497180346/",
-"visa": ""
-},
 "4497199744": {
 "company": "Adyen",
 "dup": true,
@@ -3269,25 +2961,6 @@
 "tier": 2,
 "title": "Principal Product Manager - Data Foundations",
 "url": "https://www.linkedin.com/jobs/view/4497199744/",
-"visa": ""
-},
-"4497372821": {
-"company": "Align Technology",
-"dup": false,
-"first_seen_at": "2026-12-25T15:53Z",
-"id": "4497372821",
-"level": "unlevelled",
-"location": "Sydney, New South Wales, Australia",
-"posted": "2026-12-25",
-"posted_ts": "2026-12-25T09:53Z",
-"regions": [
-"UK",
-"Australia"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager, Invisalign",
-"url": "https://www.linkedin.com/jobs/view/4497372821/",
 "visa": ""
 },
 "4497502848": {
@@ -3648,24 +3321,6 @@
 "tier": 3,
 "title": "Lead Product Manager - Vice President",
 "url": "https://www.linkedin.com/jobs/view/4498500096/",
-"visa": ""
-},
-"4498507092": {
-"company": "Melbourne Airport",
-"dup": false,
-"first_seen_at": "2026-12-25T15:53Z",
-"id": "4498507092",
-"level": "unlevelled",
-"location": "Melbourne, Victoria, Australia",
-"posted": "2026-12-25",
-"posted_ts": "2026-12-25T13:53Z",
-"regions": [
-"Australia"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager, Aviation Technology",
-"url": "https://www.linkedin.com/jobs/view/4498507092/",
 "visa": ""
 },
 "4498530197": {
@@ -4387,23 +4042,6 @@
 "url": "https://www.linkedin.com/jobs/view/4504784908/",
 "visa": ""
 },
-"4504994760": {
-"company": "Rosemallow Technologies Pvt Ltd",
-"dup": false,
-"first_seen_at": "2026-12-25T15:53Z",
-"id": "4504994760",
-"level": "unlevelled",
-"location": "Selangor, Malaysia",
-"posted": "2026-12-24",
-"regions": [
-"Malaysia"
-],
-"score": 54,
-"tier": 3,
-"title": "Product manager - LED",
-"url": "https://www.linkedin.com/jobs/view/4504994760/",
-"visa": ""
-},
 "4505074735": {
 "company": "GreenSketch",
 "dup": false,
@@ -4420,60 +4058,6 @@
 "tier": 3,
 "title": "Growth Product Manager",
 "url": "https://www.linkedin.com/jobs/view/4505074735/",
-"visa": ""
-},
-"4505203805": {
-"company": "TikTok",
-"dup": false,
-"first_seen_at": "2026-12-25T15:53Z",
-"id": "4505203805",
-"level": "unlevelled",
-"location": "Singapore, Singapore",
-"posted": "2026-12-24",
-"posted_ts": "2026-12-24T18:53Z",
-"regions": [
-"Singapore"
-],
-"score": 51,
-"tier": 3,
-"title": "Consumer Financing Product Manager - Global Payment",
-"url": "https://www.linkedin.com/jobs/view/4505203805/",
-"visa": ""
-},
-"4505229571": {
-"company": "Zuellig Pharma",
-"dup": false,
-"first_seen_at": "2026-12-25T15:53Z",
-"id": "4505229571",
-"level": "unlevelled",
-"location": "Bangkok City, Thailand",
-"posted": "2026-12-25",
-"posted_ts": "2026-12-25T05:53Z",
-"regions": [
-"Thailand"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Manager BI",
-"url": "https://www.linkedin.com/jobs/view/4505229571/",
-"visa": ""
-},
-"4505232413": {
-"company": "LH BANK",
-"dup": false,
-"first_seen_at": "2026-12-25T15:53Z",
-"id": "4505232413",
-"level": "unlevelled",
-"location": "Bangkok Metropolitan Area",
-"posted": "2026-12-25",
-"posted_ts": "2026-12-25T05:53Z",
-"regions": [
-"Thailand"
-],
-"score": 54,
-"tier": 3,
-"title": "Bancassurance Product Manager",
-"url": "https://www.linkedin.com/jobs/view/4505232413/",
 "visa": ""
 },
 "4505248389": {
@@ -5196,24 +4780,6 @@
 "url": "https://www.linkedin.com/jobs/view/4506297258/",
 "visa": ""
 },
-"4506333317": {
-"company": "LH BANK",
-"dup": false,
-"first_seen_at": "2026-12-25T15:53Z",
-"id": "4506333317",
-"level": "unlevelled",
-"location": "Bangkok, Bangkok City, Thailand",
-"posted": "2026-12-25",
-"posted_ts": "2026-12-25T03:53Z",
-"regions": [
-"Thailand"
-],
-"score": 54,
-"tier": 3,
-"title": "Product Owner - Secured or Unsecured Lending",
-"url": "https://www.linkedin.com/jobs/view/4506333317/",
-"visa": ""
-},
 "4506333720": {
 "company": "Archer",
 "dup": false,
@@ -5846,8 +5412,8 @@
 "visa": ""
 }
 },
-"last_block_ping": "2027-01-01T10:47Z",
+"last_block_ping": "2027-01-01T18:39Z",
 "last_rollup": "2027-01-01T10:47Z",
 "last_scan": "2026-11-17T22:05Z",
-"updated": "2027-01-01T10:47Z"
+"updated": "2027-01-01T18:39Z"
 }
