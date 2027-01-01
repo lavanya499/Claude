@@ -1,6 +1,6 @@
 # SPM Job Radar
 
-_Updated 2027-01-01 17:32 UTC · 362 open matches · 1 new in the last 24h · 88/98 sources healthy_
+_Updated 2027-01-01 23:48 UTC · 364 open matches · 3 new in the last 24h · 88/98 sources healthy_
 
 Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa/relocation signal (±10) + freshness (10) + required experience (±) + domain fit with your background (up to 12). ⭐ = Tier-1 big tech. Full data: [`data/jobs.json`](data/jobs.json). How to use it: [PLAYBOOK.md](PLAYBOOK.md).
 
@@ -8,6 +8,8 @@ Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa
 
 | Score | Company | Role | Location | Visa | Posted |
 |---:|---|---|---|---|---|
+| 99 | N26 | [Senior Product Manager - Screening & Alerts Platform](https://n26.com/en-eu/careers/positions/8523740?gh_jid=8523740) | Barcelona | ✅ sponsor/relocation | 2027-01-01 |
+| 99 | N26 | [Senior Product Manager - Screening & Alerts Platform](https://n26.com/en-eu/careers/positions/8500440?gh_jid=8500440) | Berlin | ✅ sponsor/relocation | 2027-01-01 |
 | 98 | ⭐ Amazon | [Senior Product Manager, Channel Strategy & Analytics, Amazon Marketplace](https://www.amazon.jobs/en/jobs/10636291/senior-product-manager-channel-strategy-analytics-amazon-marketplace) | Sydney, New South Wales, AUS |  | 2026-12-30 |
 
 ## UK — 78 open
@@ -77,10 +79,12 @@ Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa
 
 _…and 18 more in data/jobs.json_
 
-## Europe — 103 open
+## Europe — 105 open
 
 | Score | Company | Role | Location | Visa | Posted |
 |---:|---|---|---|---|---|
+| 99 | N26 | [Senior Product Manager - Screening & Alerts Platform](https://n26.com/en-eu/careers/positions/8523740?gh_jid=8523740) | Barcelona | ✅ sponsor/relocation | 2027-01-01 |
+| 99 | N26 | [Senior Product Manager - Screening & Alerts Platform](https://n26.com/en-eu/careers/positions/8500440?gh_jid=8500440) | Berlin | ✅ sponsor/relocation | 2027-01-01 |
 | 95 | ⭐ Elastic | [Senior Product Manager - Self service cloud](https://jobs.elastic.co/jobs?gh_jid=8028261&gh_jid=8028261) | Spain |  | 2026-07-01 |
 | 95 | ⭐ Elastic | [Senior Product Manager - Self service cloud](https://jobs.elastic.co/jobs?gh_jid=8041202&gh_jid=8041202) | Greece |  | 2026-07-01 |
 | 95 | ⭐ Elastic | [Senior Product Manager - Self service cloud](https://jobs.elastic.co/jobs?gh_jid=8041203&gh_jid=8041203) | Ireland |  | 2026-07-01 |
@@ -139,10 +143,8 @@ _…and 18 more in data/jobs.json_
 | 77 | Geotab | [Senior Product Manager, Vehicle Data (Regional Growth) – EMEA](https://job-boards.greenhouse.io/geotab/jobs/5369444008) | Berlin, Germany - Germany |  | 2026-10-21 |
 | 77 | Geotab | [Senior Product Manager, Vehicle Data (Regional Growth) – EMEA](https://job-boards.greenhouse.io/geotab/jobs/5369446008) | Madrid, Spain - Spain |  | 2026-10-21 |
 | 77 | Geotab | [Senior Product Manager, Vehicle Data (Regional Growth) – EMEA](https://job-boards.greenhouse.io/geotab/jobs/5459998008) | Krakow, Poland - Poland |  | 2026-10-21 |
-| 77 | n8n | [Senior Product Manager (Licensing & Billing)](https://jobs.ashbyhq.com/n8n/163162f1-9873-45b4-932e-aff27beea78a) | Germany; Bosnia; Romania; Norway; Estonia; Latvia; Slovenia; |  | 2026-10-22 |
-| 75 | ⭐ MongoDB | [Staff Product Manager](https://www.mongodb.com/careers/job/?gh_jid=8177034) | Dublin, Ireland |  | 2026-09-18 |
 
-_…and 43 more in data/jobs.json_
+_…and 45 more in data/jobs.json_
 
 ## Australia — 5 open
 
@@ -295,7 +297,7 @@ _…and 34 more in data/jobs.json_
 | Datadog | ok | 373 | 2 |
 | Decagon | ok | 86 | 0 |
 | Deliveroo | ok | 180 | 11 |
-| Delivery Hero | ok | 588 | 11 |
+| Delivery Hero | ok | 587 | 11 |
 | Deputy | ok | 1 | 0 |
 | Doctolib | ⚠️ HTTPError: HTTP Error 404: Not Found |  |  |
 | Ebury | ok | 190 | 6 |
@@ -326,9 +328,9 @@ _…and 34 more in data/jobs.json_
 | Moneybox | ok | 10 | 1 |
 | MongoDB | ok | 426 | 8 |
 | Monzo | ok | 60 | 1 |
-| N26 | ok | 17 | 0 |
+| N26 | ok | 19 | 2 |
 | Netflix | ok | 164 | 1 |
-| New Relic | ok | 35 | 0 |
+| New Relic | ok | 34 | 0 |
 | Nium | ok | 40 | 4 |
 | Okta | ok | 306 | 3 |
 | OpenAI | ok | 875 | 0 |
@@ -349,7 +351,7 @@ _…and 34 more in data/jobs.json_
 | Sierra | ok | 196 | 6 |
 | Snyk | ok | 32 | 1 |
 | Spotify | ok | 0 | 0 |
-| Stripe | ok | 717 | 17 |
+| Stripe | ok | 716 | 17 |
 | SumUp | ok | 307 | 2 |
 | Synthesia | ok | 14 | 0 |
 | Tide | ok | 78 | 6 |
