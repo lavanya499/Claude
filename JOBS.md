@@ -1,6 +1,6 @@
 # SPM Job Radar
 
-_Updated 2027-01-01 23:48 UTC · 364 open matches · 3 new in the last 24h · 88/98 sources healthy_
+_Updated 2027-01-02 06:38 UTC · 363 open matches · 3 new in the last 24h · 88/98 sources healthy_
 
 Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa/relocation signal (±10) + freshness (10) + required experience (±) + domain fit with your background (up to 12). ⭐ = Tier-1 big tech. Full data: [`data/jobs.json`](data/jobs.json). How to use it: [PLAYBOOK.md](PLAYBOOK.md).
 
@@ -8,17 +8,16 @@ Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa
 
 | Score | Company | Role | Location | Visa | Posted |
 |---:|---|---|---|---|---|
-| 99 | N26 | [Senior Product Manager - Screening & Alerts Platform](https://n26.com/en-eu/careers/positions/8523740?gh_jid=8523740) | Barcelona | ✅ sponsor/relocation | 2027-01-01 |
 | 99 | N26 | [Senior Product Manager - Screening & Alerts Platform](https://n26.com/en-eu/careers/positions/8500440?gh_jid=8500440) | Berlin | ✅ sponsor/relocation | 2027-01-01 |
-| 98 | ⭐ Amazon | [Senior Product Manager, Channel Strategy & Analytics, Amazon Marketplace](https://www.amazon.jobs/en/jobs/10636291/senior-product-manager-channel-strategy-analytics-amazon-marketplace) | Sydney, New South Wales, AUS |  | 2026-12-30 |
+| 99 | N26 | [Senior Product Manager - Screening & Alerts Platform](https://n26.com/en-eu/careers/positions/8523740?gh_jid=8523740) | Barcelona | ✅ sponsor/relocation | 2027-01-01 |
+| 94 | ⭐ Amazon | [Senior Product Manager, ROW UPB SupplyChain](https://www.amazon.jobs/en/jobs/10640539/senior-product-manager-row-upb-supplychain) | Bengaluru, Karnataka, IND |  | 2027-01-02 |
 
 ## UK — 78 open
 
 | Score | Company | Role | Location | Visa | Posted |
 |---:|---|---|---|---|---|
-| 98 | ⭐ Amazon | [Senior Product Manager, Channel Strategy & Analytics, Amazon Marketplace](https://www.amazon.jobs/en/jobs/10636291/senior-product-manager-channel-strategy-analytics-amazon-marketplace) | Sydney, New South Wales, AUS |  | 2026-12-30 |
 | 95 | ⭐ Elastic | [Senior Product Manager - Self service cloud](https://jobs.elastic.co/jobs?gh_jid=8041210&gh_jid=8041210) | United Kingdom |  | 2026-07-01 |
-| 94 | Ebury | [Senior Product Manager ( Anti Money Laundering/Transaction Monitoring)](https://job-boards.eu.greenhouse.io/ebury/jobs/5090617101) | London |  | 2026-12-30 |
+| 93 | ⭐ Amazon | [Senior Product Manager, Channel Strategy & Analytics, Amazon Marketplace](https://www.amazon.jobs/en/jobs/10636291/senior-product-manager-channel-strategy-analytics-amazon-marketplace) | Sydney, New South Wales, AUS |  | 2026-12-30 |
 | 91 | ⭐ Amazon | [Sr Product Manager, Technical, AWS Forward Deployed Engineering (FDE)](https://www.amazon.jobs/en/jobs/10576494/sr-product-manager-technical-aws-forward-deployed-engineering-fde) | London, England, GBR |  | 2026-10-12 |
 | 91 | ⭐ Amazon | [Sr Product Manager, Technical, AWS Forward Deployed Engineering (FDE)](https://www.amazon.jobs/en/jobs/10606798/sr-product-manager-technical-aws-forward-deployed-engineering-fde) | Sydney, New South Wales, AUS |  | 2026-11-19 |
 | 91 | ⭐ Amazon | [Sr Product Manager, Technical, AWS Forward Deployed Engineering](https://www.amazon.jobs/en/jobs/10619744/sr-product-manager-technical-aws-forward-deployed-engineering) | London, England, GBR |  | 2026-12-03 |
@@ -27,6 +26,7 @@ Score = level fit (up to 40) + company tier (25/18) + target country (15) + visa
 | 90 | ⭐ Amazon | [Sr Product Manager, EU Customer Experience Improvement](https://www.amazon.jobs/en/jobs/10630398/sr-product-manager-eu-customer-experience-improvement) | London, England, GBR |  | 2026-12-15 |
 | 90 | Deliveroo | [Senior Product Manager, Trust & Safety, Integrity and Fraud](https://job-boards.greenhouse.io/deliveroo/jobs/8206613) | London, United Kingdom - Deliveroo |  | 2026-11-04 |
 | 90 | ⭐ Elastic | [Senior Product Manager (Product Operations and Analytics) - Security Solutions](https://jobs.elastic.co/jobs?gh_jid=8507448&gh_jid=8507448) | United Kingdom |  | 2026-12-21 |
+| 89 | Ebury | [Senior Product Manager ( Anti Money Laundering/Transaction Monitoring)](https://job-boards.eu.greenhouse.io/ebury/jobs/5090617101) | London |  | 2026-12-30 |
 | 86 | ⭐ Amazon | [Sr Product Manager - Technical, Tax Engine](https://www.amazon.jobs/en/jobs/10566360/sr-product-manager-technical-tax-engine) | London, England, GBR |  | 2026-10-01 |
 | 86 | ⭐ Amazon | [Senior Product Manager — Billing and Accounting, Amazon Shipping](https://www.amazon.jobs/en/jobs/10571904/senior-product-manager-billing-and-accounting-amazon-shipping) | London, England, GBR |  | 2026-10-07 |
 | 86 | ⭐ Amazon | [Senior Product Manager - Tech, Prime Video Commerce](https://www.amazon.jobs/en/jobs/10574462/senior-product-manager-tech-prime-video-commerce) | London, England, GBR |  | 2026-10-09 |
@@ -83,8 +83,8 @@ _…and 18 more in data/jobs.json_
 
 | Score | Company | Role | Location | Visa | Posted |
 |---:|---|---|---|---|---|
-| 99 | N26 | [Senior Product Manager - Screening & Alerts Platform](https://n26.com/en-eu/careers/positions/8523740?gh_jid=8523740) | Barcelona | ✅ sponsor/relocation | 2027-01-01 |
 | 99 | N26 | [Senior Product Manager - Screening & Alerts Platform](https://n26.com/en-eu/careers/positions/8500440?gh_jid=8500440) | Berlin | ✅ sponsor/relocation | 2027-01-01 |
+| 99 | N26 | [Senior Product Manager - Screening & Alerts Platform](https://n26.com/en-eu/careers/positions/8523740?gh_jid=8523740) | Barcelona | ✅ sponsor/relocation | 2027-01-01 |
 | 95 | ⭐ Elastic | [Senior Product Manager - Self service cloud](https://jobs.elastic.co/jobs?gh_jid=8028261&gh_jid=8028261) | Spain |  | 2026-07-01 |
 | 95 | ⭐ Elastic | [Senior Product Manager - Self service cloud](https://jobs.elastic.co/jobs?gh_jid=8041202&gh_jid=8041202) | Greece |  | 2026-07-01 |
 | 95 | ⭐ Elastic | [Senior Product Manager - Self service cloud](https://jobs.elastic.co/jobs?gh_jid=8041203&gh_jid=8041203) | Ireland |  | 2026-07-01 |
@@ -207,11 +207,12 @@ _…and 45 more in data/jobs.json_
 
 | Score | Company | Role | Location | Visa | Posted |
 |---:|---|---|---|---|---|
-| 89 | ⭐ Amazon | [Senior Product Manager, Amazon Now](https://www.amazon.jobs/en/jobs/10639043/senior-product-manager-amazon-now) | Bengaluru, Karnataka, IND |  | 2026-12-30 |
+| 94 | ⭐ Amazon | [Senior Product Manager, ROW UPB SupplyChain](https://www.amazon.jobs/en/jobs/10640539/senior-product-manager-row-upb-supplychain) | Bengaluru, Karnataka, IND |  | 2027-01-02 |
 | 88 | Xendit | [Senior Product Manager - Payments Acceptance (Merchant of Record)](https://job-boards.greenhouse.io/xendit/jobs/8204621003) | Bangalore, India ; Jakarta, Indonesia; Kuala Lumpur, Malaysi |  | 2026-11-16 |
 | 84 | ⭐ Amazon | [Senior Product Manager, Alexa Automotive, Scaling Initiatives, Amazon Smart Vehicles](https://www.amazon.jobs/en/jobs/10469361/senior-product-manager-alexa-automotive-scaling-initiatives-amazon-smart-vehicles) | Bengaluru, Karnataka, IND |  | 2026-07-08 |
 | 84 | ⭐ Amazon | [Sr. Product Manager - Tech, Sponsored Ads (Emerging Markets)](https://www.amazon.jobs/en/jobs/10635033/sr-product-manager-tech-sponsored-ads-emerging-markets) | Bengaluru, Karnataka, IND |  | 2026-12-23 |
 | 84 | ⭐ Amazon | [Senior Product Manager, Technical](https://www.amazon.jobs/en/jobs/10637633/senior-product-manager-technical) | Bengaluru, Karnataka, IND |  | 2026-12-26 |
+| 84 | ⭐ Amazon | [Senior Product Manager, Amazon Now](https://www.amazon.jobs/en/jobs/10639043/senior-product-manager-amazon-now) | Bengaluru, Karnataka, IND |  | 2026-12-30 |
 | 84 | Xendit | [Senior Product Manager - XenPlatform](https://job-boards.greenhouse.io/xendit/jobs/8032565003) | Bangalore, India ; Jakarta, Indonesia; Kuala Lumpur, Malaysi |  | 2026-10-14 |
 | 84 | Xendit | [Senior Product Manager - Cards](https://job-boards.greenhouse.io/xendit/jobs/8204620003) | India; Jakarta, Indonesia; Kuala Lumpur, Malaysia; Singapore |  | 2026-11-16 |
 | 83 | ⭐ Amazon | [Product Manager-Tech III, Finance Automation](https://www.amazon.jobs/en/jobs/10435313/product-manager-tech-iii-finance-automation) | Bengaluru, Karnataka, IND |  | 2026-06-01 |
@@ -221,7 +222,6 @@ _…and 45 more in data/jobs.json_
 | 82 | ⭐ Google | [Product Manager, Payments Risk Management](https://www.google.com/about/careers/applications/jobs/results/97298435333333702-product-manager-payments-risk-management) | Hyderabad, Telangana, India |  | 2026-12-21 |
 | 80 | ⭐ Google | [Regional Product Lead, Media Effectiveness](https://www.google.com/about/careers/applications/jobs/results/89613364451254982-regional-product-lead-media-effectiveness) | Gurugram, Haryana, India |  | 2026-12-17 |
 | 79 | ⭐ Amazon | [Sr Product Manager, Amazon Wholesale ](https://www.amazon.jobs/en/jobs/10459568/sr-product-manager-amazon-wholesale) | Bengaluru, Karnataka, IND |  | 2026-06-26 |
-| 79 | ⭐ Amazon | [Senior Product Manager - Tech](https://www.amazon.jobs/en/jobs/10490006/senior-product-manager-tech) | Bengaluru, Karnataka, IND |  | 2026-08-03 |
 | 79 | ⭐ Amazon | [Sr. Product Manager - Tech, India Ads ](https://www.amazon.jobs/en/jobs/10521530/sr-product-manager-tech-india-ads) | Bengaluru, Karnataka, IND |  | 2026-08-31 |
 | 79 | ⭐ Amazon | [Sr. Product Manager - Tech, India Ads ](https://www.amazon.jobs/en/jobs/10531006/sr-product-manager-tech-india-ads) | Bengaluru, Karnataka, IND |  | 2026-09-07 |
 | 79 | ⭐ Amazon | [Sr. Product Manager - Tech, India Ads ](https://www.amazon.jobs/en/jobs/10531340/sr-product-manager-tech-india-ads) | Bengaluru, Karnataka, IND |  | 2026-09-08 |
@@ -276,13 +276,13 @@ _…and 34 more in data/jobs.json_
 |---|---|---:|---:|
 | 1Password | ok | 65 | 2 |
 | Adobe | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
-| Adyen | ok | 190 | 4 |
+| Adyen | ok | 191 | 4 |
 | Affirm | ok | 194 | 5 |
 | Agoda | ok | 285 | 9 |
 | Airbnb | ok | 197 | 0 |
-| Airwallex | ok | 516 | 6 |
-| Amazon | ok | 183 | 93 |
-| Anthropic | ok | 736 | 0 |
+| Airwallex | ok | 513 | 6 |
+| Amazon | ok | 184 | 94 |
+| Anthropic | ok | 737 | 0 |
 | Apple | ok |  |  |
 | Asana | ok | 116 | 7 |
 | Atlassian | ok | 0 | 0 |
@@ -308,7 +308,7 @@ _…and 34 more in data/jobs.json_
 | Genesys | ⚠️ HTTPError: HTTP Error 429: Too Many Requests |  |  |
 | Geotab | ok | 65 | 8 |
 | GetYourGuide | ⚠️ HTTPError: HTTP Error 404: Not Found |  |  |
-| GitLab | ok | 242 | 4 |
+| GitLab | ok | 240 | 4 |
 | GoCardless | ok | 25 | 0 |
 | Google | ok | 47 | 17 |
 | Grab | ok | 395 | 9 |
@@ -324,7 +324,7 @@ _…and 34 more in data/jobs.json_
 | Meesho | ok | 61 | 5 |
 | Mentimeter | ok | 17 | 1 |
 | Meta | ok |  |  |
-| Microsoft | ok | 69 | 5 |
+| Microsoft | ok | 68 | 5 |
 | Moneybox | ok | 10 | 1 |
 | MongoDB | ok | 426 | 8 |
 | Monzo | ok | 60 | 1 |

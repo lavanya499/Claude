@@ -13,7 +13,7 @@
  "Adyen": {
   "matched": 4,
   "ok": true,
-  "total": 190,
+  "total": 191,
   "via": "greenhouse"
  },
  "Affirm": {
@@ -37,19 +37,19 @@
  "Airwallex": {
   "matched": 6,
   "ok": true,
-  "total": 516,
+  "total": 513,
   "via": "ashby"
  },
  "Amazon": {
-  "matched": 93,
+  "matched": 94,
   "ok": true,
-  "total": 183,
+  "total": 184,
   "via": "amazon"
  },
  "Anthropic": {
   "matched": 0,
   "ok": true,
-  "total": 736,
+  "total": 737,
   "via": "greenhouse"
  },
  "Apple": {
@@ -201,7 +201,7 @@
  "GitLab": {
   "matched": 4,
   "ok": true,
-  "total": 242,
+  "total": 240,
   "via": "greenhouse"
  },
  "GoCardless": {
@@ -293,7 +293,7 @@
  "Microsoft": {
   "matched": 5,
   "ok": true,
-  "total": 69,
+  "total": 68,
   "via": "microsoft"
  },
  "Moneybox": {
